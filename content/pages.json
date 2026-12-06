@@ -9,12 +9,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T22:53:09.718Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-06T22:54:43.547Z",
-    "updatedBy": "joshua",
-    "isHome": true
+    "updatedAt": "2026-12-06T23:32:00.564Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-2",
@@ -26,11 +26,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T22:53:39.845Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-06T22:55:11.602Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-06T23:32:00.564Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-3",
@@ -42,11 +43,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T22:53:39.845Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-06T22:55:11.602Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-06T23:32:00.564Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-4",
@@ -58,11 +60,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T22:53:39.845Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-06T22:55:11.602Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-06T23:32:00.564Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-5",
@@ -74,11 +77,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T22:53:39.845Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-06T22:55:11.602Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-06T23:32:00.564Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-6",
@@ -90,10 +94,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T22:53:39.845Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-06T22:55:11.602Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-06T23:32:00.564Z",
+    "updatedBy": "derek",
+    "isHome": false
   }
 ]
