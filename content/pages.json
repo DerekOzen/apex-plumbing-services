@@ -50,7 +50,7 @@
   },
   {
     "id": "pg-4",
-    "path": "/service-blocked-drains",
+    "path": "/service/blocked-drains",
     "type": "service",
     "title": "Blocked Drains Sydney | Drain Clearing and CCTV | Apex",
     "seoTitle": "Blocked Drains Sydney | Drain Clearing and CCTV | Apex",
@@ -61,7 +61,7 @@
     "status": "published",
     "createdAt": "2026-12-06T22:36:15.718Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-06T22:36:58.642Z",
+    "updatedAt": "2026-12-06T22:47:14.481Z",
     "updatedBy": "joshua"
   },
   {
