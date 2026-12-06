@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "pg-1",
+    "path": "/index",
+    "type": "page",
+    "title": "Plumber Sydney | Licensed Plumbers | Apex Plumbing Solutions",
+    "seoTitle": "Plumber Sydney | Licensed Plumbers | Apex Plumbing Solutions",
+    "seoDescription": "Licensed Sydney plumber based in Lidcombe. Blocked drains, hot water, gas, leaks and burst pipes for homes, businesses and strata. Call 1300 096 668.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-06T22:53:09.718Z",
+    "createdBy": "joshua",
+    "updatedAt": "2026-12-06T22:53:09.718Z",
+    "updatedBy": "joshua"
+  }
+]
