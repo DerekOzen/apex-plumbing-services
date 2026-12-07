@@ -473,7 +473,7 @@
   {
     "id": "pg-30",
     "path": "/service-blocked-drains",
-    "type": "page",
+    "type": "service",
     "title": "Blocked Drains Sydney | Drain Clearing and CCTV | Apex",
     "seoTitle": "Blocked Drains Sydney | Drain Clearing and CCTV | Apex",
     "seoDescription": "Sink, toilet, sewer or outdoor drain not draining? Apex clears it, camera-checks the line and tells you why it blocked before quoting any repair.",
@@ -483,7 +483,7 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:34:17.374Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:34:17.374Z",
+    "updatedAt": "2026-12-07T02:36:18.372Z",
     "updatedBy": "joshua"
   },
   {
