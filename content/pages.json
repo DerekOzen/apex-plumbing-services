@@ -9,11 +9,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:05:48.337Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:07:27.253Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-7",
@@ -25,11 +26,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:05:48.337Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:07:27.253Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-8",
@@ -41,11 +43,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:05:48.337Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:07:27.253Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-9",
@@ -57,11 +60,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:05:48.337Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:07:27.253Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-10",
@@ -73,11 +77,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:05:48.337Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:07:27.253Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-11",
@@ -89,11 +94,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:05:48.337Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:07:27.253Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-12",
@@ -105,11 +111,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:05:48.337Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:07:27.253Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-13",
@@ -121,11 +128,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:05:48.337Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:07:27.253Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-14",
@@ -137,11 +145,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:05:48.337Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:07:27.253Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-15",
@@ -153,11 +162,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:05:48.337Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:07:27.253Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-16",
@@ -169,11 +179,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:06:43.504Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:07:27.253Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-17",
@@ -185,11 +196,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:27:50.109Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:30:45.316Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-18",
@@ -201,11 +213,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:27:50.109Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:30:45.316Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-19",
@@ -217,11 +230,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:27:50.109Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:30:45.316Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-20",
@@ -233,11 +247,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:27:50.109Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:30:45.316Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-21",
@@ -249,11 +264,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:27:50.109Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:30:45.316Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-22",
@@ -265,11 +281,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:27:50.109Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:30:45.316Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-23",
@@ -281,11 +298,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:27:50.109Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:30:45.316Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-24",
@@ -297,11 +315,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:27:50.109Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:30:45.316Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-25",
@@ -313,11 +332,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:27:50.109Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:30:45.316Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-26",
@@ -329,11 +349,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:27:50.109Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:30:45.316Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-27",
@@ -345,11 +366,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:27:50.109Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:30:45.316Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-28",
@@ -361,12 +383,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:33:55.785Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:35:08.611Z",
-    "updatedBy": "joshua",
-    "isHome": true
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-29",
@@ -378,11 +400,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:34:17.374Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:37:43.462Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-30",
@@ -394,11 +417,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:34:17.374Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:37:43.462Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-31",
@@ -410,12 +434,13 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:34:17.374Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:37:00.469Z",
-    "updatedBy": "joshua",
-    "noindex": true
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "noindex": true,
+    "isHome": false
   },
   {
     "id": "pg-32",
@@ -427,11 +452,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:34:17.374Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:37:43.462Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-33",
@@ -443,11 +469,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-34",
@@ -459,11 +486,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-35",
@@ -475,11 +503,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-36",
@@ -491,11 +520,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-37",
@@ -507,11 +537,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-38",
@@ -523,11 +554,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-39",
@@ -539,11 +571,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-40",
@@ -555,11 +588,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-41",
@@ -571,11 +605,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-42",
@@ -587,11 +622,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-43",
@@ -603,11 +639,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-44",
@@ -619,11 +656,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-45",
@@ -635,11 +673,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-46",
@@ -651,11 +690,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-47",
@@ -667,11 +707,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-48",
@@ -683,11 +724,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:49:08.694Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-49",
@@ -699,11 +741,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:02:28.830Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-50",
@@ -715,11 +758,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:02:28.830Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-51",
@@ -731,11 +775,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:02:28.830Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-52",
@@ -747,11 +792,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:02:28.830Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-53",
@@ -763,11 +809,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:02:28.830Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-54",
@@ -779,11 +826,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:02:28.830Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-55",
@@ -795,11 +843,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:02:28.830Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-56",
@@ -811,11 +860,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:06:07.158Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-57",
@@ -827,11 +877,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:06:07.158Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-58",
@@ -843,11 +894,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:06:07.158Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-59",
@@ -859,11 +911,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:06:07.158Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-60",
@@ -875,11 +928,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:06:07.158Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-61",
@@ -891,11 +945,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:06:07.158Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-62",
@@ -907,10 +962,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:02:28.830Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-07T20:15:46.713Z",
+    "updatedBy": "derek",
+    "isHome": false
   }
 ]
