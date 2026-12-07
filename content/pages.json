@@ -522,7 +522,7 @@
   {
     "id": "pg-33",
     "path": "/annual-backflow-testing",
-    "type": "page",
+    "type": "service",
     "title": "Annual Backflow Testing Sydney | Lodged With Sydney Water",
     "seoTitle": "Annual Backflow Testing Sydney | Lodged With Sydney Water",
     "seoDescription": "Book your annual backflow test. Apex tests, maintains and lodges results for Sydney homes, commercial sites and strata buildings on time.",
@@ -532,13 +532,13 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-34",
     "path": "/bbq-gas-fittings",
-    "type": "page",
+    "type": "service",
     "title": "BBQ Gas Fitter for Sydney Homes | Outdoor Gas Bayonets",
     "seoTitle": "BBQ Gas Fitter for Sydney Homes | Outdoor Gas Bayonets",
     "seoDescription": "Run a natural gas line to your BBQ or outdoor kitchen. Apex installs bayonets and fixed lines across Sydney, leak-tested and certified.",
@@ -548,13 +548,13 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-35",
     "path": "/gas-cooktop-installation",
-    "type": "page",
+    "type": "service",
     "title": "Gas Cooktop Installation Sydney | Connect, Convert, Replace",
     "seoTitle": "Gas Cooktop Installation Sydney | Connect, Convert, Replace",
     "seoDescription": "Licensed gas fitters connect, convert and replace gas cooktops across Sydney, test for leaks and leave you the compliance certificate.",
@@ -564,13 +564,13 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-36",
     "path": "/gas-oven-installation",
-    "type": "page",
+    "type": "service",
     "title": "Gas Oven Installation Sydney | Freestanding and Wall Ovens",
     "seoTitle": "Gas Oven Installation Sydney | Freestanding and Wall Ovens",
     "seoDescription": "New gas oven or replacing an old one? Apex connects and tests freestanding and wall ovens across Sydney and issues the compliance certificate.",
@@ -580,13 +580,13 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-37",
     "path": "/irrigation-system-installation",
-    "type": "page",
+    "type": "service",
     "title": "Irrigation System Installation Sydney | Apex Plumbing",
     "seoTitle": "Irrigation System Installation Sydney | Apex Plumbing",
     "seoDescription": "Garden irrigation installed by licensed plumbers, connected to mains or rainwater tanks with the right backflow protection for Sydney properties.",
@@ -596,13 +596,13 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-38",
     "path": "/pressure-reducing-valve-replacement-sydney",
-    "type": "page",
+    "type": "service",
     "title": "Pressure Reducing Valve Replacement Sydney | Apex Plumbing",
     "seoTitle": "Pressure Reducing Valve Replacement Sydney | Apex Plumbing",
     "seoDescription": "Banging pipes, leaking relief valves or weak flow? Apex tests your water pressure and replaces faulty pressure reducing valves across Sydney.",
@@ -612,13 +612,13 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-39",
     "path": "/service/backflow-prevention",
-    "type": "page",
+    "type": "service",
     "title": "Backflow Prevention Sydney | Device Installation | Apex",
     "seoTitle": "Backflow Prevention Sydney | Device Installation | Apex",
     "seoDescription": "Accredited backflow plumbers install, register and test backflow prevention devices for Sydney homes, businesses and strata to meet Sydney Water rules.",
@@ -628,13 +628,13 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-40",
     "path": "/service/gas-leak-detection",
-    "type": "page",
+    "type": "service",
     "title": "Gas Leak Detection and Repair Sydney | Licensed Gas Fitters",
     "seoTitle": "Gas Leak Detection and Repair Sydney | Licensed Gas Fitters",
     "seoDescription": "Smell gas? Get clear, leave and call the gas network emergency line first. Then Apex locates and repairs the leak and tests the system before turning it on.",
@@ -644,13 +644,13 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-41",
     "path": "/service/leaking-tap-repairs",
-    "type": "page",
+    "type": "service",
     "title": "Leaking Tap Repairs Sydney | Dripping Tap Plumber | Apex",
     "seoTitle": "Leaking Tap Repairs Sydney | Dripping Tap Plumber | Apex",
     "seoDescription": "Dripping kitchen, bathroom or shower tap? Apex replaces washers, cartridges and spindles across Sydney, or tells you when a new tap makes more sense.",
@@ -660,13 +660,13 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-42",
     "path": "/service/rainwater-tank",
-    "type": "page",
+    "type": "service",
     "title": "Rainwater Tank Installation Sydney | Tank Plumbers | Apex",
     "seoTitle": "Rainwater Tank Installation Sydney | Tank Plumbers | Apex",
     "seoDescription": "Install, connect or repair a rainwater tank. Apex plumbs tanks to toilets, laundry and garden with pumps and mains switching across Sydney.",
@@ -676,13 +676,13 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-43",
     "path": "/service/renovation-plumbing",
-    "type": "page",
+    "type": "service",
     "title": "Bathroom Renovation Plumbing for Sydney Homes | Apex",
     "seoTitle": "Bathroom Renovation Plumbing for Sydney Homes | Apex",
     "seoDescription": "Plumbing rough-in and fit-off for bathroom and kitchen renovations across Sydney, sequenced with your builder, waterproofer and tiler.",
@@ -692,13 +692,13 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-44",
     "path": "/service/roof-plumbing",
-    "type": "page",
+    "type": "service",
     "title": "Roof Plumber Sydney | Gutters, Downpipes and Flashings",
     "seoTitle": "Roof Plumber Sydney | Gutters, Downpipes and Flashings",
     "seoDescription": "Gutters, downpipes, box gutters and flashings replaced by licensed roof plumbers across Sydney, sized for the roof and sealed to stop leaks.",
@@ -708,13 +708,13 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-45",
     "path": "/service/tap-replacement",
-    "type": "page",
+    "type": "service",
     "title": "Mixer Tap Replacement Sydney | Tap Installation | Apex",
     "seoTitle": "Mixer Tap Replacement Sydney | Tap Installation | Apex",
     "seoDescription": "New kitchen mixer or bathroom tapware? Apex removes the old tap, fits the new one and checks the isolation valves. Supply-your-own or we can source.",
@@ -724,13 +724,13 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-46",
     "path": "/service/toilet-installation",
-    "type": "page",
+    "type": "service",
     "title": "Toilet Installation Sydney | Toilet Replacement | Apex",
     "seoTitle": "Toilet Installation Sydney | Toilet Replacement | Apex",
     "seoDescription": "Replacing an old or cracked toilet? Apex removes it, installs your new suite and checks the seal and connection. Close-coupled to in-wall systems.",
@@ -740,13 +740,13 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-47",
     "path": "/service/water-filters",
-    "type": "page",
+    "type": "service",
     "title": "Water Filter Installation Sydney | Under-Sink, Whole-House",
     "seoTitle": "Water Filter Installation Sydney | Under-Sink, Whole-House",
     "seoDescription": "Apex installs under-sink, whole-house and reverse osmosis water filters across Sydney, and services existing systems with the right cartridges.",
@@ -756,13 +756,13 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-48",
     "path": "/water-heater-anode-replacement",
-    "type": "page",
+    "type": "service",
     "title": "Hot Water Anode Replacement Sydney | Apex Plumbing",
     "seoTitle": "Hot Water Anode Replacement Sydney | Apex Plumbing",
     "seoDescription": "Extend the life of your storage hot water tank. Apex checks and replaces sacrificial anodes on gas and electric systems across Sydney.",
@@ -772,7 +772,7 @@
     "status": "draft",
     "createdAt": "2026-12-07T02:47:09.722Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:47:09.722Z",
+    "updatedAt": "2026-12-07T02:48:01.948Z",
     "updatedBy": "joshua"
   }
 ]
