@@ -240,5 +240,21 @@
     "createdBy": "joshua",
     "updatedAt": "2026-12-07T02:05:48.337Z",
     "updatedBy": "joshua"
+  },
+  {
+    "id": "pg-16",
+    "path": "/mates-club",
+    "type": "page",
+    "title": "Apex Mates Club | 15% Off Every Job After Your First",
+    "seoTitle": "Apex Mates Club | 15% Off Every Job After Your First",
+    "seoDescription": "Your first job with Apex Plumbing Solutions makes you a mate: we sign you up, email your Mates Pack and take 15% off every job after that. Conditions apply.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-07T02:06:43.504Z",
+    "createdBy": "joshua",
+    "updatedAt": "2026-12-07T02:06:43.504Z",
+    "updatedBy": "joshua"
   }
 ]
