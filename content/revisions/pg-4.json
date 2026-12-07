@@ -1,5 +1,44 @@
 [
   {
+    "id": "rev-2-210588",
+    "at": "2026-12-07T02:02:10.588Z",
+    "author": "joshua",
+    "page": {
+      "id": "pg-4",
+      "path": "/thank-you",
+      "type": "page",
+      "title": "Thanks, We Have Your Request | Apex Plumbing",
+      "seoTitle": "Thanks, We Have Your Request | Apex Plumbing",
+      "seoDescription": "Thanks for contacting Apex Plumbing. A licensed plumber will call you back shortly. For emergencies call 1300 096 668, 24 hours a day.",
+      "layout": "mockup",
+      "headerPartId": "header-1",
+      "footerPartId": "footer-1",
+      "status": "published",
+      "createdAt": "2026-12-07T02:00:49.540Z",
+      "createdBy": "joshua",
+      "updatedAt": "2026-12-07T02:02:10.588Z",
+      "updatedBy": "joshua",
+      "blocks": [
+        {
+          "id": "b-1",
+          "type": "section",
+          "props": {
+            "label": "Thanks, we have your request",
+            "role": "section",
+            "html": "<main>\n<div class=\"ok\" aria-hidden=\"true\">✓</div>\n<h1>Thanks, we have your request</h1>\n<p>A licensed Apex plumber will call you back shortly to talk through the job and give you a free quote. If water is spreading, sewage is coming up or you can smell gas, do not wait for us to call. Ring us now, 24 hours a day.</p>\n<p><a class=\"btn\" href=\"tel:1300096668\">Call 1300 096 668 now</a></p>\n<img class=\"mascot\" src=\"/uploads/apex-hero-mascot.webp\" alt=\"Apex Plumbing hero mascot giving a thumbs up\" width=\"520\" height=\"781\">\n</main>"
+          }
+        }
+      ],
+      "css": "\n*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#131821;background:#F2F6FB;line-height:1.6}\nheader{background:#fff;box-shadow:0 2px 18px rgba(10,24,48,.08)}header .w{max-width:1100px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px}\nheader img{width:170px;height:auto;display:block}\n.btn{display:inline-flex;align-items:center;gap:10px;background:#E1251B;color:#fff;font-weight:800;text-decoration:none;padding:15px 24px;border-radius:999px;box-shadow:0 10px 30px rgba(225,37,27,.4)}\nmain{max-width:760px;margin:0 auto;padding:70px 22px;text-align:center}\n.ok{width:86px;height:86px;border-radius:50%;background:#22C55E;color:#fff;display:grid;place-items:center;margin:0 auto 18px;font-size:46px;font-weight:900}\nh1{font-family:\"Barlow Condensed\",sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(32px,4vw,46px);line-height:1.05;margin:0 0 14px;color:#0A1830}\np{font-size:18px;color:#4B5566}.mascot{width:180px;margin:24px auto 0;display:block}\nfooter{background:#071226;color:#AFC0D8;text-align:center;padding:22px;font-size:13.5px}footer b{color:#fff}\n",
+      "fonts": [
+        "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800;900&family=Inter:wght@400;600;800&display=swap"
+      ],
+      "body": "",
+      "_schemas": [],
+      "noindex": true
+    }
+  },
+  {
     "id": "rev-1-718280",
     "at": "2026-12-06T22:47:18.280Z",
     "author": "joshua",
