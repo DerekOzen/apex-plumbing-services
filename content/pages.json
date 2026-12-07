@@ -890,7 +890,7 @@
   {
     "id": "pg-56",
     "path": "/sectors/apartment-plumbing",
-    "type": "page",
+    "type": "sectors",
     "title": "Apartment Plumbing | Repairs Inside Sydney Units | Apex",
     "seoTitle": "Apartment Plumbing | Repairs Inside Sydney Units | Apex",
     "seoDescription": "Plumbing inside Sydney apartments and units: leaks into the unit below, hot water, taps and toilets, with building access and strata rules sorted first.",
@@ -900,13 +900,13 @@
     "status": "published",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:02:28.830Z",
+    "updatedAt": "2026-12-07T03:06:07.158Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-57",
     "path": "/sectors/industrial-plumbing",
-    "type": "page",
+    "type": "sectors",
     "title": "Industrial Plumbing Sydney | Industrial Plumbers | Apex",
     "seoTitle": "Industrial Plumbing Sydney | Industrial Plumbers | Apex",
     "seoDescription": "Industrial plumbing for Sydney factories, warehouses and plant: drainage, water services, backflow compliance and shutdown work with our own excavator.",
@@ -916,13 +916,13 @@
     "status": "published",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:02:28.830Z",
+    "updatedAt": "2026-12-07T03:06:07.158Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-58",
     "path": "/sectors/insurance-plumbing",
-    "type": "page",
+    "type": "sectors",
     "title": "Insurance Plumber Sydney | Make-Safe and Claim Reports",
     "seoTitle": "Insurance Plumber Sydney | Make-Safe and Claim Reports",
     "seoDescription": "Burst pipe or hidden leak claim? Apex makes it safe, finds the cause and gives you a plumbing report with photos for your insurer, then does the repair.",
@@ -932,13 +932,13 @@
     "status": "published",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:02:28.830Z",
+    "updatedAt": "2026-12-07T03:06:07.158Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-59",
     "path": "/sectors/real-estate-plumbing",
-    "type": "page",
+    "type": "sectors",
     "title": "Real Estate Plumber for Sydney Property Managers | Apex",
     "seoTitle": "Real Estate Plumber for Sydney Property Managers | Apex",
     "seoDescription": "Plumbing for Sydney property managers and landlords: urgent rental repairs, tenant access, photo reports and invoicing, and water efficiency checks.",
@@ -948,13 +948,13 @@
     "status": "published",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:02:28.830Z",
+    "updatedAt": "2026-12-07T03:06:07.158Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-60",
     "path": "/sectors/residential-plumbing",
-    "type": "page",
+    "type": "sectors",
     "title": "Residential Plumber Sydney | Home Plumbing | Apex Plumbing",
     "seoTitle": "Residential Plumber Sydney | Home Plumbing | Apex Plumbing",
     "seoDescription": "Residential plumbing for Sydney houses, apartments, townhouses and granny flats. Repairs, upgrades and maintenance with a fixed price before we start.",
@@ -964,13 +964,13 @@
     "status": "published",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:02:28.830Z",
+    "updatedAt": "2026-12-07T03:06:07.158Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-61",
     "path": "/sectors/strata-plumbing",
-    "type": "page",
+    "type": "sectors",
     "title": "Strata Plumbing Sydney | Strata Plumbers | Apex Plumbing",
     "seoTitle": "Strata Plumbing Sydney | Strata Plumbers | Apex Plumbing",
     "seoDescription": "Strata plumbing across Sydney for owners corporations and strata managers: urgent repairs, leaks between units, backflow tests, reports and invoicing.",
@@ -980,7 +980,7 @@
     "status": "published",
     "createdAt": "2026-12-07T02:58:12.813Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T03:02:28.830Z",
+    "updatedAt": "2026-12-07T03:06:07.158Z",
     "updatedBy": "joshua"
   },
   {
