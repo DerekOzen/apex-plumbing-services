@@ -60,12 +60,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-07T02:00:49.540Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-07T02:02:07.497Z",
+    "updatedAt": "2026-12-07T02:34:50.721Z",
     "updatedBy": "joshua",
-    "noindex": true
+    "noindex": true,
+    "isHome": false
   },
   {
     "id": "pg-5",
