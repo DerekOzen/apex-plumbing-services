@@ -2839,5 +2839,53 @@
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T02:47:00.778Z",
     "updatedBy": "joshua"
+  },
+  {
+    "id": "pg-178",
+    "path": "/plumber-peakhurst",
+    "type": "page",
+    "title": "Plumber Peakhurst | Family Homes and Industrial Units | Apex",
+    "seoTitle": "Plumber Peakhurst | Family Homes and Industrial Units | Apex",
+    "seoDescription": "Peakhurst plumbers for 1950s to 70s family homes and the industrial units off Forest Road. Roots, hot water, gas and backflow, fixed 24/7.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-08T02:47:08.875Z",
+    "createdBy": "joshua",
+    "updatedAt": "2026-12-08T02:47:08.875Z",
+    "updatedBy": "joshua"
+  },
+  {
+    "id": "pg-179",
+    "path": "/plumber-punchbowl",
+    "type": "page",
+    "title": "Plumber Punchbowl | Homes, Units and Duplexes | Apex",
+    "seoTitle": "Plumber Punchbowl | Homes, Units and Duplexes | Apex",
+    "seoDescription": "Punchbowl plumbers for post-war homes, units and new duplexes near the station. Blocked sewers, hot water, gas and leaks, open 24/7, price first.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-08T02:47:08.875Z",
+    "createdBy": "joshua",
+    "updatedAt": "2026-12-08T02:47:08.875Z",
+    "updatedBy": "joshua"
+  },
+  {
+    "id": "pg-180",
+    "path": "/plumber-revesby",
+    "type": "page",
+    "title": "Plumber Revesby | East Hills Line Homes and Rebuilds | Apex",
+    "seoTitle": "Plumber Revesby | East Hills Line Homes and Rebuilds | Apex",
+    "seoDescription": "Revesby plumbers for 1950s and 60s family homes and newer rebuilds near the Georges River. Roots, hot water, gas and leaks, 24/7, price first.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-08T02:47:08.875Z",
+    "createdBy": "joshua",
+    "updatedAt": "2026-12-08T02:47:08.875Z",
+    "updatedBy": "joshua"
   }
 ]
