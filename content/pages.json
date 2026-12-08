@@ -1591,5 +1591,21 @@
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T02:42:34.529Z",
     "updatedBy": "joshua"
+  },
+  {
+    "id": "pg-100",
+    "path": "/plumber-winston-hills",
+    "type": "location",
+    "title": "Plumber Winston Hills | 1960s and 70s Family Homes | Apex",
+    "seoTitle": "Plumber Winston Hills | 1960s and 70s Family Homes | Apex",
+    "seoDescription": "Winston Hills brick homes are now 50 to 60 years old. Apex replaces tired hot water, clears root-blocked sewers and fixes pinhole leaks, 24/7.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-08T02:42:40.627Z",
+    "createdBy": "joshua",
+    "updatedAt": "2026-12-08T02:42:40.627Z",
+    "updatedBy": "joshua"
   }
 ]
