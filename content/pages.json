@@ -2407,5 +2407,37 @@
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T02:45:10.980Z",
     "updatedBy": "joshua"
+  },
+  {
+    "id": "pg-151",
+    "path": "/plumber-the-ponds",
+    "type": "location",
+    "title": "Plumber The Ponds | Newer Homes Around the Waterways | Apex",
+    "seoTitle": "Plumber The Ponds | Newer Homes Around the Waterways | Apex",
+    "seoDescription": "The Ponds plumbers for newer homes around the estate's waterways and parks. Shower wastes, tempering valves, hot water and drains, 24/7.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-08T02:45:16.563Z",
+    "createdBy": "joshua",
+    "updatedAt": "2026-12-08T02:45:16.563Z",
+    "updatedBy": "joshua"
+  },
+  {
+    "id": "pg-152",
+    "path": "/plumber-wetherill-park",
+    "type": "location",
+    "title": "Plumber Wetherill Park | Homes and Industry | Apex",
+    "seoTitle": "Plumber Wetherill Park | Homes and Industry | Apex",
+    "seoDescription": "Wetherill Park plumbers for 1970s and 80s homes and one of Sydney's biggest industrial areas. Hot water, sewers, water services and backflow, 24/7.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-08T02:45:16.563Z",
+    "createdBy": "joshua",
+    "updatedAt": "2026-12-08T02:45:16.563Z",
+    "updatedBy": "joshua"
   }
 ]
