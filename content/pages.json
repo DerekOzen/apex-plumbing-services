@@ -5417,7 +5417,7 @@
   },
   {
     "id": "pg-322",
-    "path": "/index",
+    "path": "/",
     "type": "page",
     "title": "Plumber Sydney | Licensed Plumbers | Apex Plumbing Solutions",
     "seoTitle": "Plumber Sydney | Licensed Plumbers | Apex Plumbing Solutions",
@@ -5425,11 +5425,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-08T07:45:10.179Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-08T07:45:55.368Z",
+    "updatedBy": "joshua",
+    "isHome": true
   },
   {
     "id": "pg-323",
