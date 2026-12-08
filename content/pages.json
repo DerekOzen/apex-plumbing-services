@@ -4343,5 +4343,21 @@
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T02:56:09.533Z",
     "updatedBy": "joshua"
+  },
+  {
+    "id": "pg-272",
+    "path": "/specials",
+    "type": "page",
+    "title": "Plumbing Specials in Sydney | Apex Plumbing Solutions",
+    "seoTitle": "Plumbing Specials in Sydney | Apex Plumbing Solutions",
+    "seoDescription": "Current Apex specials: drain clearing from $99, $200 off a new hot water install and $70 off your first service. Conditions apply; call the office for details.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-08T02:56:57.979Z",
+    "createdBy": "joshua",
+    "updatedAt": "2026-12-08T02:56:57.979Z",
+    "updatedBy": "joshua"
   }
 ]
