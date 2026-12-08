@@ -756,7 +756,7 @@
   {
     "id": "pg-48",
     "path": "/our-projects",
-    "type": "page",
+    "type": "projects",
     "title": "Plumbing Projects Across Sydney | Apex Plumbing",
     "seoTitle": "Plumbing Projects Across Sydney | Apex Plumbing",
     "seoDescription": "Real jobs completed by Apex Plumbing across Sydney, with photos, the problem we found and how we fixed it. Hot water, drains, gas, leaks and relining.",
@@ -766,7 +766,7 @@
     "status": "published",
     "createdAt": "2026-12-08T02:32:56.543Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-08T02:33:42.364Z",
+    "updatedAt": "2026-12-08T02:39:07.734Z",
     "updatedBy": "joshua"
   },
   {
@@ -1099,7 +1099,7 @@
   {
     "id": "pg-69",
     "path": "/projects/epping-nsw-2121",
-    "type": "page",
+    "type": "projects",
     "title": "Epping Stormwater Line Rebuild | Apex Plumbing Project",
     "seoTitle": "Epping Stormwater Line Rebuild | Apex Plumbing Project",
     "seoDescription": "How Apex fixed blocked stormwater lines flooding an Epping property: 25 metres dug, the defective pipe replaced and the downpipe reconnected.",
@@ -1109,13 +1109,13 @@
     "status": "draft",
     "createdAt": "2026-12-08T02:37:59.024Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-08T02:37:59.024Z",
+    "updatedAt": "2026-12-08T02:39:07.734Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-70",
     "path": "/projects/lidcombe",
-    "type": "page",
+    "type": "projects",
     "title": "Lidcombe Water Filtration Job | Apex Plumbing Project",
     "seoTitle": "Lidcombe Water Filtration Job | Apex Plumbing Project",
     "seoDescription": "A whole-house water filtration system installed in Lidcombe, plumbed into the incoming line with a new garden tap run-off beside it. Photos from site.",
@@ -1125,13 +1125,13 @@
     "status": "draft",
     "createdAt": "2026-12-08T02:37:59.024Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-08T02:37:59.024Z",
+    "updatedAt": "2026-12-08T02:39:07.734Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-71",
     "path": "/projects/lindfield",
-    "type": "page",
+    "type": "projects",
     "title": "Lindfield Underground Leak Repair | Apex Plumbing Project",
     "seoTitle": "Lindfield Underground Leak Repair | Apex Plumbing Project",
     "seoDescription": "An underground water leak hidden beneath concrete in Lindfield, found with leak locating equipment and repaired without guesswork. The job, step by step.",
@@ -1141,13 +1141,13 @@
     "status": "draft",
     "createdAt": "2026-12-08T02:37:59.024Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-08T02:37:59.024Z",
+    "updatedAt": "2026-12-08T02:39:07.734Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-72",
     "path": "/projects/longueville",
-    "type": "page",
+    "type": "projects",
     "title": "Longueville Job: Two New Gas Storage Units | Apex Plumbing",
     "seoTitle": "Longueville Job: Two New Gas Storage Units | Apex Plumbing",
     "seoDescription": "Two old gas hot water systems removed in Longueville and replaced with two new 170 litre gas units, with new valves and the pipework modified to suit.",
@@ -1157,13 +1157,13 @@
     "status": "draft",
     "createdAt": "2026-12-08T02:37:59.024Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-08T02:37:59.024Z",
+    "updatedAt": "2026-12-08T02:39:07.734Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-73",
     "path": "/projects/south-coogee",
-    "type": "page",
+    "type": "projects",
     "title": "South Coogee Gas Heater Replacement | Apex Plumbing",
     "seoTitle": "South Coogee Gas Heater Replacement | Apex Plumbing",
     "seoDescription": "Old wall-hung gas heaters removed in South Coogee and new ones supplied, installed, tested and commissioned by our licensed gas fitters. The job explained.",
@@ -1173,13 +1173,13 @@
     "status": "draft",
     "createdAt": "2026-12-08T02:37:59.024Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-08T02:37:59.024Z",
+    "updatedAt": "2026-12-08T02:39:07.734Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-74",
     "path": "/projects/st-ives",
-    "type": "page",
+    "type": "projects",
     "title": "St Ives Stormwater Line and Pits | Apex Plumbing Project",
     "seoTitle": "St Ives Stormwater Line and Pits | Apex Plumbing Project",
     "seoDescription": "A stormwater line re-run in St Ives, with new stormwater pits installed and the downpipes diverted into them so rain gets away from the house.",
@@ -1189,7 +1189,7 @@
     "status": "draft",
     "createdAt": "2026-12-08T02:37:59.024Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-08T02:37:59.024Z",
+    "updatedAt": "2026-12-08T02:39:07.734Z",
     "updatedBy": "joshua"
   }
 ]
