@@ -906,7 +906,7 @@
   {
     "id": "pg-57",
     "path": "/terms-and-conditions",
-    "type": "sectors",
+    "type": "page",
     "title": "Terms and Conditions | Apex Plumbing Solutions",
     "seoTitle": "Terms and Conditions | Apex Plumbing Solutions",
     "seoDescription": "Terms and conditions for quotes, bookings and plumbing work carried out by Apex Plumbing Solutions, NSW licence 306733C.",
@@ -914,10 +914,10 @@
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
     "status": "published",
-    "category": "Sectors",
+    "category": "Legal",
     "createdAt": "2026-12-08T02:32:56.543Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-08T02:33:42.364Z",
+    "updatedAt": "2026-12-08T02:34:14.007Z",
     "updatedBy": "joshua"
   }
 ]
