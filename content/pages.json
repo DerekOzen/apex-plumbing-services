@@ -13,7 +13,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-with-apex-truck.webp",
+    "featuredImageAlt": "Apex plumber in uniform beside the branded Apex Plumbing truck"
   },
   {
     "id": "pg-274",
@@ -29,7 +31,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-car-park-pipework.webp",
+    "featuredImageAlt": "Apex plumber working on pipework in a building car park"
   },
   {
     "id": "pg-275",
@@ -45,7 +49,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Wipes that should go in the bin, not the toilet"
   },
   {
     "id": "pg-276",
@@ -61,7 +67,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Waste pipes under a sink"
   },
   {
     "id": "pg-277",
@@ -77,7 +85,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A new gas meter assembly installed on a house"
   },
   {
     "id": "pg-278",
@@ -93,7 +103,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Apex plumber and ute on a renovation site"
   },
   {
     "id": "pg-279",
@@ -109,7 +121,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/bbq-gas-bayonet.webp",
+    "featuredImageAlt": "An outdoor BBQ gas bayonet"
   },
   {
     "id": "pg-280",
@@ -125,7 +139,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbers-drain-camera-inspection.webp",
+    "featuredImageAlt": "Apex plumbers feeding a drain camera into a sewer line"
   },
   {
     "id": "pg-281",
@@ -141,7 +157,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A storage hot water system"
   },
   {
     "id": "pg-282",
@@ -157,7 +175,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Reading a water meter for a leak test"
   },
   {
     "id": "pg-283",
@@ -173,7 +193,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Hydro jetting hose reel set up at a drain grate"
   },
   {
     "id": "pg-284",
@@ -189,7 +211,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbers-cctv-drain-camera-site.webp",
+    "featuredImageAlt": "Apex plumbers running a drain camera through a sewer line"
   },
   {
     "id": "pg-285",
@@ -221,7 +245,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Washing machine drain hose at the standpipe"
   },
   {
     "id": "pg-287",
@@ -237,7 +263,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A corroded water pipe that has burst, exposed in a trench"
   },
   {
     "id": "pg-288",
@@ -253,7 +281,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/gas-cooktop-installed.webp",
+    "featuredImageAlt": "A gas cooktop installation"
   },
   {
     "id": "pg-289",
@@ -269,7 +299,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/gas-oven-installed.webp",
+    "featuredImageAlt": "A gas oven installation"
   },
   {
     "id": "pg-290",
@@ -285,7 +317,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A gas cooktop burner and its isolation valve"
   },
   {
     "id": "pg-291",
@@ -301,7 +335,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A heat pump hot water system installed at a Sydney home"
   },
   {
     "id": "pg-292",
@@ -317,7 +353,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A tempering valve on a hot water outlet"
   },
   {
     "id": "pg-293",
@@ -333,7 +371,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A toilet suite in a Sydney bathroom"
   },
   {
     "id": "pg-294",
@@ -349,7 +389,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A dripping tap"
   },
   {
     "id": "pg-295",
@@ -365,7 +407,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Inside a toilet cistern showing the inlet and flush valves"
   },
   {
     "id": "pg-296",
@@ -381,7 +425,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A gas meter assembly on the side of a house"
   },
   {
     "id": "pg-297",
@@ -397,7 +443,9 @@
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Broken roof tiles being repaired"
   },
   {
     "id": "pg-298",
@@ -413,7 +461,9 @@
     "createdAt": "2026-12-08T07:43:57.485Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A backflow prevention device at a property boundary"
   },
   {
     "id": "pg-299",
@@ -429,7 +479,9 @@
     "createdAt": "2026-12-08T07:43:57.485Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A water filter system"
   },
   {
     "id": "pg-300",
@@ -445,7 +497,9 @@
     "createdAt": "2026-12-08T07:43:57.485Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Tree roots growing inside a sewer pipe"
   },
   {
     "id": "pg-301",
@@ -461,7 +515,9 @@
     "createdAt": "2026-12-08T07:43:57.485Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A water filter system installed under a kitchen sink"
   },
   {
     "id": "pg-302",
@@ -477,7 +533,9 @@
     "createdAt": "2026-12-08T07:43:57.485Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Reading a water meter for a leak test"
   },
   {
     "id": "pg-303",
@@ -493,7 +551,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Inside a toilet cistern"
   },
   {
     "id": "pg-304",
@@ -509,7 +569,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A toilet cistern"
   },
   {
     "id": "pg-305",
@@ -525,7 +587,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "An Apex plumber in uniform"
   },
   {
     "id": "pg-306",
@@ -541,7 +605,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "The waste trap and pipes under a kitchen sink"
   },
   {
     "id": "pg-307",
@@ -557,7 +623,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Inside a toilet cistern"
   },
   {
     "id": "pg-308",
@@ -573,7 +641,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A shower tap washer or cartridge being replaced"
   },
   {
     "id": "pg-309",
@@ -589,7 +659,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Toilet seat hinges and fixing bolts"
   },
   {
     "id": "pg-310",
@@ -605,7 +677,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Inside a toilet cistern"
   },
   {
     "id": "pg-311",
@@ -621,7 +695,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A storage hot water system"
   },
   {
     "id": "pg-312",
@@ -637,7 +713,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Valves fitted at a water meter"
   },
   {
     "id": "pg-313",
@@ -653,7 +731,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A whole house water filtration system on an outside wall"
   },
   {
     "id": "pg-314",
@@ -669,7 +749,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A tap with a seized handle"
   },
   {
     "id": "pg-315",
@@ -685,7 +767,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A flexible gas connector behind a cooker"
   },
   {
     "id": "pg-316",
@@ -701,7 +785,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Reading a water meter"
   },
   {
     "id": "pg-317",
@@ -717,7 +803,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A fridge water filter cartridge and line"
   },
   {
     "id": "pg-318",
@@ -733,7 +821,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A dripping basin tap"
   },
   {
     "id": "pg-319",
@@ -749,7 +839,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Water pipes secured with saddle clips"
   },
   {
     "id": "pg-320",
@@ -765,7 +857,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A toilet suite in a bathroom"
   },
   {
     "id": "pg-321",
@@ -781,7 +875,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-truck-jetter-reels.webp",
+    "featuredImageAlt": "Apex truck loaded with drain jetter hose reels"
   },
   {
     "id": "pg-322",
@@ -798,7 +894,9 @@
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:45:55.368Z",
     "updatedBy": "joshua",
-    "isHome": true
+    "isHome": true,
+    "featuredImage": "/uploads/apex-hero-branded-fleet-bg.webp",
+    "featuredImageAlt": "Google Reviews, five stars"
   },
   {
     "id": "pg-323",
@@ -814,7 +912,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/irrigation-system-installed.webp",
+    "featuredImageAlt": "A garden irrigation system"
   },
   {
     "id": "pg-324",
@@ -830,7 +930,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Apex plumber working under a basin"
   },
   {
     "id": "pg-325",
@@ -846,7 +948,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A bath drain with a pop-up stopper"
   },
   {
     "id": "pg-326",
@@ -862,7 +966,9 @@
     "createdAt": "2026-12-08T07:45:10.179Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Broken roof tiles being repaired on a Sydney roof"
   },
   {
     "id": "pg-327",
@@ -894,7 +1000,9 @@
     "createdAt": "2026-12-08T07:45:18.167Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-mates.webp",
+    "featuredImageAlt": "Apex Plumbing van in full livery"
   },
   {
     "id": "pg-329",
@@ -910,7 +1018,9 @@
     "createdAt": "2026-12-08T07:45:18.167Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A corroded water pipe that has burst, exposed in a trench"
   },
   {
     "id": "pg-330",
@@ -927,7 +1037,9 @@
     "createdAt": "2026-12-08T07:45:18.167Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-truck-and-excavator-hero.webp",
+    "featuredImageAlt": "Apex truck and excavator on a Sydney job"
   },
   {
     "id": "pg-331",
@@ -943,7 +1055,9 @@
     "createdAt": "2026-12-08T07:45:18.167Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A cracked clay sewer pipe beside a new PVC section"
   },
   {
     "id": "pg-332",
@@ -959,7 +1073,9 @@
     "createdAt": "2026-12-08T07:45:18.167Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-333",
@@ -975,7 +1091,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-334",
@@ -991,7 +1109,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-335",
@@ -1007,7 +1127,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-336",
@@ -1023,7 +1145,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-337",
@@ -1039,7 +1163,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-338",
@@ -1055,7 +1181,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-339",
@@ -1071,7 +1199,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-340",
@@ -1087,7 +1217,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-341",
@@ -1103,7 +1235,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-342",
@@ -1119,7 +1253,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-343",
@@ -1135,7 +1271,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-344",
@@ -1151,7 +1289,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-345",
@@ -1167,7 +1307,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-346",
@@ -1183,7 +1325,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-347",
@@ -1199,7 +1343,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-348",
@@ -1215,7 +1361,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-349",
@@ -1231,7 +1379,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-350",
@@ -1247,7 +1397,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-351",
@@ -1263,7 +1415,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-352",
@@ -1279,7 +1433,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-353",
@@ -1295,7 +1451,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-354",
@@ -1311,7 +1469,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-355",
@@ -1327,7 +1487,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-356",
@@ -1343,7 +1505,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-357",
@@ -1359,7 +1523,9 @@
     "createdAt": "2026-12-08T07:50:21.387Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-358",
@@ -1375,7 +1541,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-359",
@@ -1391,7 +1559,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-360",
@@ -1407,7 +1577,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-361",
@@ -1423,7 +1595,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-362",
@@ -1439,7 +1613,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-363",
@@ -1455,7 +1631,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-364",
@@ -1471,7 +1649,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-365",
@@ -1487,7 +1667,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-366",
@@ -1503,7 +1685,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-367",
@@ -1519,7 +1703,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-368",
@@ -1535,7 +1721,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-369",
@@ -1551,7 +1739,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-370",
@@ -1567,7 +1757,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-371",
@@ -1583,7 +1775,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-372",
@@ -1599,7 +1793,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-373",
@@ -1615,7 +1811,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-374",
@@ -1631,7 +1829,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-375",
@@ -1647,7 +1847,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-376",
@@ -1663,7 +1865,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-377",
@@ -1679,7 +1883,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-378",
@@ -1695,7 +1901,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-379",
@@ -1711,7 +1919,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-380",
@@ -1727,7 +1937,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-381",
@@ -1743,7 +1955,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-382",
@@ -1759,7 +1973,9 @@
     "createdAt": "2026-12-08T07:50:31.607Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-383",
@@ -1775,7 +1991,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-384",
@@ -1791,7 +2009,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-385",
@@ -1807,7 +2027,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-386",
@@ -1823,7 +2045,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-387",
@@ -1839,7 +2063,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-388",
@@ -1855,7 +2081,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-389",
@@ -1871,7 +2099,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-390",
@@ -1887,7 +2117,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-391",
@@ -1903,7 +2135,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-392",
@@ -1919,7 +2153,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-393",
@@ -1935,7 +2171,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-394",
@@ -1951,7 +2189,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-395",
@@ -1967,7 +2207,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-396",
@@ -1983,7 +2225,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-397",
@@ -1999,7 +2243,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-398",
@@ -2015,7 +2261,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-399",
@@ -2031,7 +2279,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-400",
@@ -2047,7 +2297,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-401",
@@ -2063,7 +2315,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-402",
@@ -2079,7 +2333,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-403",
@@ -2095,7 +2351,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-404",
@@ -2111,7 +2369,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-405",
@@ -2127,7 +2387,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-406",
@@ -2143,7 +2405,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-407",
@@ -2159,7 +2423,9 @@
     "createdAt": "2026-12-08T07:50:47.836Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-408",
@@ -2175,7 +2441,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-409",
@@ -2191,7 +2459,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-410",
@@ -2207,7 +2477,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-411",
@@ -2223,7 +2495,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-412",
@@ -2239,7 +2513,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-413",
@@ -2255,7 +2531,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-414",
@@ -2271,7 +2549,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-415",
@@ -2287,7 +2567,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-416",
@@ -2303,7 +2585,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-417",
@@ -2319,7 +2603,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-418",
@@ -2335,7 +2621,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-419",
@@ -2351,7 +2639,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-420",
@@ -2367,7 +2657,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-421",
@@ -2383,7 +2675,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-422",
@@ -2399,7 +2693,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-423",
@@ -2415,7 +2711,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-424",
@@ -2431,7 +2729,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-425",
@@ -2447,7 +2747,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-426",
@@ -2463,7 +2765,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-427",
@@ -2479,7 +2783,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-428",
@@ -2495,7 +2801,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-429",
@@ -2511,7 +2819,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-430",
@@ -2527,7 +2837,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-431",
@@ -2543,7 +2855,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-432",
@@ -2559,7 +2873,9 @@
     "createdAt": "2026-12-08T07:51:00.033Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-433",
@@ -2575,7 +2891,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-434",
@@ -2591,7 +2909,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-435",
@@ -2607,7 +2927,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-436",
@@ -2623,7 +2945,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-437",
@@ -2639,7 +2963,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-438",
@@ -2655,7 +2981,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-439",
@@ -2671,7 +2999,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-440",
@@ -2687,7 +3017,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-van-phone-number-livery.webp",
+    "featuredImageAlt": "Apex Plumbing van showing the 1300 096 668 number"
   },
   {
     "id": "pg-441",
@@ -2703,7 +3035,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-442",
@@ -2719,7 +3053,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-443",
@@ -2735,7 +3071,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-444",
@@ -2751,7 +3089,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-445",
@@ -2767,7 +3107,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-446",
@@ -2783,7 +3125,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-447",
@@ -2799,7 +3143,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-and-plumber-on-site.webp",
+    "featuredImageAlt": "Apex plumber with the branded ute on site"
   },
   {
     "id": "pg-448",
@@ -2815,7 +3161,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-449",
@@ -2831,7 +3179,9 @@
     "createdAt": "2026-12-08T07:51:13.330Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-beside-branded-ute.webp",
+    "featuredImageAlt": "Apex plumber beside a branded Apex Plumbing ute"
   },
   {
     "id": "pg-450",
@@ -2847,7 +3197,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Apex plumber inspecting a problem by torchlight after hours"
   },
   {
     "id": "pg-451",
@@ -2863,7 +3215,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/pressure-reducing-valve-at-meter.webp",
+    "featuredImageAlt": "A pressure reducing valve at the water meter"
   },
   {
     "id": "pg-452",
@@ -2896,7 +3250,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/project-epping-stormwater.webp",
+    "featuredImageAlt": "The Epping stormwater job"
   },
   {
     "id": "pg-454",
@@ -2913,7 +3269,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-lidcombe-water-filtration-job.webp",
+    "featuredImageAlt": "Whole-house water filtration system installed on an outside wall in Lidcombe"
   },
   {
     "id": "pg-455",
@@ -2930,7 +3288,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/project-lindfield-underground-leak.webp",
+    "featuredImageAlt": "The Lindfield underground leak job"
   },
   {
     "id": "pg-456",
@@ -2947,7 +3307,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/project-longueville-gas-hot-water.webp",
+    "featuredImageAlt": "The Longueville gas hot water job"
   },
   {
     "id": "pg-457",
@@ -2964,7 +3326,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/project-south-coogee-wall-heaters.webp",
+    "featuredImageAlt": "The South Coogee gas heater job"
   },
   {
     "id": "pg-458",
@@ -2981,7 +3345,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/project-st-ives-stormwater.webp",
+    "featuredImageAlt": "The St Ives stormwater job"
   },
   {
     "id": "pg-459",
@@ -2997,7 +3363,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-badge-google-reviews.webp",
+    "featuredImageAlt": "Google Reviews"
   },
   {
     "id": "pg-460",
@@ -3014,7 +3382,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-under-basin-uniform.webp",
+    "featuredImageAlt": "Apex plumber working under a bathroom basin in a unit"
   },
   {
     "id": "pg-461",
@@ -3031,7 +3401,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-truck-and-excavator-trailer.webp",
+    "featuredImageAlt": "Apex truck towing the company excavator on a trailer"
   },
   {
     "id": "pg-462",
@@ -3048,7 +3420,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/burst-water-main-repair-trench.webp",
+    "featuredImageAlt": "Burst water pipe exposed in a trench for repair"
   },
   {
     "id": "pg-463",
@@ -3065,7 +3439,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbing-ute-on-sydney-street.webp",
+    "featuredImageAlt": "Apex Plumbing ute parked on a Sydney street"
   },
   {
     "id": "pg-464",
@@ -3082,7 +3458,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-kitchen-sink-uniform.webp",
+    "featuredImageAlt": "Apex plumber working under a kitchen sink in a Sydney home"
   },
   {
     "id": "pg-465",
@@ -3099,7 +3477,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-car-park-pipework.webp",
+    "featuredImageAlt": "Apex plumber working on pipework in a building car park"
   },
   {
     "id": "pg-466",
@@ -3115,7 +3495,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-car-park-pipework.webp",
+    "featuredImageAlt": "Apex plumber working on pipework in a building car park"
   },
   {
     "id": "pg-467",
@@ -3131,7 +3513,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbers-drain-camera-inspection.webp",
+    "featuredImageAlt": "Apex plumbers feeding a drain camera into a sewer on site"
   },
   {
     "id": "pg-468",
@@ -3147,7 +3531,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-kitchen-sink-uniform.webp",
+    "featuredImageAlt": "Apex plumber in uniform working under a kitchen sink"
   },
   {
     "id": "pg-469",
@@ -3163,7 +3549,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/tree-roots-exposed-in-sewer-dig.webp",
+    "featuredImageAlt": "Tree roots exposed around an old sewer pipe"
   },
   {
     "id": "pg-470",
@@ -3179,7 +3567,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/blocked-floor-waste-dye-test-sydney.webp",
+    "featuredImageAlt": "Bathroom floor waste with dye during a drain test"
   },
   {
     "id": "pg-471",
@@ -3195,7 +3585,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-clearing-stormwater-grate.webp",
+    "featuredImageAlt": "Apex plumber in hi-vis clearing a blocked stormwater grate"
   },
   {
     "id": "pg-472",
@@ -3211,7 +3603,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-under-basin-uniform.webp",
+    "featuredImageAlt": "Apex plumber in uniform working in a bathroom"
   },
   {
     "id": "pg-473",
@@ -3227,7 +3621,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/corroded-burst-pipe-in-trench.webp",
+    "featuredImageAlt": "Corroded water pipe burst in a flooded trench"
   },
   {
     "id": "pg-474",
@@ -3243,7 +3639,9 @@
     "createdAt": "2026-12-08T07:55:57.534Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/commercial-plumbing-school-hall-lift.webp",
+    "featuredImageAlt": "Apex plumber working from a lift in a school hall"
   },
   {
     "id": "pg-475",
@@ -3259,7 +3657,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-torch-after-hours-inspection.webp",
+    "featuredImageAlt": "Apex plumber using a torch to inspect pipework after dark"
   },
   {
     "id": "pg-476",
@@ -3275,7 +3675,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/gas-meter-assembly-new-install.webp",
+    "featuredImageAlt": "Gas meter and pipework outside a Sydney property"
   },
   {
     "id": "pg-477",
@@ -3291,7 +3693,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/copper-gas-line-installation.webp",
+    "featuredImageAlt": "New copper gas line installed along a wall"
   },
   {
     "id": "pg-478",
@@ -3307,7 +3711,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/heat-pump-hot-water-installation-sydney.webp",
+    "featuredImageAlt": "Heat pump hot water system installed beside a Sydney house"
   },
   {
     "id": "pg-479",
@@ -3323,7 +3729,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/old-gas-hot-water-heater-failed.webp",
+    "featuredImageAlt": "Old corroded gas hot water heater that has stopped working"
   },
   {
     "id": "pg-480",
@@ -3339,7 +3747,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/storage-hot-water-system-installed.webp",
+    "featuredImageAlt": "New storage hot water system installed outside a Sydney home"
   },
   {
     "id": "pg-481",
@@ -3355,7 +3765,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/storage-hot-water-system-installed.webp",
+    "featuredImageAlt": "New storage hot water system installed outside a Sydney home"
   },
   {
     "id": "pg-482",
@@ -3371,7 +3783,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/leaking-water-service-pipe-trench.webp",
+    "featuredImageAlt": "Water service pipe leaking into a dug-out trench"
   },
   {
     "id": "pg-483",
@@ -3387,7 +3801,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/roof-leak-repair-broken-tiles.webp",
+    "featuredImageAlt": "Broken roof tiles lifted to trace a roof leak"
   },
   {
     "id": "pg-484",
@@ -3403,7 +3819,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/under-sink-waste-and-tap-plumbing.webp",
+    "featuredImageAlt": "Kitchen tap and waste plumbing under a sink"
   },
   {
     "id": "pg-485",
@@ -3419,7 +3837,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumbers-cctv-drain-camera-site.webp",
+    "featuredImageAlt": "Apex plumbers running a drain camera through a sewer line"
   },
   {
     "id": "pg-486",
@@ -3435,7 +3855,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-car-park-pipework.webp",
+    "featuredImageAlt": "Apex plumber checking pipework in a building car park"
   },
   {
     "id": "pg-487",
@@ -3451,7 +3873,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/rainwater-tank-installation.webp",
+    "featuredImageAlt": "A rainwater tank installation"
   },
   {
     "id": "pg-488",
@@ -3467,7 +3891,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/bathroom-renovation-rough-in.webp",
+    "featuredImageAlt": "A bathroom renovation rough-in"
   },
   {
     "id": "pg-489",
@@ -3483,7 +3909,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/gutter-replacement-roof.webp",
+    "featuredImageAlt": "A new gutter and downpipe"
   },
   {
     "id": "pg-490",
@@ -3499,7 +3927,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/new-mixer-tap-installed.webp",
+    "featuredImageAlt": "A new kitchen mixer tap"
   },
   {
     "id": "pg-491",
@@ -3515,7 +3945,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/new-toilet-installed.webp",
+    "featuredImageAlt": "A new toilet installation"
   },
   {
     "id": "pg-492",
@@ -3531,7 +3963,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-under-basin-uniform.webp",
+    "featuredImageAlt": "Apex plumber in uniform working on bathroom plumbing"
   },
   {
     "id": "pg-493",
@@ -3547,7 +3981,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/water-filter-system-installed.webp",
+    "featuredImageAlt": "Whole-house water filter system installed on an outside wall"
   },
   {
     "id": "pg-494",
@@ -3563,7 +3999,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Apex plumber clearing a stormwater grate"
   },
   {
     "id": "pg-495",
@@ -3579,7 +4017,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-mates.webp",
+    "featuredImageAlt": "Apex plumber beside a branded ute"
   },
   {
     "id": "pg-496",
@@ -3595,7 +4035,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A continuous flow gas hot water unit on an outside wall"
   },
   {
     "id": "pg-497",
@@ -3611,7 +4053,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A Sydney strata apartment building"
   },
   {
     "id": "pg-498",
@@ -3627,7 +4071,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A testable backflow prevention device at a property boundary"
   },
   {
     "id": "pg-499",
@@ -3643,7 +4089,9 @@
     "createdAt": "2026-12-08T07:56:16.401Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/storage-hot-water-system-installed.webp",
+    "featuredImageAlt": "Hot water system with a tempering valve on the outlet"
   },
   {
     "id": "pg-500",
@@ -3676,7 +4124,9 @@
     "createdBy": "joshua",
     "updatedAt": "2026-12-11T00:56:20.496Z",
     "updatedBy": "joshua",
-    "noindex": true
+    "noindex": true,
+    "featuredImage": "/uploads/apex-hero-bg-mates.webp",
+    "featuredImageAlt": "Apex plumber standing in front of the Apex truck"
   },
   {
     "id": "pg-502",
@@ -3692,7 +4142,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "New pipe laid in a trench"
   },
   {
     "id": "pg-503",
@@ -3708,7 +4160,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/storage-hot-water-system-installed.webp",
+    "featuredImageAlt": "Storage hot water system installed outside a Sydney home"
   },
   {
     "id": "pg-504",
@@ -3724,7 +4178,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "The waste trap and pipes under a sink"
   },
   {
     "id": "pg-505",
@@ -3740,7 +4196,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A storage hot water system outside a home"
   },
   {
     "id": "pg-506",
@@ -3756,7 +4214,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A new mixer tap"
   },
   {
     "id": "pg-507",
@@ -3772,7 +4232,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A leaking water service pipe exposed in a trench"
   },
   {
     "id": "pg-508",
@@ -3788,7 +4250,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A rainwater tank installed beside a house"
   },
   {
     "id": "pg-509",
@@ -3804,7 +4268,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Lengths of plastic pipe on a job site"
   },
   {
     "id": "pg-510",
@@ -3820,7 +4286,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "An old gas storage hot water heater that has failed"
   },
   {
     "id": "pg-511",
@@ -3836,7 +4304,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Apex plumber at a kitchen sink"
   },
   {
     "id": "pg-512",
@@ -3852,7 +4322,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A gas cooktop burner"
   },
   {
     "id": "pg-513",
@@ -3868,7 +4340,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Inside a toilet cistern"
   },
   {
     "id": "pg-514",
@@ -3884,7 +4358,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A dye test running through a bathroom floor waste"
   },
   {
     "id": "pg-515",
@@ -3900,7 +4376,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A backflow prevention device"
   },
   {
     "id": "pg-516",
@@ -3916,7 +4394,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Poly, steel and concrete rainwater tanks side by side"
   },
   {
     "id": "pg-517",
@@ -3932,7 +4412,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A rainwater tank installation"
   },
   {
     "id": "pg-518",
@@ -3948,7 +4430,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A continuous flow hot water unit"
   },
   {
     "id": "pg-519",
@@ -3964,7 +4448,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Apex plumber and ute on site"
   },
   {
     "id": "pg-520",
@@ -3980,7 +4466,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A burst water pipe being repaired in a trench"
   },
   {
     "id": "pg-521",
@@ -3996,7 +4484,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Apex plumber working under a basin"
   },
   {
     "id": "pg-522",
@@ -4012,7 +4502,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A sump pump in a drainage pit"
   },
   {
     "id": "pg-523",
@@ -4028,7 +4520,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A dripping basin tap"
   },
   {
     "id": "pg-524",
@@ -4044,7 +4538,9 @@
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A flexible gas connector behind a cooker"
   },
   {
     "id": "pg-525",
@@ -4060,7 +4556,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A roof penetration and flashing"
   },
   {
     "id": "pg-526",
@@ -4076,7 +4574,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A water meter and stop tap"
   },
   {
     "id": "pg-527",
@@ -4092,7 +4592,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A burst water pipe being repaired"
   },
   {
     "id": "pg-528",
@@ -4108,7 +4610,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Tree roots exposed around an old sewer pipe during a dig"
   },
   {
     "id": "pg-529",
@@ -4124,7 +4628,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Insulated pipes with foam lagging"
   },
   {
     "id": "pg-530",
@@ -4140,7 +4646,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A cracked clay sewer pipe beside a new PVC section"
   },
   {
     "id": "pg-531",
@@ -4156,7 +4664,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A new stormwater pit being concreted in a backyard"
   },
   {
     "id": "pg-532",
@@ -4172,7 +4682,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-plumber-with-apex-truck.webp",
+    "featuredImageAlt": "Tree roots exposed around an old sewer pipe during a dig"
   },
   {
     "id": "pg-533",
@@ -4188,7 +4700,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Waste pipes and trap under a sink"
   },
   {
     "id": "pg-534",
@@ -4204,7 +4718,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A dye test running through a bathroom floor waste"
   },
   {
     "id": "pg-535",
@@ -4220,7 +4736,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "An old hot water storage tank"
   },
   {
     "id": "pg-536",
@@ -4236,7 +4754,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A food waste disposer under a kitchen sink"
   },
   {
     "id": "pg-537",
@@ -4252,7 +4772,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A leaking pipe exposed under a house"
   },
   {
     "id": "pg-538",
@@ -4268,7 +4790,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A corroded water pipe"
   },
   {
     "id": "pg-539",
@@ -4284,7 +4808,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A kitchen sink that has dropped from the benchtop"
   },
   {
     "id": "pg-540",
@@ -4300,7 +4826,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A water filter system under a sink"
   },
   {
     "id": "pg-541",
@@ -4316,7 +4844,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A water filter system"
   },
   {
     "id": "pg-542",
@@ -4332,7 +4862,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Apex plumber working at a kitchen sink"
   },
   {
     "id": "pg-543",
@@ -4348,7 +4880,9 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "A shower mixer running cold"
   },
   {
     "id": "pg-544",
@@ -4364,6 +4898,8 @@
     "createdAt": "2026-12-08T07:56:43.030Z",
     "createdBy": "joshua",
     "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedBy": "joshua",
+    "featuredImage": "/uploads/apex-hero-bg-guides.webp",
+    "featuredImageAlt": "Apex plumber clearing a stormwater grate"
   }
 ]
