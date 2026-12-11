@@ -3674,8 +3674,9 @@
     "status": "published",
     "createdAt": "2026-12-08T07:56:26.549Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-11T00:56:20.496Z",
+    "updatedBy": "joshua",
+    "noindex": true
   },
   {
     "id": "pg-502",
