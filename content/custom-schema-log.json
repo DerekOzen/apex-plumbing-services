@@ -1,0 +1,403 @@
+{
+  "batches": [
+    {
+      "batchId": "csg-mxib7lv4-frmw",
+      "at": "2026-12-11T01:30:49.072Z",
+      "count": 98,
+      "changes": [
+        {
+          "path": "/",
+          "newRecordId": "SCHEMA-APEX-001"
+        },
+        {
+          "path": "/mates-club",
+          "newRecordId": "SCHEMA-APEX-002"
+        },
+        {
+          "path": "/plumber-lidcombe",
+          "newRecordId": "SCHEMA-APEX-003"
+        },
+        {
+          "path": "/service/blocked-drains",
+          "newRecordId": "SCHEMA-APEX-004"
+        },
+        {
+          "path": "/thank-you",
+          "newRecordId": "SCHEMA-APEX-005"
+        },
+        {
+          "path": "/why-does-my-drain-keep-blocking",
+          "newRecordId": "SCHEMA-APEX-006"
+        },
+        {
+          "path": "/service/burst-pipe-repairs",
+          "newRecordId": "SCHEMA-APEX-007"
+        },
+        {
+          "path": "/service/commercial-plumbing",
+          "newRecordId": "SCHEMA-APEX-008"
+        },
+        {
+          "path": "/service/emergency-plumber",
+          "newRecordId": "SCHEMA-APEX-009"
+        },
+        {
+          "path": "/service/gas-plumber",
+          "newRecordId": "SCHEMA-APEX-010"
+        },
+        {
+          "path": "/service/hot-water-systems",
+          "newRecordId": "SCHEMA-APEX-011"
+        },
+        {
+          "path": "/service/leak-detection",
+          "newRecordId": "SCHEMA-APEX-012"
+        },
+        {
+          "path": "/service/leaking-roof-repairs",
+          "newRecordId": "SCHEMA-APEX-013"
+        },
+        {
+          "path": "/service/pipe-relining",
+          "newRecordId": "SCHEMA-APEX-014"
+        },
+        {
+          "path": "/service/plumbing-maintenance",
+          "newRecordId": "SCHEMA-APEX-015"
+        },
+        {
+          "path": "/service/toilet-repairs",
+          "newRecordId": "SCHEMA-APEX-016"
+        },
+        {
+          "path": "/cctv-drain-camera-inspection",
+          "newRecordId": "SCHEMA-APEX-017"
+        },
+        {
+          "path": "/hydro-jet-drain-cleaning",
+          "newRecordId": "SCHEMA-APEX-018"
+        },
+        {
+          "path": "/service/blocked-kitchen-sink",
+          "newRecordId": "SCHEMA-APEX-019"
+        },
+        {
+          "path": "/service/blocked-sewer",
+          "newRecordId": "SCHEMA-APEX-020"
+        },
+        {
+          "path": "/service/blocked-shower-drain",
+          "newRecordId": "SCHEMA-APEX-021"
+        },
+        {
+          "path": "/service/blocked-stormwater-drains",
+          "newRecordId": "SCHEMA-APEX-022"
+        },
+        {
+          "path": "/service/blocked-toilet",
+          "newRecordId": "SCHEMA-APEX-023"
+        },
+        {
+          "path": "/service/heat-pump-hot-water",
+          "newRecordId": "SCHEMA-APEX-024"
+        },
+        {
+          "path": "/service/hot-water-repairs",
+          "newRecordId": "SCHEMA-APEX-025"
+        },
+        {
+          "path": "/service/hot-water-replacement",
+          "newRecordId": "SCHEMA-APEX-026"
+        },
+        {
+          "path": "/tempering-valve-replacement",
+          "newRecordId": "SCHEMA-APEX-027"
+        },
+        {
+          "path": "/annual-backflow-testing",
+          "newRecordId": "SCHEMA-APEX-028"
+        },
+        {
+          "path": "/bbq-gas-fittings",
+          "newRecordId": "SCHEMA-APEX-029"
+        },
+        {
+          "path": "/gas-cooktop-installation",
+          "newRecordId": "SCHEMA-APEX-030"
+        },
+        {
+          "path": "/gas-oven-installation",
+          "newRecordId": "SCHEMA-APEX-031"
+        },
+        {
+          "path": "/irrigation-system-installation",
+          "newRecordId": "SCHEMA-APEX-032"
+        },
+        {
+          "path": "/pressure-reducing-valve-replacement-sydney",
+          "newRecordId": "SCHEMA-APEX-033"
+        },
+        {
+          "path": "/service/backflow-prevention",
+          "newRecordId": "SCHEMA-APEX-034"
+        },
+        {
+          "path": "/service/gas-leak-detection",
+          "newRecordId": "SCHEMA-APEX-035"
+        },
+        {
+          "path": "/service/leaking-tap-repairs",
+          "newRecordId": "SCHEMA-APEX-036"
+        },
+        {
+          "path": "/service/rainwater-tank",
+          "newRecordId": "SCHEMA-APEX-037"
+        },
+        {
+          "path": "/service/renovation-plumbing",
+          "newRecordId": "SCHEMA-APEX-038"
+        },
+        {
+          "path": "/service/roof-plumbing",
+          "newRecordId": "SCHEMA-APEX-039"
+        },
+        {
+          "path": "/service/tap-replacement",
+          "newRecordId": "SCHEMA-APEX-040"
+        },
+        {
+          "path": "/service/toilet-installation",
+          "newRecordId": "SCHEMA-APEX-041"
+        },
+        {
+          "path": "/service/water-filters",
+          "newRecordId": "SCHEMA-APEX-042"
+        },
+        {
+          "path": "/water-heater-anode-replacement",
+          "newRecordId": "SCHEMA-APEX-043"
+        },
+        {
+          "path": "/about-us",
+          "newRecordId": "SCHEMA-APEX-044"
+        },
+        {
+          "path": "/blogs",
+          "newRecordId": "SCHEMA-APEX-045"
+        },
+        {
+          "path": "/contact",
+          "newRecordId": "SCHEMA-APEX-046"
+        },
+        {
+          "path": "/locations",
+          "newRecordId": "SCHEMA-APEX-047"
+        },
+        {
+          "path": "/our-projects",
+          "newRecordId": "SCHEMA-APEX-048"
+        },
+        {
+          "path": "/privacy-policy",
+          "newRecordId": "SCHEMA-APEX-049"
+        },
+        {
+          "path": "/reviews",
+          "newRecordId": "SCHEMA-APEX-050"
+        },
+        {
+          "path": "/sectors/apartment-plumbing",
+          "newRecordId": "SCHEMA-APEX-051"
+        },
+        {
+          "path": "/sectors/industrial-plumbing",
+          "newRecordId": "SCHEMA-APEX-052"
+        },
+        {
+          "path": "/sectors/insurance-plumbing",
+          "newRecordId": "SCHEMA-APEX-053"
+        },
+        {
+          "path": "/sectors/real-estate-plumbing",
+          "newRecordId": "SCHEMA-APEX-054"
+        },
+        {
+          "path": "/sectors/residential-plumbing",
+          "newRecordId": "SCHEMA-APEX-055"
+        },
+        {
+          "path": "/sectors/strata-plumbing",
+          "newRecordId": "SCHEMA-APEX-056"
+        },
+        {
+          "path": "/terms-and-conditions",
+          "newRecordId": "SCHEMA-APEX-058"
+        },
+        {
+          "path": "/plumber-bankstown",
+          "newRecordId": "SCHEMA-APEX-059"
+        },
+        {
+          "path": "/plumber-bayside",
+          "newRecordId": "SCHEMA-APEX-060"
+        },
+        {
+          "path": "/plumber-blacktown",
+          "newRecordId": "SCHEMA-APEX-061"
+        },
+        {
+          "path": "/plumber-burwood",
+          "newRecordId": "SCHEMA-APEX-062"
+        },
+        {
+          "path": "/plumber-campbelltown",
+          "newRecordId": "SCHEMA-APEX-063"
+        },
+        {
+          "path": "/plumber-canada-bay",
+          "newRecordId": "SCHEMA-APEX-064"
+        },
+        {
+          "path": "/plumber-fairfield",
+          "newRecordId": "SCHEMA-APEX-065"
+        },
+        {
+          "path": "/plumber-hurstville",
+          "newRecordId": "SCHEMA-APEX-066"
+        },
+        {
+          "path": "/plumber-inner-west",
+          "newRecordId": "SCHEMA-APEX-067"
+        },
+        {
+          "path": "/plumber-liverpool",
+          "newRecordId": "SCHEMA-APEX-068"
+        },
+        {
+          "path": "/plumber-parramatta",
+          "newRecordId": "SCHEMA-APEX-069"
+        },
+        {
+          "path": "/projects/epping-nsw-2121",
+          "newRecordId": "SCHEMA-APEX-070"
+        },
+        {
+          "path": "/projects/lidcombe",
+          "newRecordId": "SCHEMA-APEX-071"
+        },
+        {
+          "path": "/projects/lindfield",
+          "newRecordId": "SCHEMA-APEX-072"
+        },
+        {
+          "path": "/projects/longueville",
+          "newRecordId": "SCHEMA-APEX-073"
+        },
+        {
+          "path": "/projects/south-coogee",
+          "newRecordId": "SCHEMA-APEX-074"
+        },
+        {
+          "path": "/projects/st-ives",
+          "newRecordId": "SCHEMA-APEX-075"
+        },
+        {
+          "path": "/plumber-abbotsford",
+          "newRecordId": "SCHEMA-APEX-076"
+        },
+        {
+          "path": "/plumber-auburn",
+          "newRecordId": "SCHEMA-APEX-077"
+        },
+        {
+          "path": "/plumber-carlingford",
+          "newRecordId": "SCHEMA-APEX-078"
+        },
+        {
+          "path": "/plumber-concord",
+          "newRecordId": "SCHEMA-APEX-079"
+        },
+        {
+          "path": "/plumber-croydon",
+          "newRecordId": "SCHEMA-APEX-080"
+        },
+        {
+          "path": "/plumber-drummoyne",
+          "newRecordId": "SCHEMA-APEX-081"
+        },
+        {
+          "path": "/plumber-enfield",
+          "newRecordId": "SCHEMA-APEX-082"
+        },
+        {
+          "path": "/plumber-epping",
+          "newRecordId": "SCHEMA-APEX-083"
+        },
+        {
+          "path": "/plumber-ermington",
+          "newRecordId": "SCHEMA-APEX-084"
+        },
+        {
+          "path": "/plumber-five-dock",
+          "newRecordId": "SCHEMA-APEX-085"
+        },
+        {
+          "path": "/plumber-girraween",
+          "newRecordId": "SCHEMA-APEX-086"
+        },
+        {
+          "path": "/plumber-granville",
+          "newRecordId": "SCHEMA-APEX-087"
+        },
+        {
+          "path": "/plumber-greystanes",
+          "newRecordId": "SCHEMA-APEX-088"
+        },
+        {
+          "path": "/plumber-guildford",
+          "newRecordId": "SCHEMA-APEX-089"
+        },
+        {
+          "path": "/plumber-homebush",
+          "newRecordId": "SCHEMA-APEX-090"
+        },
+        {
+          "path": "/plumber-merrylands",
+          "newRecordId": "SCHEMA-APEX-091"
+        },
+        {
+          "path": "/plumber-pendle-hill",
+          "newRecordId": "SCHEMA-APEX-092"
+        },
+        {
+          "path": "/plumber-rhodes",
+          "newRecordId": "SCHEMA-APEX-093"
+        },
+        {
+          "path": "/plumber-russell-lea",
+          "newRecordId": "SCHEMA-APEX-094"
+        },
+        {
+          "path": "/plumber-rydalmere",
+          "newRecordId": "SCHEMA-APEX-095"
+        },
+        {
+          "path": "/plumber-silverwater",
+          "newRecordId": "SCHEMA-APEX-096"
+        },
+        {
+          "path": "/plumber-strathfield",
+          "newRecordId": "SCHEMA-APEX-097"
+        },
+        {
+          "path": "/plumber-toongabbie",
+          "newRecordId": "SCHEMA-APEX-098"
+        },
+        {
+          "path": "/plumber-wentworthville",
+          "newRecordId": "SCHEMA-APEX-099"
+        }
+      ]
+    }
+  ]
+}
