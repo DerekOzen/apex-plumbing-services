@@ -1,6 +1,313 @@
 {
   "batches": [
     {
+      "batchId": "csg-mxib8wyr-8e72",
+      "at": "2026-12-11T01:31:50.115Z",
+      "count": 75,
+      "changes": [
+        {
+          "path": "/should-you-diy-clearing-of-blocked-stormwater-drains",
+          "newRecordId": "SCHEMA-APEX-199"
+        },
+        {
+          "path": "/storage-vs-continuous-flow-hot-water-systems",
+          "newRecordId": "SCHEMA-APEX-200"
+        },
+        {
+          "path": "/sydney-water-backflow-requirements-for-property-owners",
+          "newRecordId": "SCHEMA-APEX-201"
+        },
+        {
+          "path": "/what-are-some-common-reasons-for-a-slow-draining-sink",
+          "newRecordId": "SCHEMA-APEX-202"
+        },
+        {
+          "path": "/what-are-the-causes-of-loss-of-heat-in-a-system-of-hot-water",
+          "newRecordId": "SCHEMA-APEX-203"
+        },
+        {
+          "path": "/what-are-the-pros-and-cons-of-drinking-rainwater",
+          "newRecordId": "SCHEMA-APEX-204"
+        },
+        {
+          "path": "/what-are-the-signs-that-a-water-heater-needs-replacing",
+          "newRecordId": "SCHEMA-APEX-205"
+        },
+        {
+          "path": "/what-can-cause-tap-water-to-taste-or-smell-funny",
+          "newRecordId": "SCHEMA-APEX-206"
+        },
+        {
+          "path": "/what-is-the-best-material-for-a-rainwater-tank",
+          "newRecordId": "SCHEMA-APEX-207"
+        },
+        {
+          "path": "/what-to-do-if-you-have-a-burst-pipe",
+          "newRecordId": "SCHEMA-APEX-208"
+        },
+        {
+          "path": "/when-is-tap-replacement-preferred-over-leak-repair",
+          "newRecordId": "SCHEMA-APEX-209"
+        },
+        {
+          "path": "/which-trees-cause-the-most-pipe-damage",
+          "newRecordId": "SCHEMA-APEX-210"
+        },
+        {
+          "path": "/why-does-the-sink-gurgle-after-clearing-the-drain-blockage",
+          "newRecordId": "SCHEMA-APEX-211"
+        },
+        {
+          "path": "/why-does-your-drain-still-smell-even-after-being-unblocked",
+          "newRecordId": "SCHEMA-APEX-212"
+        },
+        {
+          "path": "/why-kitchen-sinks-keep-blocking-in-sydney-homes-and-how-to-prevent-it",
+          "newRecordId": "SCHEMA-APEX-213"
+        },
+        {
+          "path": "/why-your-shower-runs-cold-in-sydney-and-the-most-common-causes",
+          "newRecordId": "SCHEMA-APEX-214"
+        },
+        {
+          "path": "/are-flushable-wipes-actually-flushable",
+          "newRecordId": "SCHEMA-APEX-215"
+        },
+        {
+          "path": "/diagnosing-washing-machine-drain-problems",
+          "newRecordId": "SCHEMA-APEX-216"
+        },
+        {
+          "path": "/does-rusting-inside-pipes-lead-to-bursts",
+          "newRecordId": "SCHEMA-APEX-217"
+        },
+        {
+          "path": "/heat-pump-hot-water-in-sydney-how-the-2026-rebates-work-and-what-you-can-expect-to-pay",
+          "newRecordId": "SCHEMA-APEX-218"
+        },
+        {
+          "path": "/how-can-you-tell-if-your-gas-meter-is-faulty",
+          "newRecordId": "SCHEMA-APEX-219"
+        },
+        {
+          "path": "/how-do-tree-roots-get-into-your-drainage-system",
+          "newRecordId": "SCHEMA-APEX-220"
+        },
+        {
+          "path": "/how-does-an-air-gap-prevent-backflow-in-plumbing",
+          "newRecordId": "SCHEMA-APEX-221"
+        },
+        {
+          "path": "/how-to-increase-water-pressure-australia",
+          "newRecordId": "SCHEMA-APEX-222"
+        },
+        {
+          "path": "/how-to-safely-disconnect-gas-appliances-a-complete-guide",
+          "newRecordId": "SCHEMA-APEX-223"
+        },
+        {
+          "path": "/how-to-set-up-a-fridge-water-filtration-system",
+          "newRecordId": "SCHEMA-APEX-224"
+        },
+        {
+          "path": "/how-to-strap-plumbing-like-a-pro",
+          "newRecordId": "SCHEMA-APEX-225"
+        },
+        {
+          "path": "/how-to-unclog-a-toilet-without-a-plunger-a-complete-guide",
+          "newRecordId": "SCHEMA-APEX-226"
+        },
+        {
+          "path": "/is-it-safe-to-use-a-plunger-on-a-tub-drain-with-a-stopper",
+          "newRecordId": "SCHEMA-APEX-227"
+        },
+        {
+          "path": "/is-it-safe-to-use-a-plunger-on-all-types-of-drains",
+          "newRecordId": "SCHEMA-APEX-228"
+        },
+        {
+          "path": "/strata-plumbing-who-pays-for-what-in-a-nsw-scheme",
+          "newRecordId": "SCHEMA-APEX-229"
+        },
+        {
+          "path": "/what-are-the-pros-and-cons-of-recycled-plastic-pipes",
+          "newRecordId": "SCHEMA-APEX-230"
+        },
+        {
+          "path": "/what-causes-a-gas-appliance-to-suddenly-stop-working",
+          "newRecordId": "SCHEMA-APEX-231"
+        },
+        {
+          "path": "/what-causes-blocked-drains-and-how-to-tell-which-drain-is-blocked",
+          "newRecordId": "SCHEMA-APEX-232"
+        },
+        {
+          "path": "/what-is-back-pressure-in-the-pipeline",
+          "newRecordId": "SCHEMA-APEX-233"
+        },
+        {
+          "path": "/when-is-it-time-to-consider-installing-a-sump-pump",
+          "newRecordId": "SCHEMA-APEX-234"
+        },
+        {
+          "path": "/when-should-the-gas-connector-on-your-appliance-be-replaced",
+          "newRecordId": "SCHEMA-APEX-235"
+        },
+        {
+          "path": "/which-areas-of-the-house-are-most-prone-to-burst-pipes",
+          "newRecordId": "SCHEMA-APEX-236"
+        },
+        {
+          "path": "/which-type-of-insulation-is-best-for-pipe",
+          "newRecordId": "SCHEMA-APEX-237"
+        },
+        {
+          "path": "/which-types-of-pipes-are-best-for-preventing-blockages",
+          "newRecordId": "SCHEMA-APEX-238"
+        },
+        {
+          "path": "/who-is-responsible-for-a-blocked-stormwater-drain-in-sydney-the-homeowner-or-the-council",
+          "newRecordId": "SCHEMA-APEX-239"
+        },
+        {
+          "path": "/why-is-the-garbage-disposal-humming-but-not-working",
+          "newRecordId": "SCHEMA-APEX-240"
+        },
+        {
+          "path": "/why-is-there-a-smell-from-a-burst-pipe-under-the-house",
+          "newRecordId": "SCHEMA-APEX-241"
+        },
+        {
+          "path": "/why-is-your-kitchen-sink-dropping",
+          "newRecordId": "SCHEMA-APEX-242"
+        },
+        {
+          "path": "/would-heavy-rain-increase-water-pressure-in-your-pipes-backflow-prevention",
+          "newRecordId": "SCHEMA-APEX-243"
+        },
+        {
+          "path": "/are-there-risks-to-using-hot-water-to-unclog-a-drain",
+          "newRecordId": "SCHEMA-APEX-244"
+        },
+        {
+          "path": "/bathroom-renovation-plumbing-what-to-sort-before-the-tiler",
+          "newRecordId": "SCHEMA-APEX-245"
+        },
+        {
+          "path": "/can-a-leaking-drain-valve-damage-your-water-heater",
+          "newRecordId": "SCHEMA-APEX-246"
+        },
+        {
+          "path": "/how-can-you-halt-the-laundry-room-taps-constant-drip",
+          "newRecordId": "SCHEMA-APEX-247"
+        },
+        {
+          "path": "/how-do-you-fix-a-leaky-water-pipe-in-the-wall",
+          "newRecordId": "SCHEMA-APEX-248"
+        },
+        {
+          "path": "/how-do-you-fix-a-toilet-that-wont-refill",
+          "newRecordId": "SCHEMA-APEX-249"
+        },
+        {
+          "path": "/how-do-you-repair-a-cracked-toilet-tank",
+          "newRecordId": "SCHEMA-APEX-250"
+        },
+        {
+          "path": "/how-does-a-leaking-roof-affect-your-homes-structure",
+          "newRecordId": "SCHEMA-APEX-251"
+        },
+        {
+          "path": "/how-does-water-quality-impact-your-filters-lifespan",
+          "newRecordId": "SCHEMA-APEX-252"
+        },
+        {
+          "path": "/how-to-detect-hidden-toilet-leaks-using-innovative-methods",
+          "newRecordId": "SCHEMA-APEX-253"
+        },
+        {
+          "path": "/how-to-fix-a-noisy-toilet-when-flushing",
+          "newRecordId": "SCHEMA-APEX-254"
+        },
+        {
+          "path": "/how-to-fix-or-increase-low-hot-water-pressure",
+          "newRecordId": "SCHEMA-APEX-255"
+        },
+        {
+          "path": "/how-to-install-a-whole-house-water-filter",
+          "newRecordId": "SCHEMA-APEX-256"
+        },
+        {
+          "path": "/how-to-remove-stuck-tap-handle",
+          "newRecordId": "SCHEMA-APEX-257"
+        },
+        {
+          "path": "/how-to-select-the-ideal-water-meter-for-your-home",
+          "newRecordId": "SCHEMA-APEX-258"
+        },
+        {
+          "path": "/things-to-consider-for-new-home-plumbing-installation",
+          "newRecordId": "SCHEMA-APEX-259"
+        },
+        {
+          "path": "/what-are-the-different-types-of-water-saving-faucets-available",
+          "newRecordId": "SCHEMA-APEX-260"
+        },
+        {
+          "path": "/what-are-the-early-warning-signs-of-a-hidden-underground-leak-on-sydney-properties",
+          "newRecordId": "SCHEMA-APEX-261"
+        },
+        {
+          "path": "/what-causes-a-toilet-tank-to-overflow",
+          "newRecordId": "SCHEMA-APEX-262"
+        },
+        {
+          "path": "/what-is-underground-water-tank",
+          "newRecordId": "SCHEMA-APEX-263"
+        },
+        {
+          "path": "/what-makes-an-electric-instant-hot-water-system-a-smart-choice",
+          "newRecordId": "SCHEMA-APEX-264"
+        },
+        {
+          "path": "/what-types-of-tap-wrenches-suit-various-tap-styles-and-sizes",
+          "newRecordId": "SCHEMA-APEX-265"
+        },
+        {
+          "path": "/whats-the-best-time-for-plumbing-work-in-house",
+          "newRecordId": "SCHEMA-APEX-266"
+        },
+        {
+          "path": "/when-should-you-worry-about-condensation-leaks-in-your-roof",
+          "newRecordId": "SCHEMA-APEX-267"
+        },
+        {
+          "path": "/where-is-my-water-stop-tap-and-how-to-use-it",
+          "newRecordId": "SCHEMA-APEX-268"
+        },
+        {
+          "path": "/why-is-my-hot-water-suddenly-brown-causes-quick-checks-and-when-to-call-in-the-pros",
+          "newRecordId": "SCHEMA-APEX-269"
+        },
+        {
+          "path": "/why-is-there-rusty-water-coming-from-your-faucet",
+          "newRecordId": "SCHEMA-APEX-270"
+        },
+        {
+          "path": "/why-is-your-tap-water-filtration-system-producing-a-bad-smell",
+          "newRecordId": "SCHEMA-APEX-271"
+        },
+        {
+          "path": "/why-is-your-water-filter-making-a-strange-noise",
+          "newRecordId": "SCHEMA-APEX-272"
+        },
+        {
+          "path": "/specials",
+          "newRecordId": "SCHEMA-APEX-273"
+        }
+      ]
+    },
+    {
       "batchId": "csg-mxib8hym-zaiu",
       "at": "2026-12-11T01:31:30.670Z",
       "count": 99,
