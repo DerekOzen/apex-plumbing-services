@@ -1,6 +1,409 @@
 {
   "batches": [
     {
+      "batchId": "csg-mxib8hym-zaiu",
+      "at": "2026-12-11T01:31:30.670Z",
+      "count": 99,
+      "changes": [
+        {
+          "path": "/plumber-westmead",
+          "newRecordId": "SCHEMA-APEX-100"
+        },
+        {
+          "path": "/plumber-winston-hills",
+          "newRecordId": "SCHEMA-APEX-101"
+        },
+        {
+          "path": "/plumber-annandale",
+          "newRecordId": "SCHEMA-APEX-102"
+        },
+        {
+          "path": "/plumber-arncliffe",
+          "newRecordId": "SCHEMA-APEX-103"
+        },
+        {
+          "path": "/plumber-ashfield",
+          "newRecordId": "SCHEMA-APEX-104"
+        },
+        {
+          "path": "/plumber-balmain",
+          "newRecordId": "SCHEMA-APEX-105"
+        },
+        {
+          "path": "/plumber-bexley",
+          "newRecordId": "SCHEMA-APEX-106"
+        },
+        {
+          "path": "/plumber-botany",
+          "newRecordId": "SCHEMA-APEX-107"
+        },
+        {
+          "path": "/plumber-dulwich-hill",
+          "newRecordId": "SCHEMA-APEX-108"
+        },
+        {
+          "path": "/plumber-enmore",
+          "newRecordId": "SCHEMA-APEX-109"
+        },
+        {
+          "path": "/plumber-haberfield",
+          "newRecordId": "SCHEMA-APEX-110"
+        },
+        {
+          "path": "/plumber-leichhardt",
+          "newRecordId": "SCHEMA-APEX-111"
+        },
+        {
+          "path": "/plumber-lewisham",
+          "newRecordId": "SCHEMA-APEX-112"
+        },
+        {
+          "path": "/plumber-marrickville",
+          "newRecordId": "SCHEMA-APEX-113"
+        },
+        {
+          "path": "/plumber-mascot",
+          "newRecordId": "SCHEMA-APEX-114"
+        },
+        {
+          "path": "/plumber-newtown",
+          "newRecordId": "SCHEMA-APEX-115"
+        },
+        {
+          "path": "/plumber-petersham",
+          "newRecordId": "SCHEMA-APEX-116"
+        },
+        {
+          "path": "/plumber-rockdale",
+          "newRecordId": "SCHEMA-APEX-117"
+        },
+        {
+          "path": "/plumber-rozelle",
+          "newRecordId": "SCHEMA-APEX-118"
+        },
+        {
+          "path": "/plumber-sandringham",
+          "newRecordId": "SCHEMA-APEX-119"
+        },
+        {
+          "path": "/plumber-sans-souci",
+          "newRecordId": "SCHEMA-APEX-120"
+        },
+        {
+          "path": "/plumber-st-peters",
+          "newRecordId": "SCHEMA-APEX-121"
+        },
+        {
+          "path": "/plumber-stanmore",
+          "newRecordId": "SCHEMA-APEX-122"
+        },
+        {
+          "path": "/plumber-summer-hill",
+          "newRecordId": "SCHEMA-APEX-123"
+        },
+        {
+          "path": "/plumber-sydenham",
+          "newRecordId": "SCHEMA-APEX-124"
+        },
+        {
+          "path": "/plumber-tempe",
+          "newRecordId": "SCHEMA-APEX-125"
+        },
+        {
+          "path": "/plumber-wolli-creek",
+          "newRecordId": "SCHEMA-APEX-126"
+        },
+        {
+          "path": "/plumber-acacia-gardens",
+          "newRecordId": "SCHEMA-APEX-127"
+        },
+        {
+          "path": "/plumber-cabramatta",
+          "newRecordId": "SCHEMA-APEX-128"
+        },
+        {
+          "path": "/plumber-carramar",
+          "newRecordId": "SCHEMA-APEX-129"
+        },
+        {
+          "path": "/plumber-casula",
+          "newRecordId": "SCHEMA-APEX-130"
+        },
+        {
+          "path": "/plumber-colebee",
+          "newRecordId": "SCHEMA-APEX-131"
+        },
+        {
+          "path": "/plumber-doonside",
+          "newRecordId": "SCHEMA-APEX-132"
+        },
+        {
+          "path": "/plumber-edmondson-park",
+          "newRecordId": "SCHEMA-APEX-133"
+        },
+        {
+          "path": "/plumber-glenwood",
+          "newRecordId": "SCHEMA-APEX-134"
+        },
+        {
+          "path": "/plumber-green-valley",
+          "newRecordId": "SCHEMA-APEX-135"
+        },
+        {
+          "path": "/plumber-hoxton-park",
+          "newRecordId": "SCHEMA-APEX-136"
+        },
+        {
+          "path": "/plumber-kings-langley",
+          "newRecordId": "SCHEMA-APEX-137"
+        },
+        {
+          "path": "/plumber-leppington",
+          "newRecordId": "SCHEMA-APEX-138"
+        },
+        {
+          "path": "/plumber-marayong",
+          "newRecordId": "SCHEMA-APEX-139"
+        },
+        {
+          "path": "/plumber-marsden-park",
+          "newRecordId": "SCHEMA-APEX-140"
+        },
+        {
+          "path": "/plumber-minchinbury",
+          "newRecordId": "SCHEMA-APEX-141"
+        },
+        {
+          "path": "/plumber-moorebank",
+          "newRecordId": "SCHEMA-APEX-142"
+        },
+        {
+          "path": "/plumber-mount-druitt",
+          "newRecordId": "SCHEMA-APEX-143"
+        },
+        {
+          "path": "/plumber-prestons",
+          "newRecordId": "SCHEMA-APEX-144"
+        },
+        {
+          "path": "/plumber-quakers-hill",
+          "newRecordId": "SCHEMA-APEX-145"
+        },
+        {
+          "path": "/plumber-riverstone",
+          "newRecordId": "SCHEMA-APEX-146"
+        },
+        {
+          "path": "/plumber-rooty-hill",
+          "newRecordId": "SCHEMA-APEX-147"
+        },
+        {
+          "path": "/plumber-schofields",
+          "newRecordId": "SCHEMA-APEX-148"
+        },
+        {
+          "path": "/plumber-seven-hills",
+          "newRecordId": "SCHEMA-APEX-149"
+        },
+        {
+          "path": "/plumber-smithfield",
+          "newRecordId": "SCHEMA-APEX-150"
+        },
+        {
+          "path": "/plumber-stanhope-gardens",
+          "newRecordId": "SCHEMA-APEX-151"
+        },
+        {
+          "path": "/plumber-the-ponds",
+          "newRecordId": "SCHEMA-APEX-152"
+        },
+        {
+          "path": "/plumber-wetherill-park",
+          "newRecordId": "SCHEMA-APEX-153"
+        },
+        {
+          "path": "/plumber-bardia",
+          "newRecordId": "SCHEMA-APEX-154"
+        },
+        {
+          "path": "/plumber-belmore",
+          "newRecordId": "SCHEMA-APEX-155"
+        },
+        {
+          "path": "/plumber-beverly-hills",
+          "newRecordId": "SCHEMA-APEX-156"
+        },
+        {
+          "path": "/plumber-camden",
+          "newRecordId": "SCHEMA-APEX-157"
+        },
+        {
+          "path": "/plumber-campsie",
+          "newRecordId": "SCHEMA-APEX-158"
+        },
+        {
+          "path": "/plumber-canterbury",
+          "newRecordId": "SCHEMA-APEX-159"
+        },
+        {
+          "path": "/plumber-carlton",
+          "newRecordId": "SCHEMA-APEX-160"
+        },
+        {
+          "path": "/plumber-catherine-field",
+          "newRecordId": "SCHEMA-APEX-161"
+        },
+        {
+          "path": "/plumber-condell-park",
+          "newRecordId": "SCHEMA-APEX-162"
+        },
+        {
+          "path": "/plumber-currans-hill",
+          "newRecordId": "SCHEMA-APEX-163"
+        },
+        {
+          "path": "/plumber-denham-court",
+          "newRecordId": "SCHEMA-APEX-164"
+        },
+        {
+          "path": "/plumber-earlwood",
+          "newRecordId": "SCHEMA-APEX-165"
+        },
+        {
+          "path": "/plumber-glenfield",
+          "newRecordId": "SCHEMA-APEX-166"
+        },
+        {
+          "path": "/plumber-greenacre",
+          "newRecordId": "SCHEMA-APEX-167"
+        },
+        {
+          "path": "/plumber-gregory-hills",
+          "newRecordId": "SCHEMA-APEX-168"
+        },
+        {
+          "path": "/plumber-ingleburn",
+          "newRecordId": "SCHEMA-APEX-169"
+        },
+        {
+          "path": "/plumber-kingsgrove",
+          "newRecordId": "SCHEMA-APEX-170"
+        },
+        {
+          "path": "/plumber-kogarah",
+          "newRecordId": "SCHEMA-APEX-171"
+        },
+        {
+          "path": "/plumber-leumeah",
+          "newRecordId": "SCHEMA-APEX-172"
+        },
+        {
+          "path": "/plumber-mortdale",
+          "newRecordId": "SCHEMA-APEX-173"
+        },
+        {
+          "path": "/plumber-narellan",
+          "newRecordId": "SCHEMA-APEX-174"
+        },
+        {
+          "path": "/plumber-oatley",
+          "newRecordId": "SCHEMA-APEX-175"
+        },
+        {
+          "path": "/plumber-oran-park",
+          "newRecordId": "SCHEMA-APEX-176"
+        },
+        {
+          "path": "/plumber-padstow",
+          "newRecordId": "SCHEMA-APEX-177"
+        },
+        {
+          "path": "/plumber-panania",
+          "newRecordId": "SCHEMA-APEX-178"
+        },
+        {
+          "path": "/plumber-peakhurst",
+          "newRecordId": "SCHEMA-APEX-179"
+        },
+        {
+          "path": "/plumber-punchbowl",
+          "newRecordId": "SCHEMA-APEX-180"
+        },
+        {
+          "path": "/plumber-revesby",
+          "newRecordId": "SCHEMA-APEX-181"
+        },
+        {
+          "path": "/are-there-specific-regulations-for-gas-installations",
+          "newRecordId": "SCHEMA-APEX-182"
+        },
+        {
+          "path": "/can-diy-methods-detect-hidden-plumbing-leaks-effectively",
+          "newRecordId": "SCHEMA-APEX-183"
+        },
+        {
+          "path": "/can-using-high-pressure-water-fix-all-blocked-drain-problems",
+          "newRecordId": "SCHEMA-APEX-184"
+        },
+        {
+          "path": "/gas-smell-in-the-kitchen-a-sydney-homeowners-safety-checklist-and-how-it-connects-to-safe-gas-fitting",
+          "newRecordId": "SCHEMA-APEX-185"
+        },
+        {
+          "path": "/hot-water-tempering-valve-vs-tmv-know-the-difference",
+          "newRecordId": "SCHEMA-APEX-186"
+        },
+        {
+          "path": "/how-can-you-diagnose-and-resolve-frequent-toilet-clogs",
+          "newRecordId": "SCHEMA-APEX-187"
+        },
+        {
+          "path": "/how-can-you-repair-a-leaking-toilet-without-making-it-worse",
+          "newRecordId": "SCHEMA-APEX-188"
+        },
+        {
+          "path": "/how-do-water-filters-work",
+          "newRecordId": "SCHEMA-APEX-189"
+        },
+        {
+          "path": "/how-to-choose-the-right-plumber-in-sydney-qualifications-red-flags-local-tips",
+          "newRecordId": "SCHEMA-APEX-190"
+        },
+        {
+          "path": "/how-to-clean-out-drains-without-using-chemicals-drain-cleaning",
+          "newRecordId": "SCHEMA-APEX-191"
+        },
+        {
+          "path": "/how-to-fix-a-leaking-shower-tap",
+          "newRecordId": "SCHEMA-APEX-192"
+        },
+        {
+          "path": "/how-to-fix-a-loose-toilet-seat-5-steps",
+          "newRecordId": "SCHEMA-APEX-193"
+        },
+        {
+          "path": "/how-to-stop-dripping-water-from-tap-easy-diy-fixes",
+          "newRecordId": "SCHEMA-APEX-194"
+        },
+        {
+          "path": "/leaky-roofs-how-to-fix-a-leaking-roof",
+          "newRecordId": "SCHEMA-APEX-195"
+        },
+        {
+          "path": "/most-common-causes-of-burst-pipes",
+          "newRecordId": "SCHEMA-APEX-196"
+        },
+        {
+          "path": "/pipe-relining-vs-traditional-pipe-replacement-what-sydney-property-owners-should-compare-first",
+          "newRecordId": "SCHEMA-APEX-197"
+        },
+        {
+          "path": "/plumbing-problems-that-cant-wait-a-sydney-homeowners-guide",
+          "newRecordId": "SCHEMA-APEX-198"
+        }
+      ]
+    },
+    {
       "batchId": "csg-mxib7lv4-frmw",
       "at": "2026-12-11T01:30:49.072Z",
       "count": 98,
