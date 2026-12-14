@@ -135,13 +135,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-08T07:43:48.496Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-08T07:59:42.731Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-14T01:32:29.895Z",
+    "updatedBy": "gabriel",
     "featuredImage": "/uploads/apex-plumbers-drain-camera-inspection.webp",
-    "featuredImageAlt": "Apex plumbers feeding a drain camera into a sewer line"
+    "featuredImageAlt": "Apex plumbers feeding a drain camera into a sewer line",
+    "isHome": false
   },
   {
     "id": "pg-281",
