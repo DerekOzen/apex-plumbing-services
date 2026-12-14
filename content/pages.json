@@ -5018,5 +5018,21 @@
     "updatedBy": "gabriel",
     "featuredImage": "/uploads/drip-irrigation-vs-sprinklers-which-suit-5f3e207f.jpg",
     "featuredImageAlt": "Drip irrigation vs sprinklers in a Sydney garden with garden beds and lawn watering."
+  },
+  {
+    "id": "pg-551",
+    "path": "/blogs",
+    "type": "post",
+    "title": "Plumbing Guides Sydney | Practical Advice | Apex Plumbing",
+    "seoTitle": "Plumbing Guides Sydney | Practical Advice | Apex Plumbing",
+    "seoDescription": "Practical plumbing guides from licensed Sydney plumbers: drains, hot water, gas safety, leaks, toilets and taps, with clear advice on when to call a pro.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-14T01:33:15.507Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-14T01:33:15.507Z",
+    "updatedBy": "gabriel"
   }
 ]
