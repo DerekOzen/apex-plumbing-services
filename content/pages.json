@@ -4974,11 +4974,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-14T01:02:25.824Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T01:02:25.824Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-14T01:13:14.272Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/gas-bayonets-explained-how-indoor-and-ou-7e07e30a.jpg",
+    "featuredImageAlt": "Outdoor gas bayonet fitting connected to a BBQ gas hose."
   },
   {
     "id": "pg-549",
