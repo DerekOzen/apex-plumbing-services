@@ -5010,10 +5010,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-14T01:02:25.824Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T01:02:25.824Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-14T01:21:17.428Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/drip-irrigation-vs-sprinklers-which-suit-5f3e207f.jpg",
+    "featuredImageAlt": "Drip irrigation vs sprinklers in a Sydney garden with garden beds and lawn watering."
   }
 ]
