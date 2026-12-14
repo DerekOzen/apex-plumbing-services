@@ -4920,11 +4920,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-14T01:02:25.824Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T01:02:25.824Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-14T01:05:13.467Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/what-is-an-overflow-relief-gully-and-why-c57cea15.jpg",
+    "featuredImageAlt": "Overflow relief gully beside a house showing its sewer drainage grate."
   },
   {
     "id": "pg-546",
