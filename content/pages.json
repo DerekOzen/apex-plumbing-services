@@ -4956,11 +4956,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-14T01:02:25.824Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T01:02:25.824Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-14T01:10:04.058Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/rainwater-tank-installation-cost-in-sydn-1f79ef5a.jpg",
+    "featuredImageAlt": "Rainwater tank installation beside an Australian home with connected plumbing pipes."
   },
   {
     "id": "pg-548",
