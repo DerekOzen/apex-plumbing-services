@@ -1,0 +1,464 @@
+{
+  "pg-273": {
+    "pageId": "pg-273",
+    "path": "/about-us",
+    "score": 72,
+    "summary": "Solid about page with one H1, matching FAQPage schema and good E-E-A-T, but it carries several unverified claims, no internal links in body prose beyond a few generic ones, an em-dash-free but thin title, and no data table.",
+    "suggestedTitle": "About Apex Plumbing | Family-Run Lidcombe Plumbers",
+    "suggestedMeta": "Meet Oscar and Suzie Akin, owners of Apex Plumbing Solutions. NSW licensed (306733C), family-run since 2012 and based in Lidcombe, serving Sydney.",
+    "schemaRecommendation": "Keep AboutPage, Plumber/Organization, two Person entities, BreadcrumbList and FAQPage. Confirm the FAQPage mirrors the six visible Q&As exactly, avoid duplicating the Plumber and Organization entities with conflicting data, and check that aggregateRating (if any) is not self-serving review markup (M51).",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page asserts \"A real person answers, 24/7\" and \"we are open\" with a call-now banner, which implies after-hours/emergency capability.",
+        "fix": "Mark 24/7 and after-hours answering as to verify with the client before publishing, and remove it if not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "\"There is no call-out fee*\" and \"Get a Free Quote\" appear with a vague asterisk (\"Terms and conditions apply\") that is never explained on the page.",
+        "fix": "Verify the no call-out fee and free quote claims with the client, and either state the actual terms beside the asterisk or remove the claims.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Stats such as \"4.8 from 140+ Google reviews\", \"up to 18 people\", \"11 vehicles\" and \"26+ years\" are unsourced on the page, and the \"Trusted and recommended by ... NSW Government, homeone and Trustindex\" line may overstate endorsement.",
+        "fix": "Verify each figure and each endorsement against the Fact Register, and drop the NSW Government endorsement wording unless confirmed.",
+        "rule": "M16"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "Review quotes are shown with first name and initial only and no link to the source profile, while the page also states an aggregate rating.",
+        "fix": "Confirm the reviews are verbatim from the Business Profile, link to the Google profile, and do not mark up the rating as self-serving review schema.",
+        "rule": "M51"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links are mostly in CTA and closing strips (\"Read more Apex Plumbing reviews, see recent Apex jobs, or contact...\") with generic anchors, and the services themselves (hot water, gas fitting, CCTV, strata) are not linked in body prose.",
+        "fix": "Weave exact-match links into the body, for example to the hot water, gas fitting, drain camera inspection and /locations pages, and give the strata/commercial sentence a descriptive anchor.",
+        "rule": "M9"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title \"About Apex Plumbing Solutions | Lidcombe, Sydney\" has no differentiator and gives the family-run or licence trust angle no weight; the home title is also 'Plumber Sydney | ...' so the brand pairing is fine but weak.",
+        "fix": "Use a title that carries the family-run, licensed and Lidcombe angle within 60 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page is answer-first in places, but there is no table, for example a simple \"how we work\" or \"licences and standards\" table, and the core entity definition is split between the intro and the FAQ.",
+        "fix": "Add a small real HTML table (for example licence, standard, what it covers, how to verify) and tighten the first paragraph into a 40-60 word entity definition.",
+        "rule": "M14"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "Insurance is claimed (\"licensed and insured\") but no insurer, cover type or certificate evidence is shown, and the licence verification link is only mentioned in text.",
+        "fix": "Confirm the insurance claim with the client, show proof where available, and link the NSW licence register directly.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The H2s are reasonable but the FAQ heading \"About Apex Questions\" is awkward, and the Apex Plumbing Services versus Solutions naming ambiguity is only explained deep in the FAQ.",
+        "fix": "Rename the heading to \"Questions About Apex Plumbing\" and add a one-line brand-name clarification near the top.",
+        "rule": "M10"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The page says \"We are based in Lidcombe NSW 2141\" and the Plumber schema may include a street address for a service-area business.",
+        "fix": "Verify with the client whether a street address should be shown, and keep only suburb and postcode if the address is hidden on the Business Profile.",
+        "rule": "2.11"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The sentence \"As a licensed plumber in Lidcombe\" gives the about page a local term that could compete with a Lidcombe location page, if one exists, and the siblings list shows plumber-auburn and others with the same pattern.",
+        "fix": "Confirm which page owns \"plumber Lidcombe\", and keep the about page on brand and trust terms only.",
+        "rule": "M12"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:55:22.092Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-274": {
+    "pageId": "pg-274",
+    "path": "/annual-backflow-testing",
+    "score": 78,
+    "summary": "A strong, well-structured service page with answer-first copy, a real table, a single H1 and rich schema, but it carries several claims to verify with the client, a thin set of in-body links, and a title and meta that could be tighter.",
+    "suggestedTitle": "Annual Backflow Testing Sydney | Apex Plumbing Solutions",
+    "suggestedMeta": "Annual backflow testing in Sydney for homes, strata and commercial sites. Licensed Apex plumbers test, repair if needed and lodge results with Sydney Water.",
+    "schemaRecommendation": "Keep Plumber/LocalBusiness, Service, WebPage and BreadcrumbList. Confirm FAQPage mirrors all six visible FAQs word for word. Drop the duplicated Organization if the Plumber entity already covers it. Do not add AggregateRating or Review markup for the self-served Google review claim.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page makes 'No call-out fee*', 'Get a Free Quote', '$70 Off' new customer special and 'Call now, we are open' claims, with the terms hidden behind a vague asterisk.",
+        "fix": "Verify with the client that the no call-out fee, free quote, $70 special and opening availability are current and true, and state the actual conditions on the page.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "The '4.8 from 140+ Google reviews' figure and the William M. testimonial are asserted without a source or link, and may be unverified or out of date.",
+        "fix": "Confirm the rating and review count against the live Google Business Profile and quote the review word for word with a link to the source.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "'We are open' and the booking-now banner imply availability and hours that are not confirmed, and 'fixed price before the test' is a pricing commitment.",
+        "fix": "Verify opening hours, availability and the fixed-price promise with the client before keeping this wording.",
+        "rule": "M21"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title ('Lodged With Sydney Water') is about 62 characters and risks truncation, and it omits the brand that sibling titles carry.",
+        "fix": "Shorten to about 55 characters with the keyword, location and brand, for example 'Annual Backflow Testing Sydney | Apex Plumbing Solutions'.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "The meta description is under 140 characters, has a vague close ('on time'), and does not state the licensed or accredited angle.",
+        "fix": "Rewrite to about 150-160 characters with the service, who it serves, the Sydney Water lodging and a clear call to action.",
+        "rule": "M8"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Body prose has only one in-text link (the device install/upgrade mention, with a weak 'see what this involves' anchor) and nothing to the related guide on air gaps or the other backflow services.",
+        "fix": "Add descriptive in-prose links such as 'backflow device installation' and 'how an air gap prevents backflow' (existing sibling guide) where each topic is discussed, and fix the anchor wording.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The informational sibling '/how-does-an-air-gap-prevent-backflow-in-plumbing' sits near this topic, but its primary term is informational, so overlap risk is low.",
+        "fix": "Keep the guide on informational terms only and link it to this page with the exact anchor 'annual backflow testing'.",
+        "rule": "M12"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The cost section gives only factors and no price range or typical figure, so it adds little information gain against competitors that show prices.",
+        "fix": "If the client confirms real pricing, add a verified 'from' price or range, or add the reason a price is only given on quote.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H2s are generic ('Testing Costs', 'Backflow Testing Questions') and do not carry the page's keyword or area. 'Which Devices Need an Annual Test?' is an H3 under 'Why Annual Testing Is Required' but reads as its own section.",
+        "fix": "Rewrite H2s to be specific, for example 'How Much Does Annual Backflow Testing Cost in Sydney?', and promote the device-types heading to an H2.",
+        "rule": "M10"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The NSW licence 306733C is shown, but there is no visible backflow accreditation or Sydney Water accredited-plumber number, and no named author or technician.",
+        "fix": "Add the client's verified backflow accreditation details and a named, qualified technician if the client confirms them.",
+        "rule": "M16"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The page carries Plumber, Organization, Service, WebPage, BreadcrumbList and FAQPage, and the Organization entity may duplicate the Plumber entity. No FAQ mismatch can be confirmed from the excerpt.",
+        "fix": "Merge or reference one business entity by @id and check that the FAQPage matches the six visible questions exactly.",
+        "rule": "M24"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The body copy appears to be free of em and en dashes, but the 'Home / Backflow Prevention / ...' breadcrumb and the '*' footnote style should be checked in the rendered source.",
+        "fix": "Scan the final HTML, schema and meta for em and en dashes and replace any with a hyphen or a comma.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:55:38.919Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-275": {
+    "pageId": "pg-275",
+    "path": "/are-flushable-wipes-actually-flushable",
+    "score": 68,
+    "summary": "A reasonably solid informational guide with a table, FAQ schema and E-E-A-T byline, but it has leaked shortcodes, unverified commercial and emergency claims, an unlabelled chart, weak answer-first openings, and a risk of overlapping with the toilet-blocking guide.",
+    "suggestedTitle": "Are Flushable Wipes Really Flushable? Sydney Plumber Guide",
+    "suggestedMeta": "Flushable wipes do not break down like toilet paper. See why they block drains and sewers, what the label means in Australia, and what to bin instead.",
+    "schemaRecommendation": "Keep Article (with named Person author and dateModified), BreadcrumbList and FAQPage. Confirm the FAQPage mirrors the visible Common Questions word for word. Remove the Plumber/Organization duplication if the same entity is repeated sitewide, and make sure the Plumber schema does not assert 24/7 hours or a street address unless the client has confirmed them.",
+    "findings": [
+      {
+        "category": "technical",
+        "severity": "high",
+        "issue": "Raw plugin shortcodes ([wptb id=24611] and [ays_chart id=\"3\"]) appear in the body text, so a table and a chart are not rendering as intended.",
+        "fix": "Replace both shortcodes with real semantic HTML tables or a properly rendered chart with a text caption, and remove the shortcode text.",
+        "rule": "M14"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page claims \"open 24/7\", \"Free, no obligation\", \"Get a Free Quote\", \"Fixed price before we start\" and \"Rated 4.8 on Google\", which may be unverified or banned claims.",
+        "fix": "Verify each of these with the client against the Fact Register before publishing, and remove any that are not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The \"statistics\" chart (ays_chart) is introduced with \"These statistics highlight...\" but no figures, source or citation are visible, so they look unsupported.",
+        "fix": "Add the data, a named source and a date to the chart, or remove the chart and the statistics sentence.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Sections open with general lead-ins rather than a direct 40-60 word answer; the intro runs on about marketing before answering the title question, and the answer \"no, bin them\" only appears in the Key Takeaways.",
+        "fix": "Open the page with a 40-60 word direct answer (not reliably flushable, bin them) and start each H2 with a concise answer sentence.",
+        "rule": "M15"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The topic overlaps with /how-can-you-diagnose-and-resolve-frequent-toilet-clogs and the blocked-drain guides, which could compete for wipe-related blockage queries.",
+        "fix": "Keep this page's primary term on \"flushable wipes\" only, and link to the toilet-clogs guide with a descriptive anchor rather than repeating its blockage causes.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links to services are woven in with generic or awkward anchors (\"Their expert blocked drain plumbing services\", \"learn which drain blockages need specialised techniques\") and the third person \"Their\" reads as a copied phrase.",
+        "fix": "Rewrite the sentences in first person and use exact-match anchors such as \"blocked drain service\", \"CCTV drain camera inspection\" and \"hydro jet drain cleaning\" to the owning pages.",
+        "rule": "M9"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Headings include a generic \"Final Thoughts\" H3 nested under the consumer-choices H2, and \"Key Reasons for Their Durability\" is a filler H3.",
+        "fix": "Rewrite them as researched, specific headings (for example \"What to put in the bin instead of the toilet\") and move the conclusion out of the H3 slot.",
+        "rule": "M10"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Claims about council fines for wipe-related blockages, \"rules in other countries\" and Sydney-specific plumbing limits are asserted without a named source.",
+        "fix": "Cite Sydney Water or the relevant regulator, and note the Australian flushable-wipes standard position if it applies, or soften the claim.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The byline names \"Oscar, co-owner, 26+ years in the trade\" and an NSW licence number, which are good signals but unverified here.",
+        "fix": "Confirm the reviewer details and licence 306733C with the client, and link the author to a bio page with Person schema.",
+        "rule": "M16"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title is about 51 characters and fine, but it is a question-formula shared with many siblings (\"... | Apex\" or \"... | Apex Plumbing\") and does not carry a location or specific hook.",
+        "fix": "Add a distinct hook such as \"Sydney Plumber Guide\" and vary the brand suffix.",
+        "rule": "M7"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The copy contains a casual unverified phrase \"no worries, right?\" and a leftover \"Plumbers available right now\" strip, which clash with the guide tone and may imply availability.",
+        "fix": "Tighten the intro tone and verify or remove the \"available right now\" line.",
+        "rule": "M21"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:55:55.321Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-276": {
+    "pageId": "pg-276",
+    "path": "/are-there-risks-to-using-hot-water-to-unclog-a-drain",
+    "score": 78,
+    "summary": "A strong, well-structured informational guide with a data table, byline, reviewer and a full schema set, held back by a long title-adjacent keyword overlap with sibling drain pages, a missing visible FAQ/schema check, a possible bare-link or generic CTA block, and several claims to verify with the client.",
+    "suggestedTitle": "Hot Water Down a Blocked Drain: Is It Safe? | Apex",
+    "suggestedMeta": "Hot tap water can shift fresh grease, but boiling water can crack toilet pans, soften PVC joints and scald you. Learn when it helps and what to use instead.",
+    "schemaRecommendation": "Keep Article (with named Person author, datePublished and dateModified), BreadcrumbList and FAQPage. Confirm the FAQPage questions mirror the visible 'Common Questions' block exactly. Plumber/Organization schema is fine sitewide, but check it is not a duplicate of the homepage block and that openingHours, 24/7 and address fields are only included if confirmed.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The in-page CTA says 'Tap to call, open 24/7', 'Free, no obligation' and 'Get a Free Quote', which are after-hours and free-quote claims that may be banned or unverified.",
+        "fix": "Verify 24/7 availability and free quote wording with the client against the Fact Register before keeping them; reword to confirmed claims if not approved.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page shows 'Rated 4.8 on Google', 'NSW licence 306733C' and '26+ years in the trade' as proof points without visible source or link.",
+        "fix": "Verify the rating, review count, licence number and years with the client and link the rating to the live profile; do not mark up the self-serving rating as review schema.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The H1 is a yes/no question and the opening paragraph is a generic scene-setter ('When faced with a blocked drain...'), so the direct answer is not given in the first 40-60 words; the key answer sits in a later takeaway box.",
+        "fix": "Open with a 40-60 word direct answer: hot tap water can help fresh grease, boiling water risks cracking toilet pans, softening PVC joints and scalding, and a solid blockage needs mechanical clearing.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Several H2s are near-template question phrasings that repeat the title ('What Are the Risks...', 'How Can Hot Water Damage...', 'What Are the Safety Risks...'), so three sections overlap in intent.",
+        "fix": "Merge or sharpen the overlapping risk sections into distinct headings (pipe damage, toilets and fixtures, personal scalding) and open each with its own direct answer.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Body copy contains errors and filler that weaken credibility, such as 'weaken sure pipes' (likely 'certain'), 'Hot water can dissolve if you have a soap build-up' and 'mainly if your plumbing system is old', with several lines only restating the heading.",
+        "fix": "Proofread and rewrite these lines with specifics, such as the temperature at which PVC softens, and avoid restating the H2 in the closing line of each section.",
+        "rule": "M15"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The topic overlaps with sibling drain guides, notably /how-to-clean-out-drains-without-using-chemicals-drain-cleaning, /can-using-high-pressure-water-fix-all-blocked-drain-problems and /hydro-jet-drain-cleaning, on 'unclog a drain' safer alternatives.",
+        "fix": "Keep this page's primary as the hot-water risk query, keep the 'safer alternatives' section short with descriptive links out to those siblings rather than repeating their methods.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Visible body prose contains no confirmed contextual links to the money pages (blocked drain, hydro jetting, CCTV inspection) at the point they are discussed; the excerpt shows only a 'Search all 37 plumbing services' search box and a CTA block.",
+        "fix": "Weave exact-match, visibly styled links into the 'what to do if hot water doesn't work' and 'safer alternative' sections, for example to hydro jet drain cleaning and CCTV drain camera inspection.",
+        "rule": "M9"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title is a question form that mirrors the H1 intent but the H1 and title use different wordings of the same query, and the brand-only suffix 'Apex' is thin.",
+        "fix": "Align the title's primary phrase with the H1 and keep it within 60 characters, using the suggested title.",
+        "rule": "M7"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The byline says 'By the Apex Plumbing Solutions team | Reviewed by Oscar, co-owner' with no surname, profile link or Person schema evidence visible.",
+        "fix": "Name the author or reviewer in full with a link to an author or about page and carry a matching Person entity in the Article schema, only with client confirmation.",
+        "rule": "M16"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "Curly apostrophes are fine, but the page's tone includes 'Never, it can crack the pan' and similar fragments in the table that should be checked for dashes in the full copy and schema.",
+        "fix": "Scan the full body, meta, alt text and JSON-LD for em and en dashes and replace them with hyphens or commas.",
+        "rule": "M26"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The page carries six schema types including FAQPage, and FAQ rich results no longer display in Google Search, so the markup only adds value if it exactly mirrors the visible FAQs.",
+        "fix": "Confirm each FAQPage question and answer matches the visible 'Common Questions' text word for word and remove any mismatched or template-inherited entries.",
+        "rule": "M24"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:56:12.383Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-277": {
+    "pageId": "pg-277",
+    "path": "/are-there-specific-regulations-for-gas-installations",
+    "score": 80,
+    "summary": "A strong, answer-first informational guide with one H1, a real table, schema and in-prose links, but it carries a likely money-page CTA block with unverified claims, a possible title and keyword overlap with sibling gas pages, and an unconfirmed schema and FAQ match.",
+    "suggestedTitle": "Gas Installation Regulations in NSW: What the Law Requires",
+    "suggestedMeta": "What the law requires for gas installations in NSW: licensed gasfitters, AS/NZS 5601.1, compliance certificates, and what homeowners can and cannot do themselves.",
+    "schemaRecommendation": "Keep Article (named Person author with sameAs, datePublished, dateModified), BreadcrumbList and FAQPage. Confirm FAQPage mirrors the visible 'Gas Installation Questions' exactly. Drop the generic Organization/Plumber/WebPage duplication on a guide, or reference the sitewide Plumber entity by @id rather than redeclaring it. Do not add review or aggregateRating markup for the self-served 4.8 Google rating.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The CTA block claims 'open 24/7', 'Free, no obligation' quote, 'Fixed price before we start' and 'Rated 4.8 on Google', all of which are unverified on this page.",
+        "fix": "Verify with the client against the Fact Register (after-hours capability, free quote, fixed pricing, current Google rating and count) and remove any claim not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page cites 'NSW licence 306733C' and a Jemena phone number (131 909) with no visible verification source.",
+        "fix": "Confirm the licence number and Jemena contact against the Fact Register and official sources, and link to the NSW licence check.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The topic overlaps sibling pages such as /gas-cooktop-installation, /gas-oven-installation, /bbq-gas-fittings and the safe-disconnect guide, and the CTA 'Planning Gas Work? Use a Licensed Gasfitter' pushes commercial intent from an informational page.",
+        "fix": "Keep the primary term informational (regulations and rules) and funnel to the service pages with commercial anchors in prose, not by targeting install or connect terms.",
+        "rule": "M12"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title 'Gas Installation Rules in NSW, Explained | Apex Plumbing' sits close to the sibling gas guide pattern and does not carry the H1's 'regulations' keyword.",
+        "fix": "Use the 'regulations' phrasing, include NSW, and keep it under 60 characters with a distinct angle from the sibling gas pages.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 140 characters, short of the 150-160 target, and does not use the page's primary term 'regulations'.",
+        "fix": "Extend to about 155 characters with the primary keyword and a clear benefit.",
+        "rule": "M8"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "Six schema types are listed, including both Organization and Plumber plus WebPage, which risks generic or duplicated sitewide schema on a guide.",
+        "fix": "Keep the page-specific Article, BreadcrumbList and FAQPage, reference the business entity by @id, and ensure the FAQ answers match the visible text.",
+        "rule": "M2"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline is 'Apex Plumbing Solutions team' with a reviewer named only as 'Oscar, co-owner', and no named Person author with credentials or sameAs is shown.",
+        "fix": "Add a full named author or reviewer with licence or credential detail and a profile link, and mirror it in Article schema.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Regulatory claims (AS/NZS 5601.1, compliance certificate, NSW Fair Trading licensing) lack visible links to the primary sources.",
+        "fix": "Link to NSW Fair Trading and the official standard or regulator page in prose, and show a verified date for the regulatory statements.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "Internal links to the disconnect and meter guides are woven into prose, which is good, but no body link points to the money pages (gas cooktop, oven, BBQ fittings) or a gas fitting service hub.",
+        "fix": "Add descriptive exact-match anchors in the relevant sections, for example 'gas cooktop installation' and 'BBQ gas fittings'.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The 'Search all 37 plumbing services' and 'Written by licensed plumbers / Based on real Sydney jobs' trust strips read as template boilerplate inside the guide body.",
+        "fix": "Remove them or replace them with specifics from a real, documented job.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H2 'Gas Installation Questions' is generic, and the FAQ answers cannot be confirmed as opening with a 40-60 word direct answer.",
+        "fix": "Rename it to something specific, for example 'Gas Regulations FAQs for NSW Homeowners', and open each answer with a direct answer.",
+        "rule": "M15"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:56:27.670Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  }
+}
