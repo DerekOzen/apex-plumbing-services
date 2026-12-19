@@ -460,5 +460,481 @@
     "auditedAt": "2026-12-19T20:56:27.670Z",
     "auditedBy": "derek",
     "model": "claude-sonnet-5-5"
+  },
+  "pg-278": {
+    "pageId": "pg-278",
+    "path": "/bathroom-renovation-plumbing-what-to-sort-before-the-tiler",
+    "score": 74,
+    "summary": "A well-structured, answer-first guide with schema, a table, named reviewer and good internal links, but the title and meta need tightening, headings are generic in places, and several claims need client verification.",
+    "suggestedTitle": "Bathroom Renovation Plumbing: Sort This Before Tiling",
+    "suggestedMeta": "Planning a bathroom reno in Sydney? Learn what plumbing to decide before rough-in, where waterproofing meets pipework, and what to document before tiling.",
+    "schemaRecommendation": "Article + BreadcrumbList + FAQPage is right for a guide, with Person author and reviewer. Confirm the FAQPage mirrors the visible Common Questions word for word. Organization and Plumber are sitewide entities and should be referenced by @id, not redefined in full on this page. Add dateModified matching the visible 7 December 2026 date.",
+    "findings": [
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title is 55 chars and differs from the H1 (Before Tiling vs Before the Tiler), which is acceptable, but it carries no Sydney or location modifier and no brand, unlike most siblings.",
+        "fix": "Add a differentiator or location, for example 'Bathroom Renovation Plumbing: Sort This Before Tiling' or a Sydney variant, within 60 chars.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 158 chars and well written, but it has no Sydney reference and no clear call to action.",
+        "fix": "Rewrite to include Sydney and a prompt to read the checklist, keeping it at or under 160 chars.",
+        "rule": "M8"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "H2s 'Overview' and 'The Practical Next Step' are generic template headings, and 'Overview' wastes a keyword opportunity.",
+        "fix": "Rename them to topic-specific headings, for example 'Why Bathroom Plumbing Decisions Close at Rough-In' and 'Book a Rough-In Plan Before Your Tiler Starts'.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The opening definition is good, but the Overview section opens with a narrative sentence rather than a direct 40-60 word answer. Some sections, such as the waterproofing one, run long before reaching the key point.",
+        "fix": "Open each H2 with a 40-60 word direct answer, for example a one-paragraph answer to 'What must be decided before rough-in?'.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The decision table has only two columns of brief text and lists four rows, while the prose covers more decisions (toilet type, vanity). It adds little beyond the prose.",
+        "fix": "Expand the table to cover every decision (toilet, vanity, shower outlet) and add a 'who decides' or 'cost to change later' column to add real information gain.",
+        "rule": "M14"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links to hot water and tap repairs sit in body prose, which is good, but the excerpt shows no link to a bathroom or renovation service page, and no link to the CCTV, hydro jetting or location pages where relevant.",
+        "fix": "Add exact-match anchored links in the relevant paragraphs to the main plumbing service page, and confirm the post has inbound links from the Plumbing Guides hub and related posts.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The commercial angle ('bathroom renovation plumbing' in Sydney) could overlap the homepage or any future bathroom renovation service page. No sibling has a near-twin title today.",
+        "fix": "Keep this page strictly informational. If a money page for bathroom renovation plumbing is added, link to it with a commercial anchor and do not share its primary keyword.",
+        "rule": "M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page asserts 'NSW Licence 306733C', '26+ years', 'Reviewed by Oscar, co-owner' and 'Based on real Sydney jobs'. These are specific claims that could be wrong or unsupported.",
+        "fix": "Verify the licence number, years of experience, and Oscar's role and review sign-off with the client, and link to evidence such as the licence register.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The sibling title 'Plumber Blacktown | Western Sydney Plumbers 24/7' implies 24/7 or after-hours capability. That is a banned-claim category, though not on this page.",
+        "fix": "Verify the 24/7 claim with the client before keeping it anywhere on the site.",
+        "rule": "2.11"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The standards references (AS 3740) are mentioned but not linked or cited, and there is no mention of NSW Fair Trading certificate-of-compliance requirements or the waterproofing licence rules.",
+        "fix": "Link AS 3740 and the NSW Fair Trading guidance on first-party sources, and add a short, verified note on certificates of compliance.",
+        "rule": "M16"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The 'Search all 37 plumbing services' search bar and trust strip appear mid-intro and may interrupt the answer-first flow. The '37 services' figure may also go stale.",
+        "fix": "Move the search bar below the intro or sitewide header, and verify the 37 count.",
+        "rule": "M15"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "Five schema types are present, but the page may repeat full Organization and Plumber definitions already used sitewide, creating duplicate entities.",
+        "fix": "Use a single @graph with @id references to the sitewide Organization and Plumber, and keep this page's own Article, WebPage, BreadcrumbList and FAQPage.",
+        "rule": "M24"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:56:48.789Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-279": {
+    "pageId": "pg-279",
+    "path": "/bbq-gas-fittings",
+    "score": 71,
+    "summary": "A solid, answer-first service page with a real data table, FAQ and layered schema, held back by an unverified free quote and call-out fee claim, a free-quote CTA, unverified emergency language, an unsourced review and some thin heading and link detail.",
+    "suggestedTitle": "BBQ Gas Fitter Sydney | Bayonets and Gas Lines | Apex",
+    "suggestedMeta": "Need a BBQ gas fitter in Sydney? Apex installs outdoor bayonets and fixed gas lines for BBQs and outdoor kitchens, leak tested and certified. Call 1300 096 668.",
+    "schemaRecommendation": "Keep Plumber (LocalBusiness subtype), Service, WebPage and BreadcrumbList. Confirm the FAQPage JSON-LD mirrors the six visible FAQs word for word, including the cost answer that mentions the call-out fee. Make the Service schema specific to BBQ gas fitting (serviceType, areaServed), not a copy of the gas cooktop or other service pages. Only add AggregateRating if the 4.8 from 140+ Google reviews is verified, and do not mark it up as a self-serving review.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page repeats 'No call-out fee*', 'Get a Free Quote' and 'fixed price before we start', and the asterisk terms are vague ('please call the office').",
+        "fix": "Verify with the client whether a free quote, no call-out fee and fixed pricing are real, then state the exact conditions on the page or remove the claims.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "'Call now, we are open' and the sibling title 'Western Sydney Plumbers 24/7' imply after-hours or emergency capability, and the 'Smell gas at the BBQ?' call-out reads like an emergency service.",
+        "fix": "Verify opening hours and any emergency capability with the client; remove 'we are open' and any 24/7 wording unless confirmed, and keep the safety advice separate from service claims.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The '$70 Off' new customer special, '4.8 from 140+ Google reviews' and 'Licensed gas fitters booking now' are unverified figures and claims.",
+        "fix": "Confirm the offer, its terms and the review count and rating with the client, and link the review figure to a live Google profile or remove it.",
+        "rule": "M16"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The only review shown is from an 'H H B.' labelled 'General plumbing' and says nothing about BBQ or gas work, so it adds little relevant proof. The page also has no named author or named gas fitter and no visible licence class or certificate type.",
+        "fix": "Use a real review about gas or BBQ work if one exists, and add a named licensed gas fitter, the licence class and the type of compliance certificate issued, all verified with the client.",
+        "rule": "M16"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title is about 55 characters but 'Outdoor Gas Bayonets' is a loose fit, there is no brand, and it reads as a formula shared with sibling service pages.",
+        "fix": "Lead with 'BBQ Gas Fitter Sydney' as the primary term and keep the brand at the end, in line with the suggested title.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 135 characters, under the 150-160 target, and has no call to action or contact number.",
+        "fix": "Extend it to about 155 characters with the service scope and a call to action, as in the suggested meta.",
+        "rule": "M8"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The H2s 'Costs' and 'BBQ Gas Questions' are generic, and the H3 'Natural Gas or LPG: Which Suits Your BBQ?' repeats its parent H2 almost word for word.",
+        "fix": "Rewrite them as researched headings such as 'What Does a BBQ Gas Line Cost in Sydney?' and 'BBQ Gas Fitting FAQs', and make the H3 add something new beyond the H2.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The core entity is defined and the FAQ answers open directly, but there is no section on the process, compliance (gas compliance certificate, AS/NZS 5601) or what is needed on the day, and no real price range is given.",
+        "fix": "Add a short 'what happens on the day' section and a verified price range or example job (only if the client confirms it), and cover the compliance certificate.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "An 'Outdoor BBQ gas connection photo to come' placeholder is visible in the body, so the page looks unfinished.",
+        "fix": "Replace it with a real job photo with descriptive alt text, or remove the placeholder before launch.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Only three contextual internal links are visible (gas cooktop installation, gas leak detection, recent jobs). Anchors like 'You can see recent Apex jobs' are loose, and there is no link to the parent gas plumbing page or location pages.",
+        "fix": "Add exact-match, in-prose links to the parent gas plumbing page, the NSW gas regulations article and one or two Sydney location pages, using descriptive anchors.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The cooktop and oven sibling pages share the same install/convert/certify pattern and the same price-factor wording, and the page cross-promotes one of them.",
+        "fix": "Keep the BBQ page's price factors and FAQs specific to outdoor lines and bayonets, and make sure no sibling title carries 'BBQ gas' terms.",
+        "rule": "M12"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "The page carries Plumber and Organization schema alongside Service, which may duplicate sitewide schema, and the breadcrumb 'Gas Plumber' suggests a parent page that must be linked.",
+        "fix": "Reference the sitewide Organization by @id instead of repeating it, and confirm the breadcrumb parent URL exists and links back to this page.",
+        "rule": "M1"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:57:06.636Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-281": {
+    "pageId": "pg-281",
+    "path": "/can-a-leaking-drain-valve-damage-your-water-heater",
+    "score": 68,
+    "summary": "A well-structured, answer-led guide with a table, author byline and rich schema, but it has a heading hierarchy error, a likely cannibalisation clash with a sibling leak guide, unverified 24/7 and free-quote claims, and weak links to the owning money pages.",
+    "suggestedTitle": "Can a Leaking Drain Valve Damage Your Water Heater?",
+    "suggestedMeta": "A dripping water heater drain valve wastes water, rusts the tank base and can flood the floor. See the causes, when to repair or replace, and when to call a plumber.",
+    "schemaRecommendation": "Keep Article, BreadcrumbList and Plumber/Organization with a named Person author and dateModified. Make sure the FAQPage JSON-LD mirrors the visible 'Common Questions' exactly. Drop any generic Organization or WebPage duplication, and confirm the Plumber entity does not assert hours or a street address the client has not approved.",
+    "findings": [
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "'Conclusion' is an H3 sitting under 'Additional Tips for Hot Water System Maintenance', and several H2s are phrased as generic template questions ('Additional Tips for Hot Water System Maintenance').",
+        "fix": "Make 'Conclusion' an H2 (or fold it into a short closing paragraph) and rewrite the generic 'Additional Tips' heading into a specific, researched one such as 'How Often Should You Flush a Storage Tank?'.",
+        "rule": "M10/M27"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The call-to-action block states 'open 24/7', 'Plumbers available right now', 'Free, no obligation' and 'Get a Free Quote' on an informational page.",
+        "fix": "Verify 24/7 availability and free quotes with the client before keeping them, and remove any claim that is not confirmed in the Fact Register.",
+        "rule": "M21/2.11"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Trust claims such as 'Rated 4.8 on Google', 'NSW licence 306733C', '26+ years in the trade' and 'Based on real Sydney jobs' are unsourced on the page.",
+        "fix": "Confirm the rating, licence number and years of experience with the client, and link the rating to a real source, otherwise remove them.",
+        "rule": "M16/M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The page overlaps in topic with sibling leak guides and the hot water cluster (e.g. /how-to-fix-or-increase-low-hot-water-pressure, /how-to-stop-dripping-water-from-tap-easy-diy-fixes), and the opening paragraphs and H2s are generic enough to blur the primary term 'leaking water heater drain valve'.",
+        "fix": "Confirm in the KET that this page alone owns 'leaking water heater drain valve' and tighten the H1 and intro around that term, keeping hot water repair and replacement commercial terms on the money page.",
+        "rule": "M7/M12"
+      },
+      {
+        "category": "links",
+        "severity": "high",
+        "issue": "The excerpt shows a 'Search all 37 plumbing services' search widget and a table of contents, but no visible in-prose exact-match links to the hot water repair or replacement service pages where those topics are discussed.",
+        "fix": "In the 'When should you contact a hot water system repair specialist' and 'Reduced Lifespan' passages, link with descriptive anchors to the hot water repair page and the water heater replacement or heat pump page.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Sections open with filler ('Now that you know...', 'Basically, its primary function...') rather than a direct 40-60 word answer, and the intro does not define the entity crisply.",
+        "fix": "Rewrite each H2's first sentences as a direct answer (for example 'Yes. A constantly leaking drain valve can rust the tank base, waste energy and flood the floor...') and keep the specifics that follow.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The DIY repair steps are generic and omit safety points specific to NSW, such as the licensing requirement for plumbing and gas work and the fact that hot water work on pressure-rated systems should be done by a licensed plumber; there is no real experience or job detail from Apex.",
+        "fix": "Add NSW-specific notes (licensed work, temperature and pressure relief valve warning) and a short real job example from Oscar's work, only if supplied by the client.",
+        "rule": "M15/M16"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "Title is 62 characters including the '| Apex' suffix and slightly over the ~60 limit, risking truncation.",
+        "fix": "Use the primary keyword alone or a shorter suffix to stay at or under 60 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "Meta is about 157 characters, which is acceptable, but it reads as a list of topics and has no call to action.",
+        "fix": "Use a version that promises the outcome (causes, repair or replace, when to call) and trim to 155 or fewer characters.",
+        "rule": "M8"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "Page carries Organization, Plumber, Article, WebPage, BreadcrumbList and FAQPage together, and the Plumber entity may duplicate sitewide schema; FAQPage must match the 'Common Questions' text exactly.",
+        "fix": "Check the FAQPage questions and answers against the visible FAQ, reference the Plumber and Organization by @id instead of repeating them, and confirm Article has author and dateModified.",
+        "rule": "M1/M24"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "The table has a clear causes and fixes layout but is thin (four rows, no cost or repair-vs-replace column), so it adds little beyond the prose.",
+        "fix": "Add a column for 'DIY or plumber' and a row for symptoms, such as water dripping from the valve outlet versus the tank seam, as real information gain.",
+        "rule": "M14"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:57:23.404Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-282": {
+    "pageId": "pg-282",
+    "path": "/can-diy-methods-detect-hidden-plumbing-leaks-effectively",
+    "score": 72,
+    "summary": "A strong, answer-first informational guide with a real table, a named reviewer and a full schema stack, but it carries unverified emergency and free-offer claims, a likely cannibalisation overlap with a sibling leak guide, and the heading and link detail needs tightening.",
+    "suggestedTitle": "DIY Hidden Leak Tests: What They Show | Apex Plumbing",
+    "suggestedMeta": "Do a water meter test and a cistern dye test to confirm a hidden leak in minutes. See what DIY checks show, where they stop and when to call a plumber.",
+    "schemaRecommendation": "Keep Article, BreadcrumbList and FAQPage, and make sure the FAQPage mirrors the visible 'Hidden Leak Questions' exactly. Both Organization and Plumber are present, so confirm they are not duplicated sitewide boilerplate, and consider a HowTo-free approach (HowTo is retired). Confirm the Article author is a Person with sameAs and dateModified matching the visible 7 December 2026 date.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page shows 'Tap to call, open 24/7', 'Plumbers available right now', 'Free, no obligation', 'Get a Free Quote' and 'Fixed price before we start', which are emergency, free-offer and pricing claims.",
+        "fix": "Mark each of these as 'to verify with the client' in the Fact Register and remove any that are not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "This guide's primary topic (detecting hidden leaks) overlaps with /how-to-detect-hidden-toilet-leaks-using-innovative-methods and /how-do-you-fix-a-leaky-water-pipe-in-the-wall (title 'Signs of a Pipe Leaking Inside a Wall').",
+        "fix": "Give each page one distinct primary term (general whole-house DIY leak testing here, toilet-only and in-wall on the siblings), and avoid shared title wording such as 'hidden leak'.",
+        "rule": "M7/M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The page points readers to the leak detection service but no commercial anchor is confirmed in the visible body, and the sibling titles hint at several competing leak guides with the same intent.",
+        "fix": "Keep one clear funnel link to the leak detection money page with an exact-match anchor such as 'leak detection', and keep the guide's own keyword informational so it never competes with that page.",
+        "rule": "M12/M48"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The body prose links to the in-wall and underground leak guides by descriptive text, but the excerpt shows no link to the toilet leak sibling even though the dye test is discussed.",
+        "fix": "Link 'dye test' or 'leaking toilet' in the Step 2 toilet bullet to the toilet leak guide with an exact-match anchor.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title 'Finding a Hidden Leak: What DIY Tests Show | Apex Plumbing' does not state the primary keyword in the form people search ('DIY hidden leak test') and sits about 62 characters.",
+        "fix": "Use a shorter title of 60 characters or fewer that leads with the keyword, for example 'DIY Hidden Leak Tests: What They Show | Apex Plumbing'.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is only about 140 characters and does not promise a specific outcome or action.",
+        "fix": "Extend it to about 150-160 characters with the meter test, dye test and when to call a plumber.",
+        "rule": "M8"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Several H2s are generic labels ('The Short Answer', 'What Not to Do', 'Hidden Leak Questions') rather than researched, keyword-bearing question or topic headings.",
+        "fix": "Rewrite them as specific headings such as 'Can DIY Methods Detect Hidden Plumbing Leaks?', 'What Not to Do When You Suspect a Hidden Leak' and 'Hidden Plumbing Leak FAQs'.",
+        "rule": "M10/M27"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The core entity (a hidden leak) is not defined in one plain sentence near the top, and the opener runs over 60 words across two sentences.",
+        "fix": "Add a one-sentence definition of a hidden leak and tighten the opening answer to about 40-60 words.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page shows 'NSW licence 306733C', 'Rated 4.8 on Google', '26+ years in the trade' and 'Based on real Sydney jobs', which cannot be confirmed from the page alone.",
+        "fix": "Verify the licence number, review rating and years of experience with the client, and avoid review markup that rates the business itself.",
+        "rule": "M16/M51"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The 'Search all 37 plumbing services' line asserts a specific service count that may be unverified or out of date.",
+        "fix": "Confirm the number with the client or reword it without a figure.",
+        "rule": "M21"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "Six images are present but alt text, file names and the use of real job photos (such as the 'leaking water service' image) cannot be confirmed from the excerpt.",
+        "fix": "Confirm each image has descriptive alt text and a lowercase hyphenated upload file name, and that each photo is used only once on the site.",
+        "rule": "M28/M29/M34"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The excerpt shows spaced separators and the title uses a pipe, so em or en dashes elsewhere in the body, schema or alt text cannot be ruled out.",
+        "fix": "Scan the full body, headings, schema and alt text for em and en dashes and replace them with a hyphen, comma or rewording.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:57:39.835Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-283": {
+    "pageId": "pg-283",
+    "path": "/can-using-high-pressure-water-fix-all-blocked-drain-problems",
+    "score": 72,
+    "summary": "A strong, answer-first informational guide with a real data table, named reviewer and full schema, but it risks cannibalising the hydro jetting service page, carries a commercial CTA with claims to verify, and has link and title issues.",
+    "suggestedTitle": "Does Water Jetting Fix Every Blocked Drain? | Apex",
+    "suggestedMeta": "Water jetting clears grease, silt, sludge and fine roots, but not cracked or collapsed pipes. See what it fixes, why a camera comes next and when to repair.",
+    "schemaRecommendation": "Article, WebPage, BreadcrumbList and FAQPage are appropriate. Confirm the FAQPage mirrors every visible FAQ exactly (the excerpt cuts off at the jetting vs snake question) and that Organization/Plumber is not a duplicated sitewide block with claims (24/7, rating) not shown on the page. Add a Person author/reviewer with sameAs for Oscar.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page carries \"open 24/7\", \"Free, no obligation\", \"Get a Free Quote\", \"Rated 4.8 on Google\" and \"NSW licence 306733C\" in the CTA block.",
+        "fix": "Verify with the client that 24/7 emergency capability, free quotes, the 4.8 rating and the licence number are accurate and current, and remove any that cannot be evidenced.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The topic and body overlap heavily with /hydro-jet-drain-cleaning (title 'Hydro Jetting Sydney | High-Pressure Drain Jetting') and /cctv-drain-camera-inspection, and a sibling on tree roots also covers the roots-regrow point.",
+        "fix": "Keep this page purely informational with an informational primary term, and make sure its title and H2s do not carry 'hydro jetting' or 'drain jetting Sydney'. Add a clear commercial funnel link to the hydro jet page.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Only a few body links are visible (hydro jet drain cleaning, clear blocked drains), and the camera section does not clearly link to the CCTV inspection page, nor roots to the tree roots guide or relining to the relining vs replacement guide.",
+        "fix": "Add descriptive exact-match anchors in the camera, roots and relining paragraphs to /cctv-drain-camera-inspection, /how-do-tree-roots-get-into-your-drainage-system and the pipe relining guide.",
+        "rule": "M9"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The generic anchor 'here is how we clear blocked drains' is vague and the target blocked drains page is not shown in the sibling list.",
+        "fix": "Use an exact-match anchor such as 'blocked drain plumber in Sydney' pointing at the confirmed blocked drains money page.",
+        "rule": "M11"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title is 59 characters but ends with '| Apex Plumbing' while sibling guides use the same '| Apex Plumbing' formula, so it reads as templated.",
+        "fix": "Shorten the brand suffix to '| Apex' and keep the keyword-led front half as the unique part.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 148 characters and reads as a list of topics, with no hook or benefit for the searcher.",
+        "fix": "Lead with the direct answer and end with a hook, as in the suggested meta.",
+        "rule": "M8"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The H1 'What Water Jetting Clears and What It Cannot' differs from the title question, and the FAQ answers (for example 'under an hour') give timings without a source or named experience.",
+        "fix": "Align the H1 more closely to the searched question and add a specific real job example from Apex to add information gain.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline is 'Apex Plumbing Solutions team' with 'Reviewed by Oscar, co-owner, 26+ years in the trade'; the experience claim and the 'Based on real Sydney jobs' badge are unverified.",
+        "fix": "Confirm the 26+ years and licence details with the client, name the author as a Person with credentials, and link to the about page.",
+        "rule": "M16"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "H2 'The Short Answer' and 'Water Jetting Questions' are generic template-style headings repeated across guides.",
+        "fix": "Rewrite as specific headings such as 'Does jetting fix a blocked drain for good?' and 'Water jetting FAQs for Sydney homes'.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The 'Key Takeaways' block and the 'Search all 37 plumbing services' strip add chrome before the body, delaying the core definition of water jetting.",
+        "fix": "Keep the direct answer first and move the definition of water jetting into the first 100 words; confirm '37 services' is accurate.",
+        "rule": "M15"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "Excerpt shows no em or en dashes, but 'Guide only.' and bylines use pipes and the 'Free, no obligation' string should be checked for dash characters in schema and alt text.",
+        "fix": "Scan the schema, alt text and image captions for em or en dashes and replace with hyphens or commas.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:57:55.806Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
   }
 }
