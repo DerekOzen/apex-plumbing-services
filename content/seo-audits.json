@@ -2341,5 +2341,474 @@
     "auditedAt": "2026-12-19T21:02:35.553Z",
     "auditedBy": "derek",
     "model": "claude-sonnet-5-5"
+  },
+  "pg-299": {
+    "pageId": "pg-299",
+    "path": "/how-does-water-quality-impact-your-filters-lifespan",
+    "score": 68,
+    "summary": "A solid informational guide with schema, a data table and a named reviewer, but it uses a generic question-template heading structure, lacks visible answer-first openings and sourcing, and has a sibling topic overlap and a few claims to verify.",
+    "suggestedTitle": "How Water Quality Shortens Water Filter Life | Apex",
+    "suggestedMeta": "Sediment, hard water, chlorine and rainwater wear out filters at different rates. See how water quality shortens cartridge life and how to extend it.",
+    "schemaRecommendation": "Keep Article, BreadcrumbList and Plumber/Organization, but add a named Person author with sameAs, datePublished and dateModified. Confirm the FAQPage mirrors the visible 'Common Questions' block word for word, and remove the duplicate Organization/Plumber if they describe the same entity without being linked by @id.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "This page overlaps heavily with the sibling /how-do-water-filters-work (filter types) and /how-to-install-a-whole-house-water-filter, which also touch filter types, contaminants and maintenance.",
+        "fix": "Keep this page strictly about water quality versus cartridge life, remove the generic 'what is a filter' and 'which filter types' material, and link to the siblings by exact anchor instead of restating them.",
+        "rule": "M12"
+      },
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "Almost every H2 is a templated question (When should you..., Can..., Is..., Who needs..., Which...), and 'Who Needs to Be Most Aware...' and 'Conclusion' read as generic filler rather than researched headings.",
+        "fix": "Rewrite H2s from real People Also Ask and Search Console queries (for example 'How often to change a filter on tank or bore water'), and replace 'Conclusion' with a descriptive next-step heading.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "Section openers are generic and not direct answers (for example 'The water quality in your area directly determines...'), and the page gives no specific change intervals, ppm/hardness figures or Sydney water data.",
+        "fix": "Open each section with a 40-60 word direct answer that includes concrete figures (for example typical cartridge intervals by water source), and add Sydney-specific information gain from real jobs.",
+        "rule": "M15"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The body shows a 'Search all 37 plumbing services' element and a table of contents but few visible in-prose exact-match links to the money pages (for example a water filter installation service page), and no clear funnel to a commercial page.",
+        "fix": "Weave descriptive exact-match anchors into the prose where filters, installation and replacement are discussed, including one clear link to the relevant service page.",
+        "rule": "M9"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The prose mentions bad smells and strange noises from filters, apparently linking to other guides, but the sibling list shows no confirmed pages for those topics, so these may be orphaned or mismatched anchors.",
+        "fix": "Verify those internal links resolve to live, relevant pages, and use exact-match anchors that name the topic.",
+        "rule": "M11"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page cites 'Australian drinking water guidelines' with no named source or link, and the author line is a team credit with a reviewer first name only ('Oscar, co-owner, 26+ years in the trade').",
+        "fix": "Link the ADWG to the NHMRC primary source, give the reviewer a full name and licence number with a Person schema, and verify the '26+ years' claim with the client.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Trust badges 'Written by licensed plumbers' and 'Based on real Sydney jobs', and the 26+ years claim, are unverified assertions in the content.",
+        "fix": "Verify these claims with the client and back them with a licence number or an actual documented job example.",
+        "rule": "M21"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title is a reasonable length but is a formula shared with sibling guides ('... | Apex') and does not carry a distinct primary keyword such as 'water quality filter lifespan'.",
+        "fix": "Use a title built on the page's own primary term, for example 'How Water Quality Shortens Water Filter Life | Apex'.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 150 characters and decent, but it does not state the specific outcome or a clear reason to click beyond a generic benefit.",
+        "fix": "Tighten it to a distinct 150-160 character version that names hard water, sediment and chlorine and promises specific guidance.",
+        "rule": "M8"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The comparison table is thin (four rows, two columns) and does not give actionable data such as replacement intervals or which filter stage is affected.",
+        "fix": "Expand it to include a column for typical cartridge life impact and recommended action per water condition (town, tank, bore, rainwater).",
+        "rule": "M14"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "Schema lists Organization and Plumber plus Article, WebPage, BreadcrumbList and FAQPage, and nothing confirms they are linked or that the FAQ matches the visible questions.",
+        "fix": "Connect the entities with @id, add author and dateModified to the Article, and ensure FAQPage mirrors the visible FAQs exactly.",
+        "rule": "M2"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The H1 reads 'Your Filters Lifespan', missing the possessive apostrophe, and the page does not obviously define its core entity in the first lines in a direct way.",
+        "fix": "Correct the H1 to 'Filter's Lifespan' and open the page with a one-sentence definition of how water quality affects cartridge life.",
+        "rule": "M15"
+      }
+    ],
+    "auditedAt": "2026-12-19T21:02:56.480Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-300": {
+    "pageId": "pg-300",
+    "path": "/how-do-tree-roots-get-into-your-drainage-system",
+    "score": 72,
+    "summary": "A well-structured, answer-led guide with a real comparison table, author attribution and full schema, but the title is too short and brand-led, the intro is not answer-first, several claims need client verification, and it may overlap with the relining and hydro jetting pages.",
+    "suggestedTitle": "Tree Roots in Drains: How They Get In and the Signs",
+    "suggestedMeta": "Tree roots follow moisture into cracked drain joints. Learn the early warning signs, how plumbers remove roots and how to stop them growing back in Sydney.",
+    "schemaRecommendation": "The page carries Organization, Plumber, Article, WebPage, BreadcrumbList and FAQPage, which fits. Check that the FAQPage mirrors the visible 'Common Questions' items exactly, that Article names Oscar as a Person author with sameAs and has a real dateModified (7 December 2026), and that the Plumber/Organization blocks are the page's own and not a duplicated sitewide copy.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The CTA block says 'Tap to call, open 24/7', 'Free, no obligation' and 'Get a Free Quote', which are after-hours and free-quote claims that may not be verified.",
+        "fix": "Verify 24/7 availability and free quotes with the client before publishing; remove or reword them if not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The tree-roots-in-drains topic overlaps with the commercial pages /hydro-jet-drain-cleaning and /cctv-drain-camera-inspection, and with the guide /pipe-relining-vs-traditional-pipe-replacement-what-sydney-property-owners-should-compare-first, because the page covers jetting, camera inspection and relining techniques.",
+        "fix": "Keep the primary term informational (how roots get into drains), keep the technique sections short, and link each technique to its owning page with an exact-match anchor.",
+        "rule": "M12"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title 'How Tree Roots Get Into Your Drainage System | Apex' is about 56 characters but spends space on a weak brand suffix and leaves out the early signs angle the page covers.",
+        "fix": "Use a title that carries the primary keyword and a differentiator, such as 'Tree Roots in Drains: How They Get In and the Signs'.",
+        "rule": "M7"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page opens with a generic intro ('Tree roots entering drainage pipes is a common problem...') instead of a direct 40-60 word answer to how roots get in, and the real answer sits in the Key Takeaways further down.",
+        "fix": "Rewrite the opening paragraph as a direct answer: roots follow moisture escaping from cracked or loose joints, enter, and thicken into a mat that blocks the pipe.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Several H2 sections open with filler such as 'Early identification can save you from extensive repairs' rather than a direct answer, and the bullet lists are generic with little information gain (no pipe materials, typical depths, or local examples such as clay pipes in Sydney suburbs).",
+        "fix": "Open each H2 with a 40-60 word direct answer and add Sydney-specific detail drawn from real jobs, such as clay and terracotta pipe prevalence and the tree species involved.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page says 'Rated 4.8 on Google', 'NSW licence 306733C', '26+ years in the trade' and 'Based on real Sydney jobs', which are factual claims that need to be backed.",
+        "fix": "Confirm the rating, licence number and years of experience with the client and make sure the rating matches the live Google Business Profile.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "'Chemical Root Removal' is described as killing roots 'without harming surrounding plants', a claim that is unsourced and may be inaccurate.",
+        "fix": "Soften or source the claim, for example by noting that foaming root killers are a short-term measure and that results vary.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The excerpt shows no in-prose links to the owning service pages for the techniques it names (hydro jetting, CCTV camera inspection, pipe relining).",
+        "fix": "Weave descriptive exact-match anchors such as 'hydro jetting' and 'CCTV drain camera inspection' into the body at the point each technique is discussed, visibly styled.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The 'Why Are Tree Roots in Drainage Pipes a Problem?' H2 and the 'Can Pipe Relining Help...' H2 read as templated and the 'Common Questions' H2 is generic.",
+        "fix": "Reword the headings to the researched questions people actually search, and rename 'Common Questions' to something specific such as 'Tree Root Drain Questions'.",
+        "rule": "M10"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The byline reads 'By the Apex Plumbing Solutions team | Reviewed by Oscar', so the named author is a reviewer only and there is no visible link to a bio page or credentials.",
+        "fix": "Name Oscar as the author or link the reviewer to a bio showing his licence and experience.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "A 'Search all 37 plumbing services' search widget and a generic CTA sit in the body, and the blog funnel to the money page is not clearly shown in prose.",
+        "fix": "Add one contextual commercial link in the relevant section to the blocked drain or drain relining service page.",
+        "rule": "M11"
+      }
+    ],
+    "auditedAt": "2026-12-19T21:03:11.442Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-301": {
+    "pageId": "pg-301",
+    "path": "/how-do-water-filters-work",
+    "score": 72,
+    "summary": "A well-structured, answer-first guide with a real comparison table, a named reviewer and strong internal linking, but it has a possible cannibalisation overlap with a filter sibling, unverified claims in the CTA block, and thin evidence of unique Sydney specifics.",
+    "suggestedTitle": "How Water Filters Work: 4 Types Compared | Apex Plumbing",
+    "suggestedMeta": "Sediment, carbon, reverse osmosis and UV filters explained: what each removes from Sydney tap or rainwater, and which type suits your home.",
+    "schemaRecommendation": "Keep Article (with named Person author and dateModified), BreadcrumbList and FAQPage. Confirm the FAQPage mirrors the visible Q&As word for word. Remove the duplicated Organization and Plumber types from this guide unless they are the site-wide entity block, and avoid LocalBusiness-style claims such as 24/7 or ratings in schema until verified.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The CTA block states 'open 24/7', 'Free, no obligation', 'Get a Free Quote' and 'Rated 4.8 on Google', which are unverified or banned-type claims on an informational guide.",
+        "fix": "Verify 24/7 availability, free quote wording and the 4.8 rating with the client before publishing, and remove any that cannot be evidenced.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The page overlaps in topic with /how-does-water-quality-impact-your-filters-lifespan, /how-to-install-a-whole-house-water-filter and /how-to-set-up-a-fridge-water-filtration-system, especially the 'Keeping a Filter Working' and 'Whole House' sections.",
+        "fix": "Keep this page as the overview of filter types and shorten the maintenance and whole-house sections to a short summary that links out to those siblings.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The CTA 'see how we handle it' and 'Search all 37 plumbing services' use vague anchors, and the only visible money-page link has no exact-match anchor; no link to a water filter installation service page is evident.",
+        "fix": "Link to the water filter installation money page with a descriptive anchor such as 'water filter installation in Sydney' where installation is discussed.",
+        "rule": "M9"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title is within length but 'Types Explained' is a formula shared with sibling guide titles, and it does not carry the primary keyword 'how do water filters work' in its natural question form.",
+        "fix": "Use the suggested title, which names the four types and keeps the primary term.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 150 characters but opens with a list of filter types instead of a direct benefit or answer.",
+        "fix": "Lead with the answer and the outcome (what each removes and which suits your home), as in the suggested meta.",
+        "rule": "M8"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The Sydney angle is mostly generic (chlorine, sediment from old pipes); there are no named local specifics such as Sydney Water supply notes or real job examples, despite the 'Based on real Sydney jobs' claim.",
+        "fix": "Add one or two documented Sydney job observations or Sydney Water water-quality facts, sourced and verified with the client.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The reviewer 'Oscar, co-owner, 26+ years in the trade' and 'NSW licence 306733C' are shown but not linked to an author page or Person schema, and the '26+ years' claim needs verification.",
+        "fix": "Link the reviewer to the About page, add Person schema with sameAs, and confirm the experience figure and licence number with the client.",
+        "rule": "M16"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H2 'Water Filter Questions' is generic and the H2s do not carry the question phrasing people search, such as 'What does a reverse osmosis filter remove?'.",
+        "fix": "Rename it to something like 'Water Filter FAQs: Do I Need One in Sydney?' and make key H2s match real search questions from the KET.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The table is good, but 'Sediment plus carbon' is a combination row, and there is no row or guidance on certification (e.g. WaterMark, NSF/ANSI) beyond a one-line disclaimer.",
+        "fix": "Add a short certification note with a verified source, and consider a second decision table for under-sink vs whole-house vs fridge.",
+        "rule": "M14"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The body copy appears free of em and en dashes, but the title and headings should be rechecked for any en dash in ranges or the 'Reviewed by Oscar , co-owner' byline spacing.",
+        "fix": "Run a dash scan over the full HTML, schema and alt text and fix the stray space before the comma in the byline.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-19T21:03:26.281Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-302": {
+    "pageId": "pg-302",
+    "path": "/how-do-you-fix-a-leaky-water-pipe-in-the-wall",
+    "score": 58,
+    "summary": "The page has a good schema set, a data table, a named reviewer and a unique title, but the URL, the primary keyword and the H1 do not match, the body leaves out its own FAQ topic, and the on-page copy contains several unverified claims and weak, generic content.",
+    "suggestedTitle": "Pipe Leaking Inside a Wall: Signs and Fixes | Apex",
+    "suggestedMeta": "Damp patches, bubbling paint, mould or a moving water meter can mean a pipe is leaking in your wall. Learn the safe first steps and how a plumber traces it.",
+    "schemaRecommendation": "Keep Article, Plumber, BreadcrumbList and FAQPage, and add a named Person author with sameAs. Make sure the FAQPage JSON-LD mirrors the six visible Q&As word for word. Check that Organization and Plumber do not repeat the same sitewide block and that the Plumber type carries no unverified hours or street address.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The URL slug targets 'how do you fix a leaky water pipe in the wall' but the title, H1 and meta target 'signs of a pipe leaking inside a wall', and the body never explains how to fix it, so the page promises one intent and delivers another.",
+        "fix": "Pick one primary informational term, then align the slug, title, H1 and opening definition to it, or rewrite the body to cover the repair process the slug promises.",
+        "rule": "M7"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The page overlaps in topic with sibling guides on hidden leaks (can-diy-methods-detect-hidden-plumbing-leaks-effectively) and the early signs of an underground leak, and it links out to both without making clear which owns which term.",
+        "fix": "Give this page a distinct primary term (leak inside a wall) and keep DIY detection and underground leaks on their sibling pages, linking with exact-match anchors.",
+        "rule": "M12"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The Overview H2 holds only 'So, let's get started!', and the intro is generic filler ('Leaking water pipes is one of the most common plumbing problems') with no direct 40-60 word answer or entity definition near the top.",
+        "fix": "Replace the intro and Overview with an answer-first paragraph of about 50 words saying what a leaking in-wall pipe is, its main signs and the first action to take.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "Some technical advice is dubious or wrong: an infrared camera 'sending an infrared beam into your walls', a water meter 'detecting where pressure is highest', and hydrogen tracer gas described as a plain 'harmless gas'. The 'Safety Steps' H2 also sends readers to inspect plumbing before the water is off.",
+        "fix": "Have a licensed plumber rewrite these passages accurately (thermal imaging, acoustic detection, tracer gas as a professional method) and put the safety steps in a clear order.",
+        "rule": "M16"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Headings are partly generic or mismatched: 'Overview', 'What Are Some Tips for Avoiding Future Leaks?' (a prevention topic unrelated to the signs-focused title) and 'Common Questions'. There is no H2 for the repair process, cost or when to call a plumber.",
+        "fix": "Rewrite the H2s around real searcher questions (signs, confirming with the meter test, what to do first, how a plumber traces and repairs it, cost and insurance) and drop the generic ones.",
+        "rule": "M10"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page makes claims that may not be verified: 'Tap to call, open 24/7' and '24-hour leak detection', 'Free, no obligation', 'Get a Free Quote', 'Fixed price before we start', 'Plumbers available right now', 'Rated 4.8 on Google' and 'Search all 37 plumbing services'.",
+        "fix": "Verify each of these with the client against the Fact Register (24/7 capability, free quote, fixed pricing, the live Google rating and count, the 37 services) and remove any that cannot be confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The reviewer is shown only as 'Oscar, co-owner, 26+ years in the trade' with no surname, no licence link and no author Person schema, and the 'NSW licence 306733C' is not tied to a verifiable registry link.",
+        "fix": "Show the full author or reviewer name with a bio, link the licence to NSW Fair Trading, and add matching Person schema with sameAs.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links to the leak detection page and the two sibling guides are bunched in one sentence at the end of the prevention section rather than placed where the topic comes up, and the brand name varies between 'Apex Plumbing' and 'Apex Plumbing Solutions'.",
+        "fix": "Add exact-match anchors in body prose where hidden leaks, leak detection and shower leaks are discussed, and use one consistent brand name.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The prevention section includes an off-topic line about uneven paint fading on exterior walls, which looks like an inserted link or filler and adds nothing for this query.",
+        "fix": "Remove the unrelated sentence, or replace it with a relevant link in context.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The FAQ answers are very short, one line each, with no direct 40-60 word answer or practical specifics such as the meter test steps, how to claim on insurance, or a cost range.",
+        "fix": "Expand each FAQ answer to about 40-60 words with concrete specifics, and update the FAQPage schema to match.",
+        "rule": "M15"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title is 51 characters and is acceptable, but it is purely a signs query and does not mention the fix or Sydney, which weakens fit with the URL and local relevance.",
+        "fix": "Use a title such as 'Pipe Leaking Inside a Wall: Signs and Fixes | Apex' once the primary term is settled.",
+        "rule": "M7"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The text should be checked for em or en dashes, and the breadcrumb and 'By ... | Reviewed by ...' strip uses pipes, with a stray space before the comma in 'Oscar , co-owner'.",
+        "fix": "Scan the copy, meta and schema for em and en dashes and replace them with hyphens or commas, and fix the spacing.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-19T21:03:45.371Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-303": {
+    "pageId": "pg-303",
+    "path": "/how-do-you-fix-a-toilet-that-wont-refill",
+    "score": 72,
+    "summary": "A well-structured, answer-led guide with a table, full schema stack and named reviewer, but the title is long and carries the brand formula, the H1 uses typographic punctuation inconsistently, several claims need client verification, and it overlaps with other toilet guides.",
+    "suggestedTitle": "Toilet Won't Refill? Causes and Fixes | Apex Plumbing",
+    "suggestedMeta": "Toilet not refilling after a flush? Check the stop tap, float, fill valve and water pressure in this plain-English guide, and learn when to call a plumber.",
+    "schemaRecommendation": "Keep Article, BreadcrumbList and FAQPage, but confirm the FAQPage mirrors the visible 'Common Questions' exactly. Check the Article names a Person author or reviewer (Oscar) with sameAs and a real dateModified of 7 December 2026. The Plumber and Organization types should be the sitewide entity, not duplicated or contradicting the 'open 24/7' and licence claims.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page states 'open 24/7' and 'Plumbers available right now', which are after-hours or emergency capability claims.",
+        "fix": "Mark as to verify with the client; remove or soften the 24/7 and 'available right now' wording unless confirmed in the Fact Register.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The CTA says 'Free, no obligation' and 'Get a Free Quote', which may fall under the banned 'free' claims.",
+        "fix": "Verify with the client whether free quotes are offered; if not confirmed, reword to 'Get a quote'.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "'Rated 4.8 on Google', 'NSW licence 306733C', '26+ years in the trade' and 'Fixed in One Visit' / 'Fixed price before we start' are unverified on the page.",
+        "fix": "Verify each against the Fact Register and Google Business Profile; add the source or live review count, and drop 'Fixed in One Visit' if it cannot be guaranteed.",
+        "rule": "M16/M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "Sibling guides on cracked toilet tanks, leaking toilets and noisy flushing overlap with the H2 'How Can You Handle a Broken Toilet Tank or Leak?'.",
+        "fix": "Shorten that section to a two-sentence answer and link to /how-do-you-repair-a-cracked-toilet-tank and /how-can-you-repair-a-leaking-toilet-without-making-it-worse with exact-match anchors.",
+        "rule": "M12"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title is a question-plus-brand formula shared by siblings ('How Do You Fix a ... | Apex Plumbing') and is long at about 58 chars plus a curly apostrophe, with no location signal.",
+        "fix": "Lead with the symptom keyword 'Toilet Won't Refill', add causes and fixes, and keep it under 60 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Several H2s read as templated question headings (e.g. 'What Are the Main Reasons for a Toilet Not Being Refilled?') and the phrasing 'not being refilled' is awkward and does not match the searched term.",
+        "fix": "Rewrite the H2s around real searcher phrasing, such as 'Why won't my toilet cistern refill?', and order them by likelihood of cause.",
+        "rule": "M10/M27"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The intro opens with filler ('can be a frustrating issue... leaving you wondering') rather than a 40-60 word direct answer, and the page never defines the cistern and fill valve near the top.",
+        "fix": "Open with a direct answer naming the four likely causes and the first check (stop tap), then define the fill valve and float briefly.",
+        "rule": "M15"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The excerpt shows no body-prose links to the money pages, and 'Search all 37 plumbing services' is a generic link; no blocked-toilet, leak or hot water service pages are visibly linked from the relevant passages.",
+        "fix": "Weave descriptive links into the low-pressure and 'When Should You Call a Professional' sections, for example to /how-to-increase-water-pressure-australia and the toilet repair service page.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The sentence 'understanding Australian water resources and usage can help conserve this precious resource' is an off-topic filler with a likely external link.",
+        "fix": "Remove it or replace it with a specific, relevant tip, such as dual-flush cistern water use.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The quick-checks table is useful but lacks a 'DIY or call a plumber' column, and the 'Flush valve not sealing' row has no matching H2.",
+        "fix": "Add a column for DIY difficulty or when to call, and add a short section on the flush valve seal.",
+        "rule": "M14"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "Byline credits 'Apex Plumbing Solutions team' with a named reviewer, but the author is not a named Person with a profile link.",
+        "fix": "Link Oscar's name to an author or about page and mirror it in the Article schema as Person.",
+        "rule": "M16"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The page uses curly apostrophes and the title and meta use a pipe separator; check the body for em or en dashes since they cannot be ruled out from the excerpt.",
+        "fix": "Scan all copy, alt text and schema for em or en dashes and replace with hyphens or commas.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-19T21:04:02.134Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
   }
 }
