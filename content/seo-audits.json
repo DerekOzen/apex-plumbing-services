@@ -2810,5 +2810,473 @@
     "auditedAt": "2026-12-19T21:04:02.134Z",
     "auditedBy": "derek",
     "model": "claude-sonnet-5-5"
+  },
+  "pg-304": {
+    "pageId": "pg-304",
+    "path": "/how-do-you-repair-a-cracked-toilet-tank",
+    "score": 62,
+    "summary": "A deep, well-structured guide with schema, a decision table and a named reviewer, but the body repeats itself and contradicts itself, the FAQ lacks answer-first evidence, internal linking is thin, and several claims need client verification.",
+    "suggestedTitle": "Cracked Toilet Tank Repair: Fix or Replace? | Apex",
+    "suggestedMeta": "Hairline or through crack? Learn how to tell what is wrong with your cracked toilet cistern, what a temporary repair can do, and when to replace it.",
+    "schemaRecommendation": "Keep Article, BreadcrumbList and FAQPage, and add a Person author with sameAs. Confirm FAQPage mirrors the visible Common Questions word for word. The Organization and Plumber nodes should not be duplicated site-wide boilerplate; make sure the Plumber node carries no unverified opening hours or street address.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The body contradicts itself: it says hairline cracks can be repaired and also that any visible crack 'should be replaced immediately', and the Hairline Cracks section is repeated almost word for word in the opening section.",
+        "fix": "Rewrite so one consistent verdict runs through the page (hairline above the water line: monitor or temporary seal; below the water line or through crack: replace) and remove the duplicated epoxy and sandpaper paragraphs.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "Under 'Types of Cracks' the opening text is muddled and has garbled lines ('Be with me, let's fix a toilet tank', 'As tankage, it becomes more brittle'), and the 'Bowl Cracks' section describes hairline, impact and age cracks rather than bowl cracks, so the section does not match its heading.",
+        "fix": "Rewrite each H3 so it opens with a direct 40-60 word answer on that crack type (hairline, step, bowl, leak) and carries real plumber-experience specifics.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The CTA block claims 'open 24/7', 'Free, no obligation', 'Free Quote', 'Fixed price before we start', 'Rated 4.8 on Google' and 'NSW licence 306733C'.",
+        "fix": "Verify with the client: 24/7 availability, free quotes, fixed-price-before-start, the 4.8 rating and its source, and the licence number, before keeping them live.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "'26+ years in the trade', 'Based on real Sydney jobs' and 'Reviewed by Oscar, co-owner' are experience and authority claims shown without supporting proof on the page.",
+        "fix": "Verify with the client and back them with a named reviewer bio, real job examples or photos from actual jobs.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The only visible in-body link is an inline mention for the overflowing tank. The page does not link to the money pages (a plumber or toilet repair service page) or to sibling guides such as /how-can-you-repair-a-leaking-toilet-without-making-it-worse and /how-to-detect-hidden-toilet-leaks-using-innovative-methods.",
+        "fix": "Weave descriptive exact-match anchors into the prose where each topic is discussed, including a commercial anchor to the relevant toilet repair or replacement service page.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The topic overlaps with /how-can-you-repair-a-leaking-toilet-without-making-it-worse and /how-to-detect-hidden-toilet-leaks-using-innovative-methods, since a cracked tank is a leak source and the Water Leaks section covers the same ground.",
+        "fix": "Keep this page on cracks only, cut the generic leak and flapper content, and link to those siblings instead of restating them.",
+        "rule": "M12"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title is 'How Do You Repair a Cracked Toilet Tank? | Apex Plumbing', which follows the same question formula as many sibling guides and does not carry the repair-or-replace angle that the page's table answers.",
+        "fix": "Use a title built on the page's own keyword and its distinct angle, for example 'Cracked Toilet Tank Repair: Fix or Replace? | Apex'.",
+        "rule": "M7"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The H2 'Common Questions' is generic, and the two how-to H2s repeat identical H3 steps ('Turn Off the Water Supply', 'Flush the Toilet') that read as template steps.",
+        "fix": "Rename the H2 to something specific such as 'Cracked Toilet Tank FAQs', and merge the repeated steps into a single shared prep section.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The decision table appears halfway down the page, after the repeated how-to text, and the page recommends a branded product (Flex Shot) with no explanation or evidence.",
+        "fix": "Move the repair-or-replace table near the top under the key takeaways, and either justify or remove the product mention.",
+        "rule": "M14"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The page carries both Organization and Plumber nodes; the Plumber type should be the single LocalBusiness-type node, and a service-area business must not carry a street address.",
+        "fix": "Merge them into one entity, drop any unverified address or hours, and add a Person author linked via sameAs.",
+        "rule": "M1"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The author is shown as 'the Apex Plumbing Solutions team', with a reviewer named only as Oscar and no surname, credentials link or bio.",
+        "fix": "Add a full named author or reviewer with a licence reference and a bio link, only if the client confirms the details.",
+        "rule": "M16"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The body should be scanned for em or en dashes, and the template page text uses a generic mix of styles.",
+        "fix": "Run a sitewide check and replace any dashes with hyphens, commas or rewording.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-19T21:04:23.333Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-305": {
+    "pageId": "pg-305",
+    "path": "/how-to-choose-the-right-plumber-in-sydney-qualifications-red-flags-local-tips",
+    "score": 68,
+    "summary": "A well-structured, answer-first licence-check guide with a table, schema and a named reviewer, but the URL slug, heading set and some claims do not match the page, and the internal links and licence/contact claims need verification.",
+    "suggestedMeta": "Check a plumber's licence in NSW in minutes. Get the questions to ask, the red flags to avoid and the paperwork you should receive. Sydney guide.",
+    "schemaRecommendation": "Keep Article, BreadcrumbList and Organization/Plumber. Confirm the FAQPage JSON-LD mirrors every visible FAQ exactly (the excerpt cuts off mid-answer, so check the full set). Use a named Person author with sameAs on Article instead of a team byline, and make sure dateModified matches the visible 'Updated 7 December 2026'. Do not add Review or AggregateRating markup for the self-served 4.8 Google rating.",
+    "findings": [
+      {
+        "category": "technical",
+        "severity": "high",
+        "issue": "The slug (/how-to-choose-the-right-plumber-in-sydney-qualifications-red-flags-local-tips) targets 'choose the right plumber in Sydney', but the title, H1 and content target 'check a plumber's licence NSW', so URL and topic disagree and the slug is long.",
+        "fix": "Keep the existing URL if it has rankings or leads and add a canonical, or move to a short slug like /how-to-check-a-plumbers-licence-nsw with a 301 from the old address, and approve this decision in writing.",
+        "rule": "2.38"
+      },
+      {
+        "category": "links",
+        "severity": "high",
+        "issue": "The excerpt shows only one contextual body link, to the emergency plumber page. Nothing links to the money pages the guide should funnel to (e.g. CCTV drain inspection or the locations page), and no exact-match commercial anchors are visible in the prose.",
+        "fix": "Weave descriptive exact-match anchors into the body at the point each topic is discussed, such as 'emergency plumber', 'CCTV drain camera inspection' and 'plumbers across Sydney', and confirm they are visibly styled.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The last H2 'Choosing a Plumber Questions' is awkward and generic, and it does not read as a real FAQ heading. The H2 set is otherwise a fairly standard template with no searcher-question wording.",
+        "fix": "Rename it 'Plumber Licence Questions (FAQ)' or similar, and phrase two or three H2s as the questions people search, such as 'How do I check a plumber's licence in NSW?'.",
+        "rule": "M10/M27"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The slug and original topic ('choose the right plumber in Sydney') overlap with the home page 'Plumber Sydney | Licensed Plumbers' and with the Sydney location pages. The 'Local Tips for Sydney Homes' section pulls commercial 'plumber Sydney' intent into an informational guide.",
+        "fix": "Keep the primary keyword strictly informational (licence check). Drop 'choose a plumber in Sydney' phrasing from the slug and headings, and link to the money pages with commercial anchors rather than competing for their terms.",
+        "rule": "M7/M12/2.6"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page asserts 'open 24/7', 'Free, no obligation' and 'Get a Free Quote', 'Rated 4.8 on Google', 'NSW licence 306733C', '26+ years in the trade' and 'Written by licensed plumbers'. Any of these may be unverified or banned for this client.",
+        "fix": "Verify each claim with the client against the Client Fact Register (24/7 capability, free quote wording, rating source and date, licence number, years of experience) before keeping it; remove any that cannot be confirmed.",
+        "rule": "M21/2.11"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page promises that the licence check covers 'what work it covers', 'notice of work lodged with NSW Fair Trading', 'contract required above a set value' and 'very limited exceptions' without naming the figure, the regulator page or the primary source. The 'set value' is vague.",
+        "fix": "Link to the official NSW Government licence check and the NSW Fair Trading guidance, state the current contract threshold from the primary source, and add a visible 'checked against' date.",
+        "rule": "M16/§6E"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline reads 'By the Apex Plumbing Solutions team | Reviewed by Oscar, co-owner', so there is a reviewer but no full named author profile, and the business name differs from the domain 'Apex Plumbing Services'.",
+        "fix": "Show a full-name author or reviewer with credentials and a bio link, mirror it in Article schema as Person with sameAs, and align the brand name used across the site, title and schema.",
+        "rule": "M16/M17"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title 'How to Check a Plumber's Licence in NSW | Apex Plumbing' is about 62 characters and says nothing about Sydney even though the page has Sydney tips. It is unique among siblings, so this is minor.",
+        "fix": "Keep it, or trim to under 60 characters, for example 'How to Check a Plumber's Licence in NSW | Apex'.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 148 characters and is a plain feature list with no hook or call to action.",
+        "fix": "Use the suggested meta, which adds the time-saving benefit and the Sydney context while staying under 160 characters.",
+        "rule": "M8"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "The page carries six schema types, including a Plumber/Organization entity and WebPage, and an FAQPage whose answers in the visible FAQ are truncated in the excerpt, so a mismatch cannot be ruled out. The Plumber LocalBusiness block may also be a template carry-over describing the business, not this guide.",
+        "fix": "Check FAQPage question and answer text matches the visible FAQ word for word, and keep LocalBusiness data limited to confirmed facts (no unconfirmed hours or street address for a service-area business).",
+        "rule": "M24/M1"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The 'Local Tips for Sydney Homes' section is generic (clay sewers, reactive clay soils) and is not tied to named suburbs or real Apex jobs, so information gain is limited.",
+        "fix": "Add two or three specific, verified examples from real Apex jobs, linking to the matching suburb pages such as Auburn or Blacktown where genuine.",
+        "rule": "M15"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The excerpt shows a stray space before a comma in 'Oscar , co-owner' and no em or en dashes were found, but the 'Search all 37 plumbing services' and 'Plumbers available right now' strips look like template elements.",
+        "fix": "Fix the spacing, scan the full HTML for any em or en dashes, and confirm the '37 services' count is accurate and the strip links to real pages.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-19T21:04:42.732Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-306": {
+    "pageId": "pg-306",
+    "path": "/how-to-clean-out-drains-without-using-chemicals-drain-cleaning",
+    "score": 72,
+    "summary": "A well-structured, answer-first guide with a real comparison table, one H1, and rich schema, but it overlaps with several sibling DIY drain pages, has a title 9 characters short of the ideal range, and carries several claims that need client verification.",
+    "suggestedTitle": "Clean Drains Without Chemicals: 4 Safe DIY Methods | Apex",
+    "suggestedMeta": "Clear a slow sink or shower drain without caustic cleaners: trap cleaning, plunger, hot tap water and a drain snake, plus when to stop and call a plumber.",
+    "schemaRecommendation": "Keep Article, BreadcrumbList and Plumber (with Organization), and confirm that the FAQPage JSON-LD mirrors every visible FAQ exactly (the visible FAQ list appears to be cut off after the third question). Add a named Person author with sameAs for Oscar, and set datePublished and dateModified to match the visible 'Updated 7 December 2026'. Do not add Review or AggregateRating markup for the self-served '4.8 on Google' claim.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "Several sibling guides cover overlapping DIY drain topics: /are-there-risks-to-using-hot-water-to-unclog-a-drain (hot water), /is-it-safe-to-use-a-plunger-on-all-types-of-drains (plunger) and /can-using-high-pressure-water-fix-all-blocked-drain-problems, while this page also has full H3 sections on hot water and plunger use.",
+        "fix": "Keep this page as the umbrella 'no chemicals' guide, shorten the hot water and plunger H3s to a direct answer, and link each to the sibling that owns that sub-topic with exact-match anchors.",
+        "rule": "M7/M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "Phrases such as 'Plumbers available right now', 'Tap to call, open 24/7', 'Free, no obligation' and 'Get a Free Quote' assert emergency capability and free quoting.",
+        "fix": "Verify 24/7 availability and free quoting with the client against the Fact Register before publishing, and reword or remove anything not confirmed.",
+        "rule": "M21/2.11"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The claims 'Rated 4.8 on Google', 'NSW licence 306733C', 'Written by licensed plumbers', '26+ years in the trade' and 'Based on real Sydney jobs' are unverified from the page alone.",
+        "fix": "Confirm each with the client (current rating and count, licence number and holder, years in trade) and keep the review claim sourced and current, with no self-serving review markup.",
+        "rule": "M16/M21"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title 'How to Clean Drains Without Chemicals | Apex Plumbing' is about 51 characters, on the short side, and omits the 'clean out' wording and the number of methods used in the H1.",
+        "fix": "Use a title near 55-60 characters that carries the primary keyword plus a specific hook, such as the suggested title.",
+        "rule": "M7"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page is a plain DIY guide with no commercial funnel beyond one blocked-drain link; the 'Plumbers available right now' CTA breaks the informational flow and may blur the page's informational intent.",
+        "fix": "Keep the CTA block but move it after the 'When to Stop and Call a Plumber' section and make the 'blocked drain' link exact-match to the money page's keyword anchor, e.g. 'blocked drain plumber in Sydney'.",
+        "rule": "M12/M48"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links are present in prose (smelly drains, pipes for preventing blockages, blocked drain) but the relevant siblings for hydro jetting, CCTV drain inspection and plunger safety are not linked where those topics arise.",
+        "fix": "Add in-body, exact-match links to /hydro-jet-drain-cleaning and /cctv-drain-camera-inspection in the 'When to Stop' section, and to the plunger and hot water sibling guides in their H3s.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "The visible FAQ block is truncated in the excerpt ('A...'), so it cannot be confirmed that the FAQPage schema matches every visible question and answer.",
+        "fix": "Check that each visible Q&A appears identically in the FAQPage JSON-LD and that the schema holds no extra or missing questions.",
+        "rule": "M1/M24"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The byline reads 'By the Apex Plumbing Solutions team | Reviewed by Oscar' with no linked author profile and no visible credential for Oscar beyond '26+ years'.",
+        "fix": "Add a named author or reviewer linked to an about or team profile, with their licence status shown if the client confirms it.",
+        "rule": "M16"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H2 'DIY Drain Cleaning Questions' is generic; the other H2s are well-written and specific to the topic.",
+        "fix": "Rename it to something like 'Common Questions About Cleaning Drains Without Chemicals' to carry the primary term.",
+        "rule": "M10/M27"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 143 characters and does not state a clear next step or the result a reader gets.",
+        "fix": "Extend to 150-160 characters with a specific outcome and a hook, as in the suggested meta.",
+        "rule": "M8"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The body copy shows no em or en dashes, but the excerpt contains hyphenated range wording that should be rechecked across headings, alt text and schema.",
+        "fix": "Scan all alt text, schema strings and image captions for em or en dashes and replace with hyphens or commas.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-19T21:04:58.386Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-307": {
+    "pageId": "pg-307",
+    "path": "/how-to-detect-hidden-toilet-leaks-using-innovative-methods",
+    "score": 62,
+    "summary": "A solid, schema-rich guide with a table, named reviewer and answer-first key takeaways, but it has generic question-style headings, a commercial CTA with claims to verify, a possible overlap with a sibling leak guide, and weak internal linking and answer-first openings.",
+    "suggestedTitle": "Hidden Toilet Leaks: How to Find a Silent Leak | Apex",
+    "suggestedMeta": "Silent toilet leaks waste water without a sound. Learn the food colouring, water meter and cistern tests, plus when to call a licensed Sydney plumber.",
+    "schemaRecommendation": "Keep Article, Plumber/Organization, WebPage and BreadcrumbList. Confirm the FAQPage mirrors the visible 'Common Questions' exactly (the excerpt does not show them), and make sure the Article schema carries the named author and dateModified. Do not add Review or AggregateRating markup for the self-served 'Rated 4.8 on Google' claim.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The embedded CTA says 'open 24/7', 'Free, no obligation', 'Get a Free Quote', 'Plumbers available right now' and 'Fixed in One Visit', which are banned or unverified claims.",
+        "fix": "Verify 24/7 capability, free quote and fixed-price claims and the 'fixed in one visit' promise with the client, and remove any that cannot be confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The article opens with a long, padded intro and ends up as three plain-sounding method blurbs (dye tablets, detection gel) with almost no steps, so the core question 'how do I detect a hidden leak' is not answered in the first ~50 words.",
+        "fix": "Open with a 40-60 word direct answer naming the food colouring, cistern level and water meter tests, then add numbered steps and expected results for each method.",
+        "rule": "M15"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The page targets hidden toilet leak detection and overlaps with /can-diy-methods-detect-hidden-plumbing-leaks-effectively and /how-can-you-repair-a-leaking-toilet-without-making-it-worse, both of which cover leak diagnosis and DIY tests.",
+        "fix": "Narrow this page's primary term to toilet cistern silent leaks only, and differentiate it from the general hidden leak DIY guide with a cross-link and distinct headings.",
+        "rule": "M7/M12"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The headings are generic and awkward, such as 'Why Is Hidden Toilet Leaks a Concern?', 'Conclusion' as an H3 under the professional section, and 'Common Questions', so they do not reflect researched searcher questions.",
+        "fix": "Rewrite H2s as researched, grammatical questions (for example 'How do you test a toilet for a silent leak?'), make Conclusion an H2 or drop it, and fix the grammar.",
+        "rule": "M10/M27"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title is 'How to Detect Hidden Toilet Leaks | Apex Plumbing', which is short at about 55 chars but does not use the 'silent leak' variant, and the H1 'Innovative Methods?' mismatches the actual content, which is mostly basic DIY tests.",
+        "fix": "Use the suggested title and retitle the H1 to match the content, dropping the inaccurate 'Innovative Methods' framing and the trailing question mark.",
+        "rule": "M7"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The body shows no in-prose links to related money or guide pages (for example the toilet repair service, /how-do-you-fix-a-toilet-that-wont-refill, /how-to-select-the-ideal-water-meter-for-your-home); only a 'Search all 37 plumbing services' search box and nav are visible.",
+        "fix": "Weave exact-match anchored links into the prose where each topic arises, including a commercial anchor to the toilet repair or leak detection service page.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline reads 'Apex Plumbing Solutions team' while the domain and title use 'Apex Plumbing Services/Apex Plumbing', and the badge claims 'Rated 4.8 on Google' and 'Written by licensed plumbers' without a visible source or link.",
+        "fix": "Use a consistent business name, link the reviewer to an author page with credentials, and confirm the rating and licence (NSW 306733C) with the client before showing them.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The text mentions 'thousands of gallons' (not metric, for an Australian audience) and 'infrared cameras' and 'ultrasonic' detection that are generic and unsupported, with no Sydney-specific facts, costs or water usage figures.",
+        "fix": "Use litres, add a verified wastage figure with its source, and add real Sydney job specifics to add information gain.",
+        "rule": "M15/M21"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The comparison table has only four short rows (test and what it shows) with no steps, cost or DIY-versus-plumber column, so it adds limited decision value.",
+        "fix": "Expand the table with a 'how to do it', 'time' and 'when to call a plumber' column.",
+        "rule": "M14"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The copy contains clumsy grammar and wording ('before they wreaking havoc', 'Hidden Toilet Leaks is a Concern', 'minimizing' in an Australian site) that undermines trust.",
+        "fix": "Proofread, correct 'wreaking' and the subject-verb errors, and use Australian spelling ('minimising').",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-19T21:05:14.581Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-308": {
+    "pageId": "pg-308",
+    "path": "/how-to-fix-a-leaking-shower-tap",
+    "score": 74,
+    "summary": "A well-structured, answer-first guide with a real table, FAQ and author attribution, but it has cannibalisation risk with the stuck-tap and dripping-tap siblings, unverified emergency and free-quote claims, a likely schema/identity mismatch and weak in-body link coverage.",
+    "suggestedTitle": "Leaking Shower Tap: Causes and How to Fix It | Apex",
+    "suggestedMeta": "Shower head dripping with the taps off, or water around the handle? Learn whether it is a washer, cartridge or O-ring, how it is fixed, and when to call a plumber.",
+    "schemaRecommendation": "Keep Article (with named Person author and dateModified), BreadcrumbList and a single Plumber/LocalBusiness entity. Make sure FAQPage mirrors the six visible FAQs exactly, and that the Organization name matches the visible brand (Apex Plumbing Solutions). Do not add Service or review markup to a guide.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page says \"open 24/7\", \"Plumbers available right now\", \"Free, no obligation\", \"Get a Free Quote\" and \"Fixed price before we start\", none of which is verified.",
+        "fix": "Verify after-hours/24-7 capability, free quote and fixed-price claims with the client before publishing, and remove or reword any that cannot be confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "\"Rated 4.8 on Google\" and \"NSW licence 306733C\" appear as trust signals with no visible source, review count or link.",
+        "fix": "Confirm the rating and licence number in the Fact Register, and link the rating to the live Business Profile with a review count and date. Do not add self-serving review markup.",
+        "rule": "M16"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The primary term overlaps with /how-to-stop-dripping-water-from-tap-easy-diy-fixes, /how-can-you-halt-the-laundry-room-taps-constant-drip and /how-to-remove-stuck-tap-handle, which all target dripping or leaking tap fixes.",
+        "fix": "Keep this page strictly on the shower tap (washer vs cartridge vs O-ring in a shower) and make sure the siblings do not carry \"shower tap\" in their titles or H2s; confirm each has a distinct primary keyword on its KET card.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The body promotes \"our dripping tap repair page\" and the guide competes with that money page for shower tap repair terms.",
+        "fix": "Keep the primary term informational (\"how to fix\", \"why is it leaking\") and link to the money page with a commercial anchor such as \"dripping tap repair\", never targeting the money page's primary term in the H1 or title.",
+        "rule": "M48"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links are thin: one to the stuck handle guide, one to dripping taps and one to the repair page, with no link to a shower or bathroom renovation page, hidden leak guide (/how-do-you-fix-a-leaky-water-pipe-in-the-wall) or leak detection service. The CTA block is separate from the prose.",
+        "fix": "Add descriptive exact-match links in the body at the leak-behind-tiles and mixer-replacement points, such as leak detection and bathroom renovation plumbing, and style them visibly.",
+        "rule": "M9"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title is the formulaic \"How to Fix a... | Apex Plumbing\" pattern shared with many siblings and exactly repeats the H1; the brand name also differs (\"Apex Plumbing\" vs \"Apex Plumbing Solutions\").",
+        "fix": "Use a title that adds a distinguishing specific (washer, cartridge, O-ring) and the correct brand, within 60 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 150 characters and decent, but it leads with a question rather than a direct answer and omits the three-cause specifics.",
+        "fix": "Lead with the answer (washer, cartridge or O-ring) and end with when to call a plumber, at 150-160 characters.",
+        "rule": "M8"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page opens with a good answer, but the intro stacks a site search box, trust badges and a \"Key Takeaways\" block before the body, and the CTA sits mid-article, which interrupts the answer-first flow.",
+        "fix": "Keep the opening answer and Key Takeaways at the top, move the search bar out of the article body, and move the CTA after the repair steps.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline reads \"By the Apex Plumbing Solutions team | Reviewed by Oscar, co-owner, 26+ years\" with no full name, licence or author profile link, and \"Based on real Sydney jobs\" has no example.",
+        "fix": "Add the reviewer's full name, licence and a link to an author or about page (a named Person in schema), and include one real job example or photo only if the client supplies it.",
+        "rule": "M16"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "Both Organization and Plumber are present. Their duplication, and whether the FAQPage covers all six visible FAQs (the last one is cut off in the excerpt), cannot be confirmed.",
+        "fix": "Use one business entity (Plumber) referenced by @id from Article, ensure FAQPage matches the visible FAQ text word for word, and verify dateModified matches the visible 7 December 2026.",
+        "rule": "M24"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H2 \"Shower Tap Questions\" and \"Leaks You Should Not Ignore\" are generic, and the bold step labels (Turn Off the Water, etc.) are not real H3 headings.",
+        "fix": "Rename the FAQ H2 to something specific such as \"Shower tap leak FAQs: washers, cartridges and tile damage\" and mark the five repair steps as H3s.",
+        "rule": "M10"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The excerpt shows no em or en dashes, but the table and body should be confirmed clear of them, and \"26+ years\" and similar strings need checking in the schema and alt text too.",
+        "fix": "Run a sitewide scan for dashes in copy, meta, schema and alt text before publishing.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-19T21:05:32.712Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
   }
 }
