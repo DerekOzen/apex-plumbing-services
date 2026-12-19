@@ -936,5 +936,465 @@
     "auditedAt": "2026-12-19T20:57:55.806Z",
     "auditedBy": "derek",
     "model": "claude-sonnet-5-5"
+  },
+  "pg-284": {
+    "pageId": "pg-284",
+    "path": "/cctv-drain-camera-inspection",
+    "score": 74,
+    "summary": "A strong, answer-first service page with a real data table, a single H1, rich schema and good in-prose links, held back by a title with no keyword-match beyond the basics, several unverified claims (no call-out fee, free quote, $70 off, 4.8 from 140+ reviews, 'open' status), a thin heading set and a possible FAQPage/visible FAQ mismatch.",
+    "suggestedTitle": "CCTV Drain Camera Inspection Sydney | Footage + Report",
+    "suggestedMeta": "Book a CCTV drain camera inspection in Sydney. Licensed Apex plumbers find roots, cracks and collapses and give you the footage and a written report.",
+    "schemaRecommendation": "Keep Plumber (LocalBusiness subtype), Service, WebPage, BreadcrumbList and FAQPage, but make sure the FAQPage mirrors every visible FAQ word for word, including the truncated last question about clearing the drain first. Do not use AggregateRating/Review markup on the Service or Plumber entity for the 4.8 from 140+ reviews claim unless it is verified and meets Google's review snippet rules. Keep the Service areaServed as Sydney and avoid a street address in the schema if Apex is a service-area business.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page asserts 'No call-out fee*', 'the quote is free', 'Get a Free Quote' and a '$70 Off' new customer special, which are pricing and offer claims that may be unverified or banned.",
+        "fix": "Verify with the client that the no call-out fee, free quote and $70 off offers are current and permitted, and remove or reword any that are not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "'Call now, we are open 1300 096 668' and 'Drain camera crews booking now' imply live availability and possibly after-hours capability, which is not confirmed.",
+        "fix": "Confirm trading hours and any after-hours or emergency capability with the client and only state what is verified.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The '4.8 from 140+ Google reviews' figure and the single named review quote are shown without a visible source link or verification, and a rating figure risks being used for self-serving review markup.",
+        "fix": "Verify the rating and count against the Google Business Profile, link to the source, quote reviews word for word, and keep review rating out of the page's own schema.",
+        "rule": "M51"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title 'CCTV Drain Camera Inspection Sydney | Apex Plumbing' is about 55 characters and fine on length but is the same formula as sibling service titles and has no differentiating value cue.",
+        "fix": "Use a title that adds a distinct benefit (footage and report) while keeping the primary keyword and Sydney near the front.",
+        "rule": "M7"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "The FAQ excerpt is cut off mid-answer, so it cannot be confirmed that every visible FAQ is mirrored in the FAQPage JSON-LD, and the Service schema may be generic.",
+        "fix": "Compare the FAQPage JSON-LD against all visible questions and answers and make them identical; give the Service schema its own serviceType, areaServed and provider.",
+        "rule": "M24"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The H2 set is short and partly generic ('Drain Camera Questions', 'CCTV Inspection Costs'), and misses researched searcher questions such as how long an inspection takes, whether it finds a stormwater fault, or what the process looks like on the day.",
+        "fix": "Add researched H2s or H3s covering the process on the day, how long it takes, blocked-drain-first handling and sewer vs stormwater scope, each opening with a direct answer.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The sections on cost and pre-purchase give no concrete specifics such as typical inspection duration, footage format or report turnaround, so information gain over competitors is limited.",
+        "fix": "Add verified specifics from real Apex jobs (typical visit length, how the footage is delivered, report turnaround) after confirming them with the client.",
+        "rule": "M15"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "Internal links to the relining guide, blocked drain service and repeat-blockage guide are well placed in prose, but there is no link to the hydro jet drain cleaning page even though clearing the line first is discussed, and 'You can see recent Apex jobs first' is a vague anchor.",
+        "fix": "Link 'jetting' in the clear-first passage to /hydro-jet-drain-cleaning with an exact anchor and change the projects anchor to 'recent drain inspection projects'.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The page links the phrase 'blocked drain plumber sydney' as an anchor, which overlaps the Blocked Drains parent's primary term and could pull the CCTV page toward it.",
+        "fix": "Keep the CCTV page's own keyword in the title and H1, use a natural anchor to the blocked drains page, and check that the page does not target the parent's primary term.",
+        "rule": "M12"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The disclaimer text 'Terms and conditions apply. Please call the office for further information.' repeats twice and the promo block reads as template text; also check there are no en or em dashes in the full body copy.",
+        "fix": "State the offer terms once clearly, and scan all copy, meta and schema for em and en dashes and replace them with hyphens or commas.",
+        "rule": "M26"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "There is no named author or named technician and no visible statement of the camera equipment or standards used, so experience is asserted but not evidenced beyond the licence number.",
+        "fix": "Add a named technician or reviewer and real details of the inspection process and equipment, only if the client confirms them.",
+        "rule": "M16"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:58:18.492Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-285": {
+    "pageId": "pg-285",
+    "path": "/contact",
+    "score": 58,
+    "summary": "The contact page has a single H1, unique title and meta and sensible schema types, but it asserts several unverified claims (24/7, free quote, no call-out fee, street-level base), has no table, thin answer-first structure and no in-prose internal links beyond two, and carries several sensitive claims that need client verification.",
+    "suggestedTitle": "Contact Apex Plumbing Solutions | Sydney Plumbers",
+    "suggestedMeta": "Call 1300 096 668 or send your job details and photos for a fixed-price quote. Licensed Sydney plumbers (NSW licence 306733C) based in Lidcombe.",
+    "schemaRecommendation": "Keep ContactPage, Plumber (LocalBusiness subtype) and BreadcrumbList; make sure Organization is not duplicated with the Plumber entity (reference it via @id), and only include openingHours/24-7 and areaServed once the client confirms them. Do not use a streetAddress for this service-area business. No FAQPage is needed unless a visible FAQ is added.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page asserts 24/7 availability, 'including public holidays' and 'answered by our team, not a call centre' as fact.",
+        "fix": "Verify after-hours and emergency capability and the call-handling claim with the client before publishing, and record them in the Fact Register.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "'Free quote', 'No call-out fee*' and 'fixed price before any work starts' appear several times, with an unexplained asterisk footnote ('terms and conditions apply').",
+        "fix": "Confirm each offer with the client, and either state the actual terms on the page or remove the claims.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The service-area block lists 'Apex base, Lidcombe NSW 2141' as if it were a location detail; this is a service-area business.",
+        "fix": "Confirm with the client whether a base location may be shown, and keep any street address out of the page and schema.",
+        "rule": "2.11"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "The page carries both Organization and Plumber plus ContactPage; there is a risk of duplicated or conflicting business entities, and 24/7 hours may be in the schema without confirmation.",
+        "fix": "Merge into one Plumber entity linked by @id, make ContactPage reference it, and include hours, areaServed and licence only if verified.",
+        "rule": "M1/M24"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "There is no data table, for example a 'which way to contact us / what to expect' or 'job type vs urgency and response' table.",
+        "fix": "Add a real HTML table matching job type (urgent leak, gas, blocked drain, planned install) to the best contact route and what to expect, using only verified claims.",
+        "rule": "M14"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Only two links appear in prose (areas serviced and emergency plumber), and none go to the main service pages such as blocked drains, hot water or gas fitting from the job-type selector.",
+        "fix": "Weave descriptive exact-match anchors to the relevant service pages into 'What to Tell Us About the Job', and link the locations page with a clear anchor.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "H2s are generic ('Call or Request a Quote', 'What to Tell Us About the Job') and none opens with a direct answer to what a searcher wants, such as how to reach a plumber or what it costs.",
+        "fix": "Keep one H1 and rewrite the H2s around real customer questions, each opening with a 40-60 word direct answer.",
+        "rule": "M15/M10"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The licence number 306733C is shown, but there is no licence type, no accreditation or association logos and no link to verify the licence.",
+        "fix": "Show the verified licence type with a link to the NSW Fair Trading check, and add verified accreditations only if the client confirms them.",
+        "rule": "M16"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title is at the limit and is unique, but the phone number consumes characters that would be better spent on a location term; it shares the 'Contact Apex' pattern with the about-us page.",
+        "fix": "Use 'Contact Apex Plumbing Solutions | Sydney Plumbers' and keep the number in the meta.",
+        "rule": "M7"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "The page shows 'Answering calls now' status text and a 'Select now' dropdown label in the extracted body, suggesting live-status UI that may be misleading if it is not tied to real hours.",
+        "fix": "Remove or make the live status accurate to confirmed hours, and make sure the form meets the Nifty form standard (required email, validation, real success state).",
+        "rule": "M43"
+      },
+      {
+        "category": "technical",
+        "severity": "medium",
+        "issue": "The form lists Email as '(optional)', which breaks the Nifty form standard that requires email on every enquiry form.",
+        "fix": "Make the email field required and verify the spam protection, privacy notice and success state.",
+        "rule": "M43"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:58:33.032Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-286": {
+    "pageId": "pg-286",
+    "path": "/diagnosing-washing-machine-drain-problems",
+    "score": 62,
+    "summary": "A usable troubleshooting guide with schema and a table, but the intro is generic rather than answer-first, the opening sections are thin filler copy, key claims need client verification, and the meta description is not written as a compelling snippet.",
+    "suggestedTitle": "Washing Machine Not Draining? Causes and Fixes | Apex",
+    "suggestedMeta": "Washing machine not draining? Check the drain hose, pump filter, standpipe and drain line to find the cause, and learn when a licensed Sydney plumber is needed.",
+    "schemaRecommendation": "Keep Article, BreadcrumbList and FAQPage, but confirm the FAQPage mirrors the visible Common Questions exactly (the excerpt is cut off, so check every Q&A matches). Add a Person author entity with sameAs for the named reviewer (Oscar) and avoid duplicating Organization and Plumber entities as separate unlinked nodes; link them with @id. Do not add HowTo, as it is retired.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page opens with a generic rhetorical question about laundry not getting clean and never defines the core problem or gives a direct 40-60 word answer to why a washing machine is not draining.",
+        "fix": "Replace the intro with a direct answer naming the most common causes (kinked or blocked hose, blocked pump filter, failing pump, blocked drain line) and who fixes each.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The 'Overview' section defines the drain incorrectly as an outgoing tube and an incoming tube, mixing in the water inlet hose, which is inaccurate and weakens trust.",
+        "fix": "Rewrite the overview to describe the drain hose, pump, standpipe and household drain line accurately, or fold it into the answer-first intro.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "Several sections are thin filler with no specifics: 'Check the Manual First' says nothing actionable, 'The Drive Belt' and 'The Lid Switch' give no symptoms, no checks, and no guidance on who fixes them, and the drive belt section does not apply to many modern direct-drive machines.",
+        "fix": "Rewrite each section with an opening direct answer, the specific symptom, a safe check, and when to stop and call a plumber or appliance technician; note which machine types have a belt.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "Visible claims such as '26+ years in the trade', 'Reviewed by Oscar, co-owner', 'Rated 4.8 on Google' and 'NSW licence 306733C' appear on the page without evidence on the page itself.",
+        "fix": "Verify with the client that each is current and accurate, link the licence number to the NSW Fair Trading register, and give the reviewer a linked author bio with Person schema.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The call-to-action block claims 'open 24/7', 'Plumbers available right now', 'Free, no obligation' and 'Free Quote' with a 'fixed price before we start', and it is a kitchen sink promo block on a washing machine page.",
+        "fix": "Mark 24/7 and free quote claims as to verify with the client, and swap the promo for one relevant to laundry drains and blocked drain cleaning.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The 'Search all 37 plumbing services' line and the 'Written by licensed plumbers / Based on real Sydney jobs' badges are unverified boilerplate claims, and the body contains vague filler like 'Please click here to learn more' with no link target.",
+        "fix": "Verify the service count and 'real Sydney jobs' claim with the client, and remove the 'click here' line or replace it with a descriptive link to the relevant service page.",
+        "rule": "M21"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The only internal links sit in one closing paragraph (slow draining sinks, garbage disposal, blocked kitchen sink, drain cleaning), not at the point each topic is discussed, and the blocked-drain service pages that should receive the commercial push are not linked from the 'standpipe overflows' and 'drain line' sections.",
+        "fix": "Add exact-match anchors in the relevant sections (for example 'blocked drain' and 'hydro jetting' / 'CCTV drain camera inspection' where the drain line is discussed) and keep the closing paragraph short.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The informational page must funnel to its money page; it does not link to the blocked drain or drain cleaning money pages with a commercial anchor, and its title shares the problem-intent with other 'how to unclog' guides on the site.",
+        "fix": "Link to the owning drain cleaning page with a commercial anchor and keep this page's primary term informational (washing machine not draining) so it does not compete with money pages.",
+        "rule": "M12"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The current title is fine in length but the primary phrase leads with a question, and the meta description reads as a list of components rather than a compelling snippet with a reason to click.",
+        "fix": "Use the suggested title and meta, keeping the primary term first and adding when a plumber is needed.",
+        "rule": "M7"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Headings are generic ('Overview', 'Common Questions', 'The Drive Belt', 'The Lid Switch') rather than researched question or symptom headings, and 'Overview' wastes the key H2 slot.",
+        "fix": "Rename H2s to real searcher phrasing such as 'Why is my washing machine not draining?', 'How do I check the drain hose and filter?', 'When is a blocked drain line the cause?'.",
+        "rule": "M10"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The body copy contains clumsy, partly inaccurate wording ('front loader's wash tub', 'turn the knob', 'rinse your clothes thoroughly before loading them') and reads as lightly edited generic text.",
+        "fix": "Edit for accuracy and plain Australian English, with specifics from real Apex jobs rather than generic advice.",
+        "rule": "M15"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "The page shows five images but the excerpt gives no alt text evidence, and the safety step ('turn off your power') is not paired with a clear warning to isolate power and water before opening the pump filter.",
+        "fix": "Confirm descriptive alt text on all five images and add a short safety note before any DIY pump or hose check.",
+        "rule": "M44"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:58:52.313Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-287": {
+    "pageId": "pg-287",
+    "path": "/does-rusting-inside-pipes-lead-to-bursts",
+    "score": 68,
+    "summary": "A solid informational guide with a good title, meta, table, key takeaways and FAQPage schema, but it delays the direct answer in the intro, has a duplicated FAQ heading structure, includes padded or doubtful technical advice, and carries several business claims that need client verification.",
+    "schemaRecommendation": "Article (with a named Person author and reviewer, plus dateModified), BreadcrumbList and FAQPage are right. Confirm the FAQPage mirrors exactly one visible FAQ block (there are currently two FAQ-style headings). Check that Organization and Plumber are not just a sitewide copy and that any aggregateRating is only used if the 4.8 rating is verified and permitted. Do not add Product or Service schema to this guide.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The intro asks 'does rusting really lead to bursts?' and then says 'this article explores', so the direct answer is deferred instead of given in the first 40-60 words.",
+        "fix": "Open with a 40-60 word answer: yes, internal rust thins and narrows iron and galvanised pipe walls until they leak or burst under pressure, then define the core terms briefly.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The page has two FAQ-style headings, 'H3: Frequently Asked Questions' (an H3 with no H2 parent after the cost section) and 'H2: Common Questions', which muddles the outline and the FAQ schema match.",
+        "fix": "Merge into one H2 'Common Questions' with the question H3s beneath it, and make the FAQPage JSON-LD mirror exactly those visible Q&As.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "Some prevention advice looks generic or doubtful: 'proper ventilation' prevents internal rust, water softeners prevent rust, PVC as a replacement for pressurised water supply, and a cathodic protection paragraph about pipelines that the page admits is not relevant to homes.",
+        "fix": "Have the licensed plumber review and replace this with accurate Sydney-relevant advice (copper or PEX for supply lines, galvanised pipe in older homes, when relining or replacement is needed) and delete the pipeline filler.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The call-to-action block makes claims that may be unverified: 'open 24/7', 'Plumbers available right now', 'Free, no obligation Get a Free Quote', 'Rated 4.8 on Google', 'NSW licence 306733C' and 'fixed price before we start'.",
+        "fix": "Verify each of these with the client against the fact register (after-hours capability, free quote, current Google rating and review count, licence number) before keeping them.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The cost section 'What Are the Costs of Repairing Rusted Pipes?' risks unsupported figures, and the page offers little Sydney-specific information gain despite the 'Based on real Sydney jobs' claim.",
+        "fix": "Only include price ranges the client confirms, with the factors that drive cost, and add a real Sydney example (older galvanised or iron supply lines, what was found on a job), flagged for client verification.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline credits 'the Apex Plumbing Solutions team', and the reviewer is given only as 'Oscar ,' (stray space, no surname or credentials link), which is weak for a named-author requirement.",
+        "fix": "Show a named Person author or reviewer with full name, licence or credentials and a bio link, mirrored in Article schema author, and fix the stray space.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Body links to the burst-pipes sibling appear in two separate paragraphs, and no visible exact-match link goes to a service page for pipe replacement or repair where the commercial next step is discussed.",
+        "fix": "Link once to /most-common-causes-of-burst-pipes with a descriptive anchor, and add an in-prose exact-anchor link to the relevant pipe repair or replacement service page, plus the pipe relining vs replacement guide.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The topic overlaps /most-common-causes-of-burst-pipes (causes of bursts) and other leak guides, so burst-cause queries could split between the two pages.",
+        "fix": "Keep this page strictly on internal rust and corrosion as the cause, and use an explicit link to the broader causes guide rather than repeating its content.",
+        "rule": "M12"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H1 'Does Rusting Inside Pipes Lead to Bursts' differs from the title wording ('Rust Inside Pipes') and has no question mark.",
+        "fix": "Align the H1 to 'Does Rust Inside Pipes Lead to Bursts?' so the title, H1 and primary term match.",
+        "rule": "M7"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "Organization and Plumber are both output on a blog post and may be a sitewide template copy, and the brand name varies between 'Apex Plumbing' in titles and 'Apex Plumbing Solutions' on the page.",
+        "fix": "Keep one consistent business entity referenced from Article publisher, and standardise the brand name across title, byline and schema.",
+        "rule": "M24"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:59:19.464Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-288": {
+    "pageId": "pg-288",
+    "path": "/gas-cooktop-installation",
+    "score": 78,
+    "summary": "A strong, well-structured service page with a real comparison table, answer-first sections, in-prose links and a rich schema set, held back by a few unverified claims, an image placeholder, near-twin intent with the gas oven sibling and a thin local angle.",
+    "suggestedTitle": "Gas Cooktop Installation Sydney | Licensed Gas Fitters",
+    "suggestedMeta": "Licensed Sydney gas fitters install, replace and convert gas cooktops, leak test every joint and leave you the compliance certificate. Call 1300 096 668.",
+    "schemaRecommendation": "Keep Plumber/Service/BreadcrumbList/FAQPage, but confirm FAQPage mirrors all six visible FAQs word for word, and avoid Organization duplicating the sitewide block. Do not add AggregateRating or Review markup for the 4.8 Google reviews, since self-serving review markup is not eligible. Ensure Service has areaServed and no street address is exposed if Apex is a service-area business.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page asserts \"No call-out fee*\", a \"$70 Off\" new customer special, \"we are open\" and a \"Free Quote\" button, none of which are confirmed in the fact register.",
+        "fix": "Verify the call-out fee, $70 special, free quote wording and opening status with the client, and remove or reword anything not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The claim \"4.8 from 140+ Google reviews\" and the licence number 306733C are shown as fact and may be unverified or stale.",
+        "fix": "Confirm the rating, review count and licence number against Google Business Profile and the NSW Fair Trading register, and mark them in the fact register.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "A visible \"Gas cooktop installation photo to come\" placeholder is live on the page, and the 5 images are not confirmed as original or with real alt text.",
+        "fix": "Replace the placeholder with a real job photo with descriptive alt text, or remove the slot before publishing.",
+        "rule": "M28"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "Title and intent sit very close to the sibling /gas-oven-installation (\"Gas Oven Installation Sydney | Freestanding and Wall Ovens\"), and the Gas Plumber parent page also targets gas fitting broadly.",
+        "fix": "Keep this page's primary as gas cooktop installation only, keep the oven page's terms off it (the oven link is fine), and make sure no title or H2 carries \"gas fitting\" or \"gas oven\" terms.",
+        "rule": "M12"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title suffix \"Connect, Convert, Replace\" is a generic formula and omits the licensed-trust signal that supports the click, and \"gas fitters\" is used in the meta instead.",
+        "fix": "Use a title with the primary keyword plus Sydney and a differentiator such as \"Licensed Gas Fitters\", within 60 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The cost section gives no real figures or ranges, so it only partly answers the intent behind \"gas cooktop installation cost\" and adds little information gain over competitors.",
+        "fix": "Add verified typical price ranges per install type, or a clear \"from\" figure confirmed by the client, in the table and the opening answer.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The \"Cooktop Installation Costs\" and \"Converting from Electric to Gas\" sections open with context rather than a direct 40-60 word answer to the section's question.",
+        "fix": "Open each section with a concise answer, for example what drives cost, or what an electric-to-gas conversion needs, before the detail.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "Some H2s are generic labels (\"What Installation Includes\", \"Cooktop Questions\") with no keyword or searcher phrasing, and the H3 sits inside the cost section only.",
+        "fix": "Rewrite as researched, question-led headings such as \"What does gas cooktop installation include?\" and \"Gas cooktop installation FAQs\".",
+        "rule": "M10"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links are present but few: the oven, gas plumber and leak pages are linked, while related guides (/are-there-specific-regulations-for-gas-installations, /how-to-safely-disconnect-gas-appliances-a-complete-guide, /bbq-gas-fittings) are not woven in.",
+        "fix": "Add exact-match anchored in-prose links to the NSW gas rules guide in the compliance section and the disconnect guide in the replacement section.",
+        "rule": "M9"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "There is no named gas fitter or author, no visible gas licence class and no regulator link, and the review quote is generic and not about cooktop work.",
+        "fix": "Add the gas fitting licence class, a named technician with real experience, and a review relevant to gas appliance installs if one is genuine.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The page is Sydney-wide with no named suburbs or local specifics such as strata or apartment gas rules, which limits local relevance.",
+        "fix": "Add real local detail, for example Jemena network areas and apartment or strata gas considerations, and link to /locations.",
+        "rule": "M15"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The body copy contains a mix of asterisked terms and a duplicated \"Terms and conditions apply\" disclaimer, and the CTAs repeat (Call now, Get a Free Quote twice).",
+        "fix": "Consolidate the disclaimer into one visible note and keep one primary CTA per section.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:59:35.706Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
   }
 }
