@@ -1396,5 +1396,474 @@
     "auditedAt": "2026-12-19T20:59:35.706Z",
     "auditedBy": "derek",
     "model": "claude-sonnet-5-5"
+  },
+  "pg-289": {
+    "pageId": "pg-289",
+    "path": "/gas-oven-installation",
+    "score": 76,
+    "summary": "A well-structured gas oven service page with a real table, a matching FAQ and good schema coverage, held back by unverified offers and claims, a missing visible author or licence detail, a generic CTA strip, and some thin sections.",
+    "suggestedTitle": "Gas Oven Installation Sydney | Licensed Gas Fitters | Apex",
+    "suggestedMeta": "Need a gas oven installed or replaced in Sydney? Licensed Apex gas fitters connect freestanding and wall ovens, leak test and issue the certificate.",
+    "schemaRecommendation": "Keep Plumber (LocalBusiness subtype), Service, WebPage, BreadcrumbList and FAQPage. Confirm the FAQPage has all 6 visible questions word for word, and that Service has areaServed, provider and no unverified price or offer. Do not add AggregateRating for the 4.8 Google reviews, which is self-serving review markup.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page asserts 'No call-out fee*', 'Get a Free Quote', 'free consultation' (in the review quote), a '$70 Off' new customer special, and 'we are open' next to the phone number, all with vague terms.",
+        "fix": "Verify each with the client (free quote, no call-out fee, the $70 offer, hours or after-hours availability) and state the actual terms visibly, or remove the claim.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The '4.8 from 140+ Google reviews' stat and the licence number 306733C are shown without a visible source link or verification note on the page.",
+        "fix": "Confirm both against the Client Fact Register, link the reviews to the real Google Business Profile, and keep the licence number current.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The emergency block ('Oven will not light or smells of gas? ... call us') and the 'we are open' line imply urgent or after-hours capability that may not be confirmed.",
+        "fix": "Verify with the client whether emergency or after-hours gas response is offered and word the block to match; keep the safety advice (turn off the gas, leave the property) regardless.",
+        "rule": "2.11"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The cost section gives no price range or concrete typical figures, only factors, so it adds limited information gain over competitors.",
+        "fix": "If the client can confirm a typical 'from' price or a range for a straight swap versus a new gas line, add it to the table with a 'guide only' note; do not invent figures.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The 'Gas oven installation photo to come' placeholder text and a generic 'Gas oven installation Sydney customers often look at recent Apex jobs first' sentence are visible, and the latter is a stuffed, unlinked line.",
+        "fix": "Replace the placeholder with a real job photo with descriptive alt text, and reword the sentence to link naturally to the relevant project page with a descriptive anchor.",
+        "rule": "M9"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links are present but thin: the cooktop link uses a long anchor to a cost guide, while the sibling /gas-cooktop-installation money page, /bbq-gas-fittings and /how-to-safely-disconnect-gas-appliances-a-complete-guide are not clearly linked where they are discussed.",
+        "fix": "Link 'gas cooktop installation' to /gas-cooktop-installation, link the disconnect and capping step to the disconnect guide, and link the NSW regulations guide near the compliance certificate sentence, all with exact-match anchors in body prose.",
+        "rule": "M11"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page has one review, for a water heater installation, which does not relate to gas ovens, and no named gas fitter or author appears.",
+        "fix": "Use a real review that mentions oven or gas appliance work if one exists, and name the licensed gas fitter or reviewer who stands behind the page.",
+        "rule": "M16"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H2 'Gas Oven Questions' and the H3 'Which Oven Are You Installing?' are fairly generic, and the content does not use the oven-conversion and compliance questions customers search for as headings.",
+        "fix": "Rename the H2s to researched phrasing, for example 'Gas Oven Installation Cost in Sydney' and 'Do You Need a Licensed Gas Fitter to Install a Gas Oven?'.",
+        "rule": "M10"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title ('Gas Oven Installation Sydney | Freestanding and Wall Ovens') is about 62 characters and carries no brand, and its pattern is similar to the sibling '/gas-cooktop-installation' title.",
+        "fix": "Shorten it to 60 characters or fewer, include the brand, and differentiate the pattern from the cooktop page.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is around 140 characters and makes no mention of the licence or the fixed price.",
+        "fix": "Extend it to 150-160 characters with the licensed gas fitter and certificate angle, avoiding any unverified offer.",
+        "rule": "M8"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "This page overlaps with the sibling /gas-cooktop-installation page (shared 'Connect, replace' intent) and with /are-there-specific-regulations-for-gas-installations on the compliance certificate topic.",
+        "fix": "Keep the oven-only primary term here, keep the cooktop-and-oven combined content short with a link to the cooktop page, and point regulation detail to the regulations guide.",
+        "rule": "M12"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The 'Terms and conditions apply' asterisk disclaimer is repeated and vague, with no visible link to full terms.",
+        "fix": "Link the asterisk to a terms section or page stating the actual conditions of the offer and call-out fee.",
+        "rule": "M21"
+      }
+    ],
+    "auditedAt": "2026-12-19T20:59:57.064Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-290": {
+    "pageId": "pg-290",
+    "path": "/gas-smell-in-the-kitchen-a-sydney-homeowners-safety-checklist-and-how-it-connects-to-safe-gas-fitting",
+    "score": 78,
+    "summary": "A strong, answer-first safety guide with a table, schema and in-prose links, but the title and URL are weak, the page carries unverified emergency and pricing claims, and it risks overlapping sibling gas pages.",
+    "suggestedTitle": "Gas Smell in the Kitchen: What to Do Now | Apex Plumbing",
+    "suggestedMeta": "Smell gas near your cooktop or oven? Turn off, ventilate and call for help. Learn common kitchen causes and how a licensed gasfitter prevents leaks.",
+    "schemaRecommendation": "Keep Article, WebPage, BreadcrumbList and FAQPage, and confirm the FAQPage mirrors every visible FAQ word for word. The page carries both Organization and Plumber, so make sure they are linked by @id and not duplicated. Add a Person author node with sameAs for Oscar, and do not add review or aggregateRating markup on this informational page.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page states 'open 24/7', 'Free, no obligation' quotes, 'Fixed price before we start', 'Rated 4.8 on Google' and 'NSW licence 306733C' as fact.",
+        "fix": "Verify each with the client (after-hours capability, free quote, fixed pricing, current rating, licence number) before publishing and remove any that are not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The page covers gas appliance safety, disconnecting appliances and meter faults, which overlaps the siblings /how-to-safely-disconnect-gas-appliances-a-complete-guide, /how-can-you-tell-if-your-gas-meter-is-faulty, /gas-cooktop-installation and /gas-oven-installation.",
+        "fix": "Keep this page on the informational 'gas smell in the kitchen' term and do not target installation terms. Cross-link to the sibling pages with distinct anchors and confirm the keyword table gives each page its own owner.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The link to the money page is a generic 'gas plumber and gas fitting page' in the last section. The sibling list includes /gas-cooktop-installation and /gas-oven-installation, but the excerpt shows no body link to either.",
+        "fix": "Add exact-match commercial anchors such as 'gas cooktop installation' and 'gas oven installation' in the causes and prevention sections, pointing to those pages.",
+        "rule": "M9"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title 'Gas Smell in the Kitchen: A Safety Checklist | Apex' is about 52 characters, but it uses the shortened brand 'Apex' (the site elsewhere says 'Apex Plumbing') and does not signal the urgent action intent.",
+        "fix": "Use 'Gas Smell in the Kitchen: What to Do Now | Apex Plumbing' to lead with the primary keyword and match the brand used across sibling titles.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 145 characters and is fairly generic. It does not mention Sydney or the licensed gasfitter angle.",
+        "fix": "Rewrite it to about 155 characters with a location cue and a clear next step, as in the suggested meta.",
+        "rule": "M8"
+      },
+      {
+        "category": "technical",
+        "severity": "medium",
+        "issue": "The URL slug is very long ('gas-smell-in-the-kitchen-a-sydney-homeowners-safety-checklist-and-how-it-connects-to-safe-gas-fitting') and is not short and descriptive.",
+        "fix": "Use a short slug such as /gas-smell-in-the-kitchen and 301 the old path, following the site's permalink pattern rules.",
+        "rule": "M52"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The H2 'Kitchen Gas Smell Questions' is generic. The FAQ and the 'Is a Small Smell Normal?' section need to open with a direct 40-60 word answer.",
+        "fix": "Rename it to something specific such as 'Kitchen Gas Smell: Your Questions Answered' and check every FAQ answer opens with a concise direct answer.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page names 'Reviewed by Oscar, co-owner, 26+ years in the trade' and a Jemena emergency number (131 909). A safety page like this needs a primary-source reference, and the experience claim is unverified.",
+        "fix": "Confirm Oscar's role and years with the client, link the Jemena and NSW Fair Trading or SafeWork gas guidance, and verify that the Jemena network covers the service area.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The line 'In the Jemena network, call Jemena on 131 909' is stated as fact, and the page gives no instruction for areas served by other gas networks.",
+        "fix": "Verify the number against the network's official page and add guidance for other networks, such as 'call your gas network provider or 000'.",
+        "rule": "M21"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The page carries six schema types. The FAQPage must exactly match the visible FAQ, and the excerpt is cut off mid-FAQ so this cannot be confirmed.",
+        "fix": "Check the FAQ schema text against the visible questions and answers. Make sure the Article author is a Person with sameAs and dateModified matches 'Updated 7 December 2026'.",
+        "rule": "M24"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The page uses straight-quote gas terms and a 'Gas smell and appliance safety' breadcrumb, and it should be scanned for any em or en dashes in body, schema or alt text.",
+        "fix": "Run a dash scan across copy, meta, schema and alt text and replace any with a hyphen or comma.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-19T21:00:13.082Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-291": {
+    "pageId": "pg-291",
+    "path": "/heat-pump-hot-water-in-sydney-how-the-2026-rebates-work-and-what-you-can-expect-to-pay",
+    "score": 68,
+    "summary": "A solid, answer-led guide with schema, a comparison table and a named reviewer, but it has a title that is probably too long, a thin cost section with no real figures, no body links to the money page beyond two generic ones, and several claims to verify with the client.",
+    "suggestedTitle": "Heat Pump Hot Water Sydney: 2026 Rebates and Costs",
+    "suggestedMeta": "See how the 2026 NSW heat pump hot water rebates stack on one job and what drives your price after them. A plain-English Sydney guide from Apex Plumbing.",
+    "schemaRecommendation": "Keep Article (with a named Person author and dateModified), BreadcrumbList and Organization/Plumber. FAQPage must mirror the visible 'Common Questions' exactly; confirm the Q&As in the schema match the on-page FAQs, since the FAQ text was not visible in the excerpt. Add a Person author with sameAs for the reviewer, and avoid duplicating the Plumber entity on every page.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page shows 'Tap to call, open 24/7', 'Plumbers available right now', 'Free, no obligation' and 'Get a Free Quote', which are after-hours and free-quote claims.",
+        "fix": "Verify the 24/7, free quote and 'available right now' claims with the client before publishing, and remove any that are not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "'Rated 4.8 on Google', 'NSW licence 306733C', '26+ years in the trade' and 'Fixed price before we start' are stated without visible source or review link.",
+        "fix": "Verify the rating, licence number, years of experience and fixed-price promise with the client, and link the rating to the real Google Business Profile.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The 'What You Can Expect to Pay After Rebates' section gives no figures, cost factors or price table, so it does not answer the title's promise or beat competitors on information gain.",
+        "fix": "Add a sourced cost-factors table (unit size, electrical work, old-system removal, certificate zone) with ranges the client confirms, or clearly labelled indicative bands.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Sections do not consistently open with a direct 40-60 word answer; the Overview is a meta statement about the guide ('This guide covers...') rather than defining the entity and answering the question.",
+        "fix": "Rewrite the Overview and the rebate section openers as direct answers, for example 'In NSW two schemes, STCs and the state hot water incentive, usually stack as an upfront discount...'.",
+        "rule": "M15"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The title and H1 target 'heat pump hot water Sydney', which may overlap a hot water systems money page that is not in the supplied sibling list.",
+        "fix": "Confirm the money page owns the commercial term, keep this guide on informational rebate and cost queries, and link to the money page with an exact-match anchor.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Only two links to services are visible ('hot water systems team' and 'arrange a quote'), and the anchors are generic or brand-led rather than exact-match for the target page.",
+        "fix": "Use descriptive anchors such as 'heat pump hot water installation' pointing to the owning service page, and link to the related gas hot water and tempering valve guides in context.",
+        "rule": "M9"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The current title is 53 characters and is fine, but it carries no brand and the H1 duplicates most of it, so there is room to sharpen the 2026 NSW rebate angle.",
+        "fix": "Use the suggested title so 'Sydney', 'rebates' and 'costs' all sit in the first 50 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Headings such as 'Overview' and 'Common Questions' are generic template labels, and the H2 'Is a Heat Pump Right for Your Home, or Is Gas Still the Better Fit' lacks a question mark.",
+        "fix": "Rename to specific headings, for example 'How do the 2026 NSW heat pump rebates stack?' and 'Heat pump hot water FAQs for Sydney homes'.",
+        "rule": "M10"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline reads 'By the Apex Plumbing Solutions team' with a reviewer first name only, and no named author with credentials or sources for the rebate rules.",
+        "fix": "Name the author and reviewer with licence or accreditation detail, and cite the official scheme pages (Clean Energy Regulator, NSW Government) for the rebate claims.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The 'Written by licensed plumbers / Based on real Sydney jobs' badges claim experience, but the page shows no actual job example, photo caption or specific Sydney install detail.",
+        "fix": "Add one real, client-verified install example (suburb, system type, what was involved) to back the claim.",
+        "rule": "M16"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The schema types list includes both Organization and Plumber plus WebPage, which risks generic or duplicated entity markup sitewide.",
+        "fix": "Keep one LocalBusiness-subtype entity referenced by @id and make the Article schema specific to this guide with its own headline, dates and image.",
+        "rule": "M24"
+      }
+    ],
+    "auditedAt": "2026-12-19T21:00:28.681Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-292": {
+    "pageId": "pg-292",
+    "path": "/hot-water-tempering-valve-vs-tmv-know-the-difference",
+    "score": 74,
+    "summary": "A well-structured, answer-first guide with a real comparison table, schema and in-body links, but it carries a likely overlong title and meta, a possible cannibalisation overlap with the tempering valve replacement page, and several unverified claims (24/7, free quote, 4.8 rating, licence) that need client confirmation.",
+    "suggestedTitle": "Tempering Valve vs TMV: Key Differences Explained | Apex",
+    "suggestedMeta": "Tempering valve vs TMV: both stop scalding, but a TMV is more precise and fails safe. See how they differ, where each is used and signs of failure.",
+    "schemaRecommendation": "Keep Article + BreadcrumbList + FAQPage, and add a named Person author with sameAs and dateModified matching the visible 'Updated 7 December 2026'. Confirm the FAQPage mirrors every visible FAQ (the excerpt cuts off at 'Does my home need a TMV?'). Drop the sitewide Organization/Plumber duplicate if it is identical on every page, or reference it by @id instead of repeating it.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The call-to-action block asserts 'open 24/7' and 'Plumbers available right now', which are after-hours/emergency capability claims.",
+        "fix": "Verify 24/7 availability with the client before publishing; remove it if not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The CTA says 'Free, no obligation' and 'Get a Free Quote', and the page also states 'Fixed price before we start'; these are banned or sensitive claims in the fact register.",
+        "fix": "Verify with the client that free quotes and fixed pricing are genuine and allowed before keeping this wording.",
+        "rule": "2.11"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "'Rated 4.8 on Google' and 'NSW licence 306733C' appear as trust badges without visible source links or a review count.",
+        "fix": "Verify the rating and licence number with the client, link the licence to NSW Fair Trading, and add the review count and date.",
+        "rule": "M16"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The guide links to a 'tempering valve replacement' page and its CTA is commercial ('We test the tempering valve or TMV, replace it'), which risks overlap with that money page's primary term.",
+        "fix": "Keep this page strictly informational (primary 'tempering valve vs TMV') and confirm the replacement page owns 'tempering valve replacement' with no shared title keywords.",
+        "rule": "M12"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title 'Tempering Valve vs TMV: What Is the Difference? | Apex' mirrors the H1 closely and uses a question formula shared with several sibling guide titles ('| Apex Plumbing', 'How ... | Apex').",
+        "fix": "Use a distinct, benefit-led title that adds specifics such as 'Key Differences Explained', and avoid the shared formula.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "The meta description runs about 150 characters but ends on 'Here is how.', a weak filler close, and does not name the fail-safe or home-vs-care difference.",
+        "fix": "Rewrite to about 155 characters naming the precision, fail-safe and where each valve is used.",
+        "rule": "M8"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Only two body links are visible (hot water systems in Sydney, tempering valve replacement), and nothing links to related sibling guides such as low hot water pressure or heat pump hot water.",
+        "fix": "Add exact-match, in-prose links to 'how to fix or increase low hot water pressure' and the heat pump guide where those topics arise.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The 'Does my home need a TMV?' FAQ and the rest of the FAQ are cut off in the excerpt, so answer-first openings and the schema match cannot be confirmed.",
+        "fix": "Ensure each FAQ opens with a direct 40-60 word answer and that FAQPage JSON-LD reproduces them verbatim.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The regulatory figures (50 degrees for homes, commonly 45 degrees in care settings) are stated without citing AS/NZS 3500.4 or the NSW rule.",
+        "fix": "Cite the primary source for the temperature limits and link to it for information gain and trust.",
+        "rule": "M16"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The byline says 'By the Apex Plumbing Solutions team | Reviewed by Oscar, co-owner' with no surname, profile link or Person schema.",
+        "fix": "Show a full named author/reviewer with a bio link and mirror it in Person schema.",
+        "rule": "M16"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The final H2 'Tempering Valve Questions' is generic, and no H2 covers cost or when to call a plumber, which are common searcher questions.",
+        "fix": "Rename it 'Tempering Valve and TMV FAQs' and consider adding a short section on replacement cost factors and servicing frequency.",
+        "rule": "M10"
+      }
+    ],
+    "auditedAt": "2026-12-19T21:00:44.064Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-293": {
+    "pageId": "pg-293",
+    "path": "/how-can-you-diagnose-and-resolve-frequent-toilet-clogs",
+    "score": 72,
+    "summary": "A well-structured, answer-first guide with a comparison table, schema and visible E-E-A-T, but it has a likely cannibalisation overlap with a sibling guide, unverified 24/7 and 'free' claims in the CTA, a bare-keyword title and some link and style weaknesses.",
+    "suggestedTitle": "Why Your Toilet Keeps Blocking and How to Fix It | Apex",
+    "suggestedMeta": "Toilet blocking again and again? Learn the five usual causes, what you can safely try with a plunger, and when a camera check is needed. Sydney plumbers.",
+    "schemaRecommendation": "Keep Article, Plumber/LocalBusiness, BreadcrumbList and FAQPage. Confirm the FAQPage JSON-LD mirrors every visible FAQ (the body excerpt is truncated at the fourth question). The author should be a named Person with sameAs on the Article rather than only the 'Apex team', and the Plumber schema must not assert 24/7 hours unless the client confirms them.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The call-out box says 'open 24/7', 'Plumbers available right now', 'Free, no obligation', 'Get a Free Quote' and 'Fixed price before we start', which are unverified emergency and free-quote claims.",
+        "fix": "Mark 24/7 availability, free quotes and fixed-price-before-starting as 'to verify with the client' in the Fact Register and remove or reword any claim the client cannot confirm.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The page's topic, why a toilet keeps blocking and how to clear it, overlaps with /how-to-unclog-a-toilet-without-a-plunger-a-complete-guide and /are-flushable-wipes-actually-flushable, which share the unclog and wipes sub-topics, and the page links to the unclog guide.",
+        "fix": "Keep this page owning 'frequent or recurring toilet clogs / why toilet keeps blocking', record each sibling's distinct primary term in the KET, and trim the plunger and wipes passages to a short pointer to the sibling.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The informational guide competes with the blocked toilet and blocked drains money pages, and the 'Our blocked toilet page' and 'blocked drains' links sit loosely at the end of paragraphs with unspecific anchors.",
+        "fix": "Make sure the guide's primary is informational only, and link to the money pages with exact-match commercial anchors such as 'blocked toilet repairs in Sydney' and 'blocked drain plumber' where the topic arises.",
+        "rule": "M12"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title is about 55 characters and uses a generic 'Why... and How to Fix It | Apex' formula that is close to the sibling guide titles, with no local or primary-keyword qualifier such as 'recurring' or 'Sydney'.",
+        "fix": "Lead with the page's own primary term (e.g. 'toilet keeps blocking') and add a differentiator so it does not echo sibling titles that use the same pattern.",
+        "rule": "M7"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The in-body links to the unclog and plunger guides read as stacked sentences, and the 'Search all 37 plumbing services' and on-page-contents elements add link-strip patterns rather than contextual prose links.",
+        "fix": "Fold each internal link into the sentence that discusses the topic with a descriptive exact-match anchor, and confirm the links are visibly styled.",
+        "rule": "M9"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "'Rated 4.8 on Google', '26+ years in the trade', 'NSW licence 306733C' and 'Based on real Sydney jobs' are asserted without a visible source, review link or named-author profile.",
+        "fix": "Verify each with the client, link the rating to the real Google profile, and show a named reviewer with a bio, credentials and Person schema; do not use claims that cannot be evidenced.",
+        "rule": "M16"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "There are six schema types, including a generic WebPage and an Organization alongside Plumber, with a risk of duplicated or sitewide-template schema; the FAQPage must match the visible FAQs and cannot be confirmed from the truncated excerpt.",
+        "fix": "Check that the FAQPage lists exactly the visible questions and answers, that Article carries the real datePublished and dateModified (7 Dec 2026), and remove duplicated Organization/Plumber nodes if they are inherited from the template.",
+        "rule": "M24"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The 'Key Takeaways' and the 'Search all 37 plumbing services' line sit near the top before the entity is fully defined, and some section openers (e.g. 'What You Can Safely Try') begin with instructions rather than a direct answer of 40-60 words.",
+        "fix": "Open each H2 with a 40-60 word direct answer, and move the services search box lower so the definition and answer lead the page.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The comparison table is good, but it lacks cost or timing information and a repair-versus-replace decision, and the DIY section lacks local specifics such as Sydney Water or typical clay-pipe and root issues.",
+        "fix": "Add a 'when to call a plumber' column or short cost-factor note (without invented prices) and a Sydney-specific detail, such as old terracotta pipes and tree roots, to add information gain.",
+        "rule": "M14"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H2 'Toilet Blockage Questions' is generic, and the sub-labels ('Stop Flushing', 'Use the Right Plunger', 'Test Gently') appear to be styled as headings without proper H3 markup, so the outline shows no H3s.",
+        "fix": "Rename the FAQ H2 to something page-specific such as 'Recurring Toilet Blockage FAQs' and mark the step labels as real H3 elements, or as a numbered list.",
+        "rule": "M10"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "Dash use cannot be fully checked from the truncated excerpt, and the page uses compact lists such as 'Only This Toilet, Only Sometimes:' that may be hiding en dashes in the full copy.",
+        "fix": "Scan the full body, meta, schema and alt text for em and en dashes and replace them with hyphens, commas or rewording.",
+        "rule": "M26"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 140 characters, short of the 150-160 target, and has no clear location or call to action.",
+        "fix": "Extend it to about 155 characters with a Sydney qualifier and a prompt to find the cause.",
+        "rule": "M8"
+      }
+    ],
+    "auditedAt": "2026-12-19T21:01:03.748Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
   }
 }
