@@ -2,6 +2,13 @@
   "pages": {
     "pg-322": [
       {
+        "kind": "rewrite",
+        "by": "derek",
+        "label": "Rewrite approved: 6 sections rewritten, 1 added, new SEO title and meta, new schema",
+        "detail": "The home page keeps its locked H1, BUILT headings and layout. Wording changes make the opening answer-first, cut the emergency section back to a linked summary, weave every KET link into prose, and work in the missing Sydney plumber terms. One comparison table is added on how to choose between plumbing companies in Sydney. The title and meta are corrected to Apex Plumbing Services, and Lidcombe is",
+        "at": "2026-12-20T12:50:45.490Z"
+      },
+      {
         "kind": "research",
         "by": "derek",
         "at": "2026-12-20T12:38:38.147Z",
