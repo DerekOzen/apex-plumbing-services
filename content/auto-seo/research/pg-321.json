@@ -1624,7 +1624,10 @@
         "domain": "homeone.com.au",
         "note": "This 1,354-word article on when Sydney drains need high-pressure help ranks with LocalBusiness and NewsArticle schema and one table."
       }
-    ]
+    ],
+    "ket": {
+      "v": 4
+    }
   },
   "aiUsd": 0.377,
   "reportAt": "2026-12-20T23:33:23.449Z",
