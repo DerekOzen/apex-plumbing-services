@@ -5,12 +5,61 @@
   "createdAt": "2026-12-20T12:25:00.499Z",
   "by": "derek",
   "serpTaskId": "se:249572086",
-  "serpDone": false,
+  "serpDone": true,
   "location": {
     "code": 1000286,
     "name": "Sydney, NSW"
   },
-  "competitors": [],
+  "competitors": [
+    {
+      "url": "https://proximityplumbing.com.au/",
+      "domain": "proximityplumbing.com.au",
+      "title": "Plumber Sydney 24/7, Onsite in 30 Min | Proximity | 5 ⭐️ Rated",
+      "position": 1
+    },
+    {
+      "url": "https://jimsplumbing.com.au/locations/sydney",
+      "domain": "jimsplumbing.com.au",
+      "title": "Sydney plumbers & gasfitters",
+      "position": 2
+    },
+    {
+      "url": "https://plumberselect.com.au/",
+      "domain": "plumberselect.com.au",
+      "title": "Plumber Select I Expert Plumbers In Sydney",
+      "position": 4
+    },
+    {
+      "url": "https://betterplumbingsydney.com.au/",
+      "domain": "betterplumbingsydney.com.au",
+      "title": "Plumber Sydney & Plumbing Sydney | Better Plumbing 24/7",
+      "position": 5
+    },
+    {
+      "url": "https://www.friendlyplumbing.com.au/",
+      "domain": "friendlyplumbing.com.au",
+      "title": "Plumber Sydney | Friendly Plumbing | Fixed Prices, $0 Call-Out",
+      "position": 6
+    },
+    {
+      "url": "https://www.limeplumbing.com.au/",
+      "domain": "limeplumbing.com.au",
+      "title": "Lime Plumbing: Plumber Sydney | $0 Call-Out, Same-Day ...",
+      "position": 7
+    },
+    {
+      "url": "https://waterrelief247.com.au/plumber-sydney",
+      "domain": "waterrelief247.com.au",
+      "title": "Trusted Local Plumber Sydney",
+      "position": 8
+    },
+    {
+      "url": "https://www.flowplumbing.com.au/",
+      "domain": "flowplumbing.com.au",
+      "title": "Flow Plumbing | plumber sydney | Sydney NSW, Australia",
+      "position": 14
+    }
+  ],
   "keywords": [
     {
       "keyword": "plumber sydney",
@@ -342,5 +391,697 @@
     "parts": [
       "keyword volumes"
     ]
+  },
+  "serp": {
+    "at": "2026-12-20T12:29:57.986Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://proximityplumbing.com.au/",
+        "domain": "proximityplumbing.com.au",
+        "title": "Plumber Sydney 24/7, Onsite in 30 Min | Proximity | 5 ⭐️ Rated",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://jimsplumbing.com.au/locations/sydney",
+        "domain": "jimsplumbing.com.au",
+        "title": "Sydney plumbers & gasfitters",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.localsearch.com.au/find/plumbers/sydney-nsw",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Plumbers in Sydney NSW - Localsearch",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://plumberselect.com.au/",
+        "domain": "plumberselect.com.au",
+        "title": "Plumber Select I Expert Plumbers In Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://betterplumbingsydney.com.au/",
+        "domain": "betterplumbingsydney.com.au",
+        "title": "Plumber Sydney & Plumbing Sydney | Better Plumbing 24/7",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.friendlyplumbing.com.au/",
+        "domain": "friendlyplumbing.com.au",
+        "title": "Plumber Sydney | Friendly Plumbing | Fixed Prices, $0 Call-Out",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.limeplumbing.com.au/",
+        "domain": "limeplumbing.com.au",
+        "title": "Lime Plumbing: Plumber Sydney | $0 Call-Out, Same-Day ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://waterrelief247.com.au/plumber-sydney",
+        "domain": "waterrelief247.com.au",
+        "title": "Trusted Local Plumber Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.yellowpages.com.au/sydney-nsw-2000/plumbers-gas-fitters",
+        "domain": "yellowpages.com.au",
+        "title": "Plumbers Gas Fitters in Sydney, NSW 2000",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://www.limeplumbing.com.au/",
+        "domain": "limeplumbing.com.au",
+        "title": "Lime Plumbing: Plumber Sydney | $0 Call-Out, Same-Day ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.flowplumbing.com.au/",
+        "domain": "flowplumbing.com.au",
+        "title": "Flow Plumbing | plumber sydney | Sydney NSW, Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.sydneypd.com.au/",
+        "domain": "sydneypd.com.au",
+        "title": "Sydney Plumbing and Drainage",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://mrplumbersydney.au/",
+        "domain": "mrplumbersydney.au",
+        "title": "Emergency Plumber Sydney | $0 Call Out & Same Day Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.bearplumbing.com.au/",
+        "domain": "bearplumbing.com.au",
+        "title": "Bear Plumbing: Plumbers Sydney | Fast & Reliable Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.yelp.com/search?find_desc=Plumbers&find_loc=Sydney+New+South+Wales",
+        "domain": "yelp.com",
+        "title": "TOP 10 BEST Plumbers in Sydney New South Wales ...",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://www.thecleanplumber.com.au/",
+        "domain": "thecleanplumber.com.au",
+        "title": "Local Plumber Sydney | 5 ⭐️ Rated | $0 Call Out Fee",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://cbdplumbers.com.au/",
+        "domain": "cbdplumbers.com.au",
+        "title": "Plumber Sydney CBD | Looking for a plumber in Sydney? We ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://spsplumbers.com.au/",
+        "domain": "spsplumbers.com.au",
+        "title": "Award-Winning Plumber Sydney | 4.8 ⭐️ Rated | $0 Call Out*",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.allaustralianplumbing.com.au/",
+        "domain": "allaustralianplumbing.com.au",
+        "title": "All Australian Plumbing | Plumber Sydney, NSW | 24/7 ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://plumbersdirect.com.au/",
+        "domain": "plumbersdirect.com.au",
+        "title": "Plumbers Direct: Plumber Sydney | 24/7 Plumbing, $0 Call Out",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.evolutionplumbing.com.au/",
+        "domain": "evolutionplumbing.com.au",
+        "title": "Evolution Plumbing: Best Plumber in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.jabplumbingsolutions.com.au/sydney-plumber",
+        "domain": "jabplumbingsolutions.com.au",
+        "title": "Plumber Sydney CBD",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://helloplumbing.com.au/",
+        "domain": "helloplumbing.com.au",
+        "title": "Hello Plumbing: Plumber Sydney | 4.9 Star Plumbing Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://plumbertotherescue.com.au/",
+        "domain": "plumbertotherescue.com.au",
+        "title": "Plumber Sydney Trusts: Your Sydney Plumber Arrives In 1 Hour",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://waterrelief247.com.au/plumber-sydney",
+        "domain": "waterrelief247.com.au",
+        "title": "Trusted Local Plumber Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.chiswickplumbing.com.au/",
+        "domain": "chiswickplumbing.com.au",
+        "title": "BEST Sydney Plumber Near You - Trusted & Reliable Local ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://sydneypremiumplumbing.com.au/",
+        "domain": "sydneypremiumplumbing.com.au",
+        "title": "Sydney Premium Plumbing",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.04plumbing.com.au/plumbing-services-sydney/",
+        "domain": "04plumbing.com.au",
+        "title": "Plumber Bankstown & Sydney 24/7 Emergency Plumbing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.anytimedrains.com.au/sydney-city",
+        "domain": "anytimedrains.com.au",
+        "title": "24/7 Expert Plumber Sydney City - Anytime Drains",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.quora.com/Where-can-I-get-affordable-plumber-in-Sydney",
+        "domain": "quora.com",
+        "title": "Where can I get affordable plumber in Sydney?",
+        "kind": "directory"
+      },
+      {
+        "position": 34,
+        "url": "https://www.originalplumbing.com.au/",
+        "domain": "originalplumbing.com.au",
+        "title": "Original Plumbing: Plumber Sydney | Same Day, Fixed Price",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://hipages.com.au/find/plumbers/nsw/sydney",
+        "domain": "hipages.com.au",
+        "title": "Best Plumbers in Sydney NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://www.mrsplashplumbing.com.au/plumber-sydney/",
+        "domain": "mrsplashplumbing.com.au",
+        "title": "Plumber Sydney | 4.9 Star Rated, Fixed Price Quotes, 24/7",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://vitalflowplumbing.com.au/locations/plumber-sydney/",
+        "domain": "vitalflowplumbing.com.au",
+        "title": "Plumber Sydney - Plumbing Services In Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://networkplumbing.com.au/plumbers-sydney/",
+        "domain": "networkplumbing.com.au",
+        "title": "Plumber Sydney ($0 Call Out*)",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.sydneyemergencyplumbing.com.au/",
+        "domain": "sydneyemergencyplumbing.com.au",
+        "title": "Sydney Plumber - 24/7 Plumber in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.greatersydneyplumbingservices.com.au/",
+        "domain": "greatersydneyplumbingservices.com.au",
+        "title": "Greater Sydney Plumbing Services | 24/7 Emergency Plumber ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://mysydneyplumbing.com.au/",
+        "domain": "mysydneyplumbing.com.au",
+        "title": "My Sydney Plumbing: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://servicetasker.com.au/find/plumbers/nsw/sydney",
+        "domain": "servicetasker.com.au",
+        "title": "Plumbers in Sydney, NSW | 63 Local Pros, $120 – $200",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://alldayplumbing.com.au/",
+        "domain": "alldayplumbing.com.au",
+        "title": "Plumber Seven Hills | All Day Plumbing Sydney | 5 ⭐️ Rated",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://aqualuxeplumbing.com.au/plumber-sydney/",
+        "domain": "aqualuxeplumbing.com.au",
+        "title": "24/7 ⭐ Best Emergency Plumber in Sydney ⭐ $0 Call Out ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.sydneymetroplumbing.com.au/sydney-metro-plumbing-services-in-sydney/",
+        "domain": "sydneymetroplumbing.com.au",
+        "title": "Plumber Services in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.plumbingcentral.com.au/",
+        "domain": "plumbingcentral.com.au",
+        "title": "Plumbing Central | Licensed Plumbers",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://flowlogicplumbers.com.au/",
+        "domain": "flowlogicplumbers.com.au",
+        "title": "Plumbers Sydney | 24/7 Plumbers Near Me | $0 Call-Out",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.swiftplumbing.com.au/sydney-plumbers",
+        "domain": "swiftplumbing.com.au",
+        "title": "Sydney Plumbing - Plumbers in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.houzz.com.au/professionals/plumbers/sydney-02-au-probr0-bo~t_11943~r_2147714",
+        "domain": "houzz.com.au",
+        "title": "Plumbers in Sydney, New South Wales | Houzz AU",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://ngoplumbing.com.au/",
+        "domain": "ngoplumbing.com.au",
+        "title": "Emergency Plumber Sydney | 24/7 Fast Service nGO",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.eastcoastplumbers.com.au/areas-we-service/sydney-suburb/sydney-plumbers/",
+        "domain": "eastcoastplumbers.com.au",
+        "title": "Sydney Plumbers",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://24hrtradeservices.com.au/plumber/sydney/",
+        "domain": "24hrtradeservices.com.au",
+        "title": "Plumber Sydney, NSW | Local 24/7 Plumbing In Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://justflowsydney.com.au/plumber-sydney/",
+        "domain": "justflowsydney.com.au",
+        "title": "Local Plumber Sydney | Just Flow Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.service.com.au/find/plumbers-gasfitters/sydney-nsw",
+        "domain": "service.com.au",
+        "title": "Plumbers in Sydney, NSW | Get Free Quotes",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://plumbfirstsydney.com.au/",
+        "domain": "plumbfirstsydney.com.au",
+        "title": "Plumbers Sydney NSW | 24 Hour Emergency Plumbers Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://readysetplumb.com.au/",
+        "domain": "readysetplumb.com.au",
+        "title": "Ready Set Plumb: Sydney Plumber | $0 Call-Out, Same-Day ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.propertychat.com.au/community/threads/honest-plumber.34343/",
+        "domain": "propertychat.com.au",
+        "title": "Honest Plumber",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.wordofmouth.com.au/nsw/sydney/plumber",
+        "domain": "wordofmouth.com.au",
+        "title": "The 25 Best Plumbers in Sydney, NSW (2026) - Word of Mouth",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://activeplumbing.com.au/sydney/",
+        "domain": "activeplumbing.com.au",
+        "title": "Plumbers Sydney | 24/7 Local Sydney Plumbing",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://inspiredplumbing.com.au/plumber-sydney-city-inner-south/",
+        "domain": "inspiredplumbing.com.au",
+        "title": "Plumber Sydney City & Inner South",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.everydayplumbing.com.au/",
+        "domain": "everydayplumbing.com.au",
+        "title": "Everyday Plumbing & Gas | 24/7 Sydney Plumber",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://quintessentialplumbing.com.au/",
+        "domain": "quintessentialplumbing.com.au",
+        "title": "Quintessential Plumbing: Plumber Sydney NSW - 5⭐️ Rated ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://sydneyprestigeplumbing.com.au/",
+        "domain": "sydneyprestigeplumbing.com.au",
+        "title": "Emergency Plumber in Sydney | 24/7 Emergency Plumbing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.piedplumber.com.au/",
+        "domain": "piedplumber.com.au",
+        "title": "Plumbers Sydney - Phone: 1300-13-80-80 - The Pied Plumber",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.youtube.com/watch?v=tJjEzmBcQlE",
+        "domain": "youtube.com",
+        "title": "Sydney's Leading Plumber - Fix N Flow",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://threebestrated.com.au/plumbers-in-sydney-nsw",
+        "domain": "threebestrated.com.au",
+        "title": "3 Best Plumbers in Sydney NSW - Expert Recommendations",
+        "kind": "directory"
+      },
+      {
+        "position": 67,
+        "url": "https://www.yellowpages.com.au/sydney-nsw-1291/plumbers",
+        "domain": "yellowpages.com.au",
+        "title": "Plumbers in Sydney, NSW 1291",
+        "kind": "directory"
+      },
+      {
+        "position": 68,
+        "url": "https://www.somersoft.com/threads/any-western-sydney-plumbers-on-here-want-to-give-me-a-quote.105207/",
+        "domain": "somersoft.com",
+        "title": "Any Western Sydney plumbers on here want to give me a ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.truelocal.com.au/sydney-nsw-2000/plumbers-gas-fitters",
+        "domain": "truelocal.com.au",
+        "title": "Plumbers Gas Fitters in Sydney, NSW 2000",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://www.facebook.com/7NEWSsydney/videos/a-plumbing-business-in-sydneys-northwest-is-under-investigation-for-allegedly-ov/4146178155657326/",
+        "domain": "facebook.com",
+        "title": "A plumbing business in Sydney's northwest is under ...",
+        "kind": "directory"
+      },
+      {
+        "position": 71,
+        "url": "https://www.stevesplumbing.com.au/plumber/sydney",
+        "domain": "stevesplumbing.com.au",
+        "title": "Plumber Sydney | Residential Plumbing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.instagram.com/reel/DeF0cUphGkA/",
+        "domain": "instagram.com",
+        "title": "Upto stacks at our matraville location! in Sydney, Australia",
+        "kind": "directory"
+      },
+      {
+        "position": 73,
+        "url": "https://silverwaterplumbing.com.au/",
+        "domain": "silverwaterplumbing.com.au",
+        "title": "Plumber Sydney | Same-Day Fixed Pricing, 24/7 Help",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.greatersydneyplumbingservices.com.au/plumbing-services-plumber-sydney",
+        "domain": "greatersydneyplumbingservices.com.au",
+        "title": "Complete Plumbing Services Sydney | Licensed 24/7 ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.a-plumber-sydney.com.au/plumber/",
+        "domain": "a-plumber-sydney.com.au",
+        "title": "Plumber in Sydney | No Call Out Fee - Nu-Trend Plumbing",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.youtube.com/watch?v=tbi7EZX-GWU",
+        "domain": "youtube.com",
+        "title": "New customers emerge with extraordinary claims about a ...",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://metropolitanplumbing.com.au/locations/nsw/plumber-sydney/",
+        "domain": "metropolitanplumbing.com.au",
+        "title": "Plumber Sydney NSW - Service Within 1 Hr",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.homeimprovement2day.com.au/directory/category/plumbing/location/nsw/sydney-region/",
+        "domain": "homeimprovement2day.com.au",
+        "title": "The 5 Best Plumbing Services in the Sydney Region",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://omega-plumbing.com.au/sydney-plumbing-areas.html",
+        "domain": "omega-plumbing.com.au",
+        "title": "Sydney Service Areas | Plumber Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.facebook.com/7NEWSsydney/posts/two-new-customers-have-emerged-with-extraordinary-claims-about-a-suspended-sydne/1213911564099783/",
+        "domain": "facebook.com",
+        "title": "7NEWS Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://au.nusalist.com/guides/plumbers/sydney-nsw",
+        "domain": "au.nusalist.com",
+        "title": "Best Plumbers in Sydney — 2026 Guide & Reviews | NusaList",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://24hrtradeservices.com.au/plumber/sydney/austral/",
+        "domain": "24hrtradeservices.com.au",
+        "title": "Plumber Austral, NSW | Drainage, Gas & Hot Water Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.quora.com/Where-can-I-hire-very-friendly-reliable-plumbers-in-Sydney",
+        "domain": "quora.com",
+        "title": "Where can I hire very friendly & reliable plumbers in Sydney?",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://plumbingservices.sydney/",
+        "domain": "plumbingservices.sydney",
+        "title": "Plumber Sydney | 24/7 Emergency Plumber Sydney – Call Now",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.yellowpages.com.au/sydney-nsw-2000/plumbers",
+        "domain": "yellowpages.com.au",
+        "title": "Plumbers in Sydney, NSW 2000",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://omega-plumbing.com.au/plumbers-sydney.html",
+        "domain": "omega-plumbing.com.au",
+        "title": "For All Your Plumbing Needs in Sydney | Plumber Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://gmeplumbing.com.au/sydney/",
+        "domain": "gmeplumbing.com.au",
+        "title": "Sydney Plumber | Affordable And Reliable Plumbers",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.upside-down.com.au/service-areas/nsw/sydney-plumbers/",
+        "domain": "upside-down.com.au",
+        "title": "Plumber Sydney | Local Plumbing Services | Upside Down",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.facebook.com/7NEWSsydney/posts/a-plumbing-business-in-sydneys-northwest-is-under-investigation-for-allegedly-ov/1212156830941923/",
+        "domain": "facebook.com",
+        "title": "A plumbing business in Sydney's northwest is under ...",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://www.baysideplumbing.com.au/plumber/western-sydney",
+        "domain": "baysideplumbing.com.au",
+        "title": "Looking for a Western Sydney Plumber you can rely on?",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.thecleanplumber.com.au/service-areas/",
+        "domain": "thecleanplumber.com.au",
+        "title": "Sydney Plumbing | Service Areas",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.everydayplumbing.com.au/plumber/sydney",
+        "domain": "everydayplumbing.com.au",
+        "title": "Plumber Sydney | Residential & Commercial | 24/7 Plumbers",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=xy35uGEPJxU",
+        "domain": "youtube.com",
+        "title": "Ex-employee alleges plumbing boss ordered him to “smash” ...",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://fixnflow.com.au/plumber/sydney/",
+        "domain": "fixnflow.com.au",
+        "title": "Plumber Sydney | 24/7 Licensed Plumbers",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://omega-plumbing.com.au/plumbers/plumber-parramatta.html",
+        "domain": "omega-plumbing.com.au",
+        "title": "Parramatta Area Plumbers On-Time or We Pay You up to $100!",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://plumber-nearme.com.au/locations/nsw/plumber-sydney/",
+        "domain": "plumber-nearme.com.au",
+        "title": "Plumber Sydney | Available 24/7",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=9v38iKo7kUY",
+        "domain": "youtube.com",
+        "title": "A Current Affair - Rogue plumber's tradie licence cancelled",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://www.propertychat.com.au/community/threads/plumber-and-tiler-recommendations-in-west-sydney.5152/",
+        "domain": "propertychat.com.au",
+        "title": "Plumber and Tiler recommendations in West Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://quintessentialplumbing.com.au/plumber-sydney-cbd/",
+        "domain": "quintessentialplumbing.com.au",
+        "title": "Plumber Sydney CBD - 24/7 | Call 5⭐ Rated Professional ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://www.dailymotion.com/video/xc5blm6",
+        "domain": "dailymotion.com",
+        "title": "Restore Your Comfort with Reliable Hot Water system in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 101,
+        "url": "https://omega-plumbing.com.au/recommended-sydney-plumbers.html",
+        "domain": "omega-plumbing.com.au",
+        "title": "Your Omega Guarantee | Plumber Sydney",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
   }
 }
