@@ -4297,6 +4297,17 @@
     "owns": {
       "keyword": "hydro jetting sydney",
       "from": "KET"
-    }
+    },
+    "applied": [
+      {
+        "field": "content",
+        "label": "Auto-SEO rewrite (approved)",
+        "from": "2 section(s) rewritten, 2 added, SEO title and meta",
+        "to": "Section 0 and section 1 are rewritten so the exact phrase 'hydro jetting sydney' and the missing jetter plumber, water jet and cost terms appear in the copy, the guide overlap is cut back, unverified promo claims are removed and the confirmed licensed team and 26+ years are added",
+        "at": "2026-12-20T23:39:33.244Z",
+        "by": "derek"
+      }
+    ],
+    "lastAppliedAt": "2026-12-20T23:39:33.244Z"
   }
 }
