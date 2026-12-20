@@ -19,12 +19,12 @@
       "startedAt": "2026-12-20T11:20:31.439Z",
       "by": "derek",
       "total": 278,
-      "done": 100,
+      "done": 150,
       "audited": 0,
       "skipped": 43,
-      "errors": 57,
+      "errors": 107,
       "status": "running",
-      "updatedAt": "2026-12-20T11:51:52.566Z",
+      "updatedAt": "2026-12-20T11:55:38.373Z",
       "resumes": 1,
       "brainVersion": "v4.29"
     }
