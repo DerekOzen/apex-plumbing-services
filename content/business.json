@@ -16,5 +16,7 @@
   "linkedin": "https://www.linkedin.com/company/19044569/admin/dashboard",
   "image": "https://apexplumbingservices.com.au/uploads/apex-plumbing-logo.webp",
   "logo": "https://apexplumbingservices.com.au/uploads/apex-plumbing-logo.webp",
-  "priceRange": "$$"
+  "priceRange": "$$",
+  "latitude": "-33.8561216",
+  "longitude": "151.0469563"
 }
