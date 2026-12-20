@@ -1,0 +1,340 @@
+{
+  "pageId": "pg-322",
+  "path": "/",
+  "keyword": "plumber sydney",
+  "createdAt": "2026-12-20T12:12:23.596Z",
+  "by": "derek",
+  "serpTaskId": "se:249572083",
+  "serpDone": false,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [],
+  "keywords": [
+    {
+      "keyword": "plumber sydney",
+      "volume": 5400,
+      "difficulty": 17,
+      "intent": "navigational",
+      "source": "seed"
+    },
+    {
+      "keyword": "plumber near me",
+      "volume": 49500,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "plumber melbourne",
+      "volume": 4400,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "emergency plumber near me",
+      "volume": 3600,
+      "difficulty": 28,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "cheap plumber near me",
+      "volume": 1000,
+      "difficulty": 4,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "emergency plumber sydney",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "emergency plumber melbourne",
+      "volume": 720,
+      "difficulty": 15,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best plumber near me",
+      "volume": 590,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "all needs plumbing",
+      "volume": 590,
+      "difficulty": 8,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "plumber parramatta",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "plumber eastern suburbs",
+      "volume": 480,
+      "difficulty": 22,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "plumber bondi",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "plumber north sydney",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "24 hour plumber melbourne",
+      "volume": 210,
+      "difficulty": 15,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "domestic plumbers near me",
+      "volume": 170,
+      "difficulty": 28,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "plumber near me open now",
+      "volume": 170,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "plumber melbourne cbd",
+      "volume": 170,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "small job plumber near me",
+      "volume": 140,
+      "difficulty": 28,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "plumber near me free quote",
+      "volume": 140,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best plumber sydney",
+      "volume": 110,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "emergency plumber bondi",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "best plumbers in sydney",
+      "volume": 110,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "the clean plumber reviews",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "best plumber melbourne",
+      "volume": 90,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "cheap plumber sydney",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney plumbing and drainage",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "plumber sydney cbd",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "plumber near me reviews",
+      "volume": 50,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "emergency plumber sydney eastern suburbs",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "cbd plumbers",
+      "volume": 40,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "cheap plumber melbourne",
+      "volume": 40,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "all australian plumbing",
+      "volume": 30,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "emergency plumber merrylands",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "best emergency plumber sydney",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "plumber sydney prices",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "plumber sydney residential",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "cheap plumber sydney prices",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "cheap plumber sydney reddit",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "free emergency plumber sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "cheap emergency plumber sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "emergency plumber sydney 24 7",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "plumber near me blocked drain",
+      "volume": null,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney plumber reddit",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "plumber melbourne prices",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "plumber melbourne reddit",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0174,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249572083",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10
+}
