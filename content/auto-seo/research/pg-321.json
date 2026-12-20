@@ -1188,5 +1188,446 @@
       ],
       "tables": 0
     }
-  ]
+  ],
+  "report": {
+    "summary": "The page is one of the stronger results in this set: it has 955 words, 6 FAQs and 2 real tables, while most ranking competitors have no FAQs and no tables. It falls behind unblockeddrainssydney.com.au (2,365 words, 14 H2s) on process, warning signs and older-home detail. It also has no schema, and the H1 does not carry 'hydro jetting sydney' word for word.",
+    "scoreNow": 66,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 18,
+        "max": 25,
+        "reason": "The page covers what jetting clears, jetting vs eel, older pipe safety, cost factors and the camera check, but it misses warning signs, a step-by-step job process and preventative jetting, which the top competitor covers across 14 H2s."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "The page uses hydro jetting, hydro jet drain cleaning, jet drain cleaning and drain jetting, but it lacks water jet drain cleaning (90), jetter plumber (70), hydro jetting plumber (50) and hydrojet drain cleaning cost (50), and the H1 lacks the exact primary phrase."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 9,
+        "max": 10,
+        "reason": "The page has 6 answer-first FAQs, while 6 of 8 competitors show 0 FAQs and the best shows 1."
+      },
+      {
+        "area": "Depth and length",
+        "points": 7,
+        "max": 10,
+        "reason": "At 955 words the page beats 5 of 8 competitors but is well short of unblockeddrainssydney.com.au at 2,365 and the homeone.com.au article at 1,354."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 12,
+        "max": 15,
+        "reason": "The page has 2 semantic tables (method comparison and cost factors) where competitors have at most 1, but only 5 H2s and 1 H3 against 14 H2s with process H3s on the top competitor."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema at all, while 3 competitors carry Service or Plumber schema and 2 carry BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "The page shows a 4.8 rating from 140+ Google reviews and one named review, but not the licensed team or 26+ years, whereas chiswickplumbing.com.au leads with 40 years and superdrains.com.au with master plumbers and a warranty."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Definition of hydro jetting",
+        "evidence": "What is hydro jetting? Hydro jetting is drain cleaning with water at very high pressure..."
+      },
+      {
+        "topic": "What jetting clears and its limits",
+        "evidence": "H2: What Hydro Jetting Clears and What It Cannot"
+      },
+      {
+        "topic": "Hydro jetting vs electric eel vs chemical cleaner table",
+        "evidence": "H2: Hydro Jetting vs an Electric Eel / H3: Which Method Suits the Blockage?"
+      },
+      {
+        "topic": "Safety on older clay, cast iron and PVC pipes",
+        "evidence": "H2: Is Jetting Safe for Older Pipes?"
+      },
+      {
+        "topic": "Cost factors table with guide-only note",
+        "evidence": "H2: Hydro Jetting Costs, table 'What changes the price of hydro jetting'"
+      },
+      {
+        "topic": "Camera check after jetting",
+        "evidence": "After jetting we run the camera through the line, so you see the pipe clean"
+      },
+      {
+        "topic": "Commercial kitchens and strata scheduled jetting",
+        "evidence": "Jet blasting drains on a schedule suits cafes, restaurants and strata buildings"
+      },
+      {
+        "topic": "Tree roots handling",
+        "evidence": "FAQ: Can jetting remove tree roots?"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "4.8 from 140+ Google reviews and the review from Alan"
+      },
+      {
+        "topic": "Free quote and no call-out fee",
+        "evidence": "There is no call-out fee* and the quote is free."
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Service and breadcrumb schema",
+        "why": "The page has none, while 3 competitors use Service or Plumber schema and 2 use BreadcrumbList.",
+        "keywords": [
+          "hydro jetting sydney"
+        ],
+        "volume": null,
+        "intent": "transactional",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Exact primary keyword in the H1 and opening sentence",
+        "why": "The H1 reads 'Hydro Jet Drain Cleaning in Sydney', and the head term hydro jetting has 480 monthly searches.",
+        "keywords": [
+          "hydro jetting sydney",
+          "hydro jetting"
+        ],
+        "volume": 480,
+        "intent": "transactional",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Signs your drain needs hydro jetting (problem scenarios)",
+        "why": "The top competitor has a dedicated H2, and the page has no customer scenario set (minimum 4 on a money page).",
+        "keywords": [
+          "hydro jet drain cleaning",
+          "drain cleaning hydro jetting"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Step-by-step hydro jetting job process",
+        "why": "unblockeddrainssydney.com.au runs inspect, jet, camera and options as H3 steps, and superdrains.com.au shows before and after.",
+        "keywords": [
+          "hydro jetting plumber",
+          "jetter plumber"
+        ],
+        "volume": 70,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Hydro jetting plumber and jetter plumber terms",
+        "why": "These transactional provider terms are not on the page.",
+        "keywords": [
+          "jetter plumber",
+          "hydro jetting plumber",
+          "hydro jet plumber",
+          "hydrojet plumber"
+        ],
+        "volume": 70,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Water jet drain cleaning wording",
+        "why": "These terms have 90 searches each, and drainsrus.net.au titles its H1 'Water Jet Drain Clearing'.",
+        "keywords": [
+          "water jet drain cleaning",
+          "water jetting drain cleaning"
+        ],
+        "volume": 90,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Hydro jetting cost question heading",
+        "why": "Cost keywords have 50 searches each, and the cost H2 does not use them as a question.",
+        "keywords": [
+          "hydrojet drain cleaning cost",
+          "hydro jet drain cleaning cost"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Licensed team and 26+ years experience",
+        "why": "2 competitors lead with years and qualifications, and the page shows neither.",
+        "keywords": [
+          "hydro jet plumbing"
+        ],
+        "volume": 50,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Preventative jetting for grease-prone lines",
+        "why": "unblockeddrainssydney.com.au has a full H2, while the page has one line.",
+        "keywords": [
+          "hydrojet plumbing"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Jetting in older Sydney homes",
+        "why": "The top competitor has an H2 on older Sydney homes, and the page covers pipe safety but not local housing.",
+        "keywords": [
+          "hydro jetting plumbing"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "24/7 jetting availability in body copy",
+        "why": "2 competitors make 24/7 jetting a heading, while the page shows it only as a badge.",
+        "keywords": [
+          "hydro jetting sydney"
+        ],
+        "volume": null,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "hydro jetting sydney",
+        "volume": null,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "title, H1, opening sentence"
+      },
+      {
+        "keyword": "hydro jetting",
+        "volume": 480,
+        "intent": "transactional",
+        "inPage": true,
+        "where": "H1 and opening definition"
+      },
+      {
+        "keyword": "hydrojet",
+        "volume": 480,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "process section, one natural mention"
+      },
+      {
+        "keyword": "jetting near me",
+        "volume": 260,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "served by area coverage, never written as near me"
+      },
+      {
+        "keyword": "drain cleaning hydro jetting",
+        "volume": 210,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "what is hydro jetting definition"
+      },
+      {
+        "keyword": "hydro jet drain cleaning",
+        "volume": 210,
+        "intent": "transactional",
+        "inPage": true,
+        "where": "meta and signs section"
+      },
+      {
+        "keyword": "jet drain cleaning",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "meta"
+      },
+      {
+        "keyword": "water jet drain cleaning",
+        "volume": 90,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Hydro Jetting vs an Electric Eel section"
+      },
+      {
+        "keyword": "water jetting drain cleaning",
+        "volume": 90,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "What Hydro Jetting Clears section"
+      },
+      {
+        "keyword": "jetter plumber",
+        "volume": 70,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "process section"
+      },
+      {
+        "keyword": "hydro jetting plumber",
+        "volume": 50,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "trust section"
+      },
+      {
+        "keyword": "hydro jet plumber",
+        "volume": 50,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "hydrojet drain cleaning cost",
+        "volume": 50,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "cost H2"
+      },
+      {
+        "keyword": "hydro jet drain cleaning cost",
+        "volume": 50,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "cost section intro"
+      },
+      {
+        "keyword": "hydro jetting plumbing",
+        "volume": 50,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "older Sydney homes section"
+      }
+    ],
+    "recommended": {
+      "title": "Hydro Jetting Sydney, Drain Jetting | Apex Plumbing Services",
+      "meta": "Hydro jetting in Sydney by a licensed Apex team. High-pressure jet drain cleaning clears grease, silt and fine roots, with the pipe checked before and after.",
+      "h1": "Hydro Jetting Sydney: High-Pressure Jet Drain Cleaning"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Hydro Jetting Sydney: High-Pressure Jet Drain Cleaning",
+        "what": "Change the H1 and open with 'Hydro jetting in Sydney' followed by the core offer: grease, silt and fine roots cleared, with the pipe checked before and camera-checked after. Keep the one-sentence definition directly underneath."
+      },
+      {
+        "action": "add",
+        "section": "Signs Your Drain Needs Hydro Jetting",
+        "what": "Add at least 4 customer scenarios in plain words, for example a kitchen line that keeps re-blocking with grease, a gurgling sewer with fine roots, and a silted outdoor line. Each one needs an answer-first fix and a call or quote step."
+      },
+      {
+        "action": "add",
+        "section": "How a Hydro Jetting Job Runs",
+        "what": "Add H3 steps for checking the pipe, setting pressure and nozzle, jetting from the gully or inspection opening, and the camera check with honest options. Use the terms jetter plumber and hydrojet naturally, and mention the camera briefly with a link to /cctv-drain-camera-inspection."
+      },
+      {
+        "action": "improve",
+        "section": "Hydro Jetting Costs",
+        "what": "Rename it to 'What Does Hydro Jetting Cost in Sydney?' and use hydrojet drain cleaning cost in the opening answer. Keep the guide-only cost factors table and do not add invented prices."
+      },
+      {
+        "action": "improve",
+        "section": "Hydro Jetting vs an Electric Eel",
+        "what": "Work in water jet drain cleaning in the opening sentence. For heavy recurring roots, mention relining briefly and link to /service/pipe-relining instead of expanding on it here."
+      },
+      {
+        "action": "add",
+        "section": "Why Sydney Owners Use Our Hydro Jetting Plumbers",
+        "what": "State the licensed team and 26+ years from the fact register, and add the real Google rating and reviews that name jetting jobs. Confirm with the client whether the brand is Apex Plumbing Services or Apex Plumbing Solutions, and use one name throughout."
+      },
+      {
+        "action": "add",
+        "section": "Scheduled Jetting for Grease-Prone Lines",
+        "what": "Explain in a few sentences why cafes, restaurants and strata lines are jetted on a schedule. Mention briefly and link to /service/plumbing-maintenance and /sectors/strata-plumbing."
+      },
+      {
+        "action": "improve",
+        "section": "What Hydro Jetting Clears and What It Cannot",
+        "what": "Replace the generic 'see how we handle it' anchors with descriptive KET anchors, for example blocked kitchen sink linking to /service/blocked-kitchen-sink. Mention silted stormwater lines briefly and link to /service/blocked-stormwater-drains, and keep the blocked drains link to /service/blocked-drains."
+      },
+      {
+        "action": "improve",
+        "section": "Is Jetting Safe for Older Pipes?",
+        "what": "Add an answer-first paragraph on older Sydney homes with clay and cast iron lines, using hydro jetting plumbing naturally. Keep the claims to the pipe types already stated on the page."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Service schema (hydro jetting, areaServed Sydney, with no street address unless the client confirms one), BreadcrumbList for Home > Blocked Drains > Hydro Jetting, and FAQPage mirroring the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does hydro jetting cost in Sydney?",
+        "a": "There is no call-out fee (conditions apply) and the quote is free. The price of hydro jetting depends on the length of line, what is in it, how easy the access is, and whether you need a camera check and report. Commercial kitchens and strata lines on a schedule are planned and priced together."
+      },
+      {
+        "q": "Will hydro jetting damage old clay pipes?",
+        "a": "Not when the pressure and nozzle suit the pipe. Jetting is safe for most older clay, cast iron and PVC pipes. We look at the line first, and if a section is already cracked or broken we jet gently or not at all, so cleaning does not make the damage worse."
+      },
+      {
+        "q": "Can hydro jetting remove tree roots?",
+        "a": "Jetting removes fine roots on its own. Heavy roots are cut out first with a cutting head, then the line is jetted to clean the pipe wall. Roots grow back through open joints, so where they keep returning, pipe relining is the lasting fix rather than repeat jetting."
+      },
+      {
+        "q": "Does hydro jetting fix a broken pipe?",
+        "a": "No. Hydro jetting cleans the inside of the pipe, but it cannot repair cracks, sags or a collapsed section, and it may not shift a solid object stuck in the line. After jetting we run a camera through the line, so you see the pipe clean and whether anything needs repairing."
+      },
+      {
+        "q": "Is hydro jetting messy?",
+        "a": "No. We jet from the overflow gully or an inspection opening outside the house, and the water and debris travel down the line, not back into your home. A clear gully or inspection opening also saves time on the job, which is one of the things that affects the price."
+      },
+      {
+        "q": "Should I choose hydro jetting or an electric eel?",
+        "a": "It depends on what is in the pipe. Hydro jetting suits grease, silt, sludge and fine roots because it scours the whole pipe wall. An electric eel with a cutting head suits heavy roots, wipes and hard plugs. Many jobs use both: cut the roots first, then jet the line clean."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "unblockeddrainssydney.com.au",
+        "note": "At 2,365 words with 14 H2s, it covers warning signs, a four-step inspect, jet and camera process, preventative jetting and older Sydney homes, and carries Plumber and BreadcrumbList schema."
+      },
+      {
+        "domain": "drainsrus.net.au",
+        "note": "Its Service, AdministrativeArea and BreadcrumbList schema tells search engines exactly what service it offers and in which area."
+      },
+      {
+        "domain": "wilco-plumbing.com.au",
+        "note": "It is thin at 222 words, but it carries full Plumber schema with opening hours and opens with a 'short answer' block."
+      },
+      {
+        "domain": "chiswickplumbing.com.au",
+        "note": "It leads with 40 years of experience, licensed plumbers, a warranty and AggregateRating and Review schema."
+      },
+      {
+        "domain": "superdrains.com.au",
+        "note": "It shows before and after jetting results and leads with 24/7 availability, master plumbers and a warranty against future blockages."
+      },
+      {
+        "domain": "homeone.com.au",
+        "note": "This 1,354-word article on when Sydney drains need high-pressure help ranks with LocalBusiness and NewsArticle schema and one table."
+      }
+    ]
+  },
+  "aiUsd": 0.377,
+  "reportAt": "2026-12-20T23:33:23.449Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
 }
