@@ -106,7 +106,30 @@
       "exEnd": 5769,
       "label": "How a Hydro Jetting Job Runs",
       "instructions": "H2 'How a Hydro Jetting Job Runs' with short steps in list or <b> markup (not H3s): check the pipe, set pressure and nozzle, jet from the overflow gully or an inspection opening, then camera-check the line and give honest options. Use 'jetter plumber', 'hydrojet' and 'hydro jetting plumber' naturally, once each. Weave in the anchor 'recent Apex jobs' linking to /our-projects in prose. No new reviews or figures.",
-      "status": "pending"
+      "status": "done",
+      "why": "Adds the requested process section answer-first, with the four steps in the site's existing ol.psteps markup, the three keyword variants used once each and the projects anchor woven into prose.",
+      "changes": [
+        "Added H2 'How a Hydro Jetting Job Runs' inside the hero's outer section and wrap pattern",
+        "Answer-first lead paragraph summarising the four steps",
+        "Four steps using the site's ol.psteps / li > b component: check pipe, set pressure and nozzle, jet from gully or inspection opening, camera-check and options",
+        "Used 'jetter plumber', 'hydrojet' and 'hydro jetting plumber' once each",
+        "Embedded 'recent Apex jobs' linking to /our-projects in a prose sentence",
+        "No reviews, prices or figures added",
+        "Uses the site's steps design from /service/blocked-drains"
+      ],
+      "checks": [
+        "Confirm the href format: other pages link to '/our-projects/' with a trailing slash, instructions gave '/our-projects'; match the site's canonical path",
+        "Confirm the 'fixed price before any jetting starts' wording applies to hydro jetting (taken from the blocked drains page)",
+        "Check that reusing the sv-hero / sv-grid wrapper for a one-column content section renders correctly, as the example given was the hero and psteps styles come from the site's steps component",
+        "Confirm the same plumber does the camera check and any repair quote on the visit for hydro jetting jobs"
+      ],
+      "html": "<section class=\"sv-hero\"><div class=\"wrap sv-grid\"><div class=\"sv-left\"><h2>How a Hydro <span class=\"hw\">Jetting Job Runs</span></h2><p class=\"lead\">A hydro jetting job runs in four steps: we check the pipe, set the pressure and nozzle to suit it, jet the line from the overflow gully or an inspection opening, then camera-check it and give you honest options. You get a fixed price before any jetting starts.</p><ol class=\"psteps\"><li><b>Check the Pipe</b>We test which fixtures drain and which do not, then look at what the pipe is made of and how old it is before any water goes in. That way the jetter plumber knows how much pressure the line can safely take.</li><li><b>Set Pressure and Nozzle</b>The pressure and nozzle are matched to the pipe and the blockage: forward jets to break up the plug, and rear jets that scour grease, silt and fine roots off the pipe wall as the hose is pulled back.</li><li><b>Jet the Line</b>The hydrojet hose goes in from the overflow relief gully or an inspection opening and is worked along the line until water runs freely through every affected fixture.</li><li><b>Camera-Check and Give Options</b>A camera goes down the cleared line and you see the inside of your pipe on screen. If it is sound, the job is done. If it is cracked, root-filled or sagging, we explain the options honestly and quote any repair separately.</li></ol><p>The hydro jetting plumber who arrives does all four steps on the same visit, so you are not waiting on a second company to check the work. You can look through <a class=\"ilink\" href=\"/our-projects\">recent Apex jobs</a>, with photos, before you book.</p></div></div></section>",
+      "issues": [
+        {
+          "level": "check",
+          "text": "Adds link: /our-projects."
+        }
+      ]
     }
   ],
   "checks": [
@@ -142,12 +165,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 41100,
-    "output": 15994,
-    "cacheRead": 30160,
+    "input": 54580,
+    "output": 18567,
+    "cacheRead": 45240,
     "cacheWrite": 50736,
-    "calls": 4,
-    "usd": 0.744
+    "calls": 5,
+    "usd": 0.8524
   },
   "schema": {
     "status": "pending",
