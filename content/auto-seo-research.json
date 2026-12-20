@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "locations": [
+      {
+        "code": 1000286,
+        "name": "Sydney, NSW"
+      }
+    ],
+    "location": {
+      "code": 1000286,
+      "name": "Sydney, NSW"
+    },
+    "business": "Apex Plumbing Services",
+    "services": [
+      "General Plumbing",
+      "24/7 Emergency Plumbing",
+      "After Hours Plumbing",
+      "Residential Plumbing",
+      "Commercial Plumbing",
+      "Industrial Plumbing",
+      "Strata Plumbing",
+      "Apartment Plumbing",
+      "Property Management Plumbing",
+      "Insurance Plumbing Repairs",
+      "Plumbing Repairs and Maintenance",
+      "Preventative Plumbing Maintenance",
+      "Blocked Drains",
+      "Blocked Sewer Drains",
+      "Blocked Stormwater Drains",
+      "Blocked Toilets",
+      "Blocked Kitchen Sinks",
+      "Blocked Shower and Bathroom Drains",
+      "Drain Cleaning",
+      "High Pressure Water Jetting",
+      "CCTV Drain Camera Inspections",
+      "Tree Root Removal from Drains",
+      "Sewer Pipe Repairs",
+      "Pipe Relining",
+      "Trenchless Pipe Repairs",
+      "Stormwater Drainage",
+      "Drainage Repairs and Installation",
+      "Burst Pipe Repairs",
+      "Water Leak Detection",
+      "Underground Leak Detection"
+    ],
+    "source": "Auto-SEO settings",
+    "confirmedAt": "2026-12-20T11:20:14.909Z",
+    "confirmedBy": "derek",
+    "keywordLocation": true,
+    "market": "au",
+    "service": "Plumbing",
+    "competitors": [],
+    "exclude": [],
+    "notes": "Services not offered: Anything which is not related to plumbing services.. Licence: Licenced Team. Years in business: 26+ Years. Audience: Residential & Commercial Owners Looking for Plumbing Services in Sydney. Write in Australian English.",
+    "updatedAt": "2026-12-20T11:20:14.909Z",
+    "updatedBy": "derek"
+  },
+  "runs": {}
+}
