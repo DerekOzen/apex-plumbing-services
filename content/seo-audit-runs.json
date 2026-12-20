@@ -23,9 +23,9 @@
       "audited": 0,
       "skipped": 0,
       "errors": 0,
-      "status": "interrupted",
-      "updatedAt": "2026-12-20T11:20:31.439Z",
-      "resumes": 0,
+      "status": "running",
+      "updatedAt": "2026-12-20T11:42:42.856Z",
+      "resumes": 1,
       "brainVersion": "v4.29"
     }
   ]
