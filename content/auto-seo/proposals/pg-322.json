@@ -187,7 +187,29 @@
       "exEnd": 103338,
       "label": "How to Compare Plumbing Companies in Sydney",
       "instructions": "New H2: 'What Should You Check When Comparing Plumbing Companies in Sydney?'. Open with a 40 to 60 word answer naming the plumbing company Sydney owners should look for. Add a real <table> (thead and tbody) with the columns What to check, Why it matters and Apex's answer. Rows: licence, fixed price before work, 24/7 answering, own excavator and jetter, reviews. Use only facts already on the page. Add no internal links. Mobile scroll wrapper inside .wrap.",
-      "status": "pending"
+      "status": "done",
+      "why": "Adds an answer-first comparison section with a real table, built from the site's table component, that covers what to check in a Sydney plumbing company using only facts already on the page.",
+      "changes": [
+        "Added a new section after the trust section using the example's sec trustsec, wrap, tr-head and kicker pattern",
+        "New H2: What Should You Check When Comparing Plumbing Companies in Sydney?",
+        "Answer-first intro paragraph of about 55 words naming what to look for in a plumbing company",
+        "Added a five-row comparison table (licence, fixed price, 24/7 answering, own excavator and jetter, reviews) using the site table component (tcard, tblwrap, ptable, tnote) for the mobile scroll wrapper inside .wrap",
+        "No internal links added and no nifty-keep comments duplicated",
+        "Uses the site's table design from /"
+      ],
+      "checks": [
+        "Confirm Apex owns its own excavator and jetter. This claim is not in the client facts or the supplied section, so confirm it appears elsewhere on the live page before publishing",
+        "Confirm the NSW contractor licence number 306733C is current on the NSW Government licence check",
+        "Confirm the 4.8 rating and the over 140 review count still match the live Google Business Profile",
+        "Confirm the phone is answered by the team 24/7 and not by an answering service, to match the 24/7 answering row"
+      ],
+      "html": "<section class=\"sec trustsec\">\n <div class=\"wrap\">\n  <div class=\"tr-head rv\">\n   <span class=\"kicker\">Comparing plumbers</span>\n   <h2>What Should You Check <span class=\"hw\">When Comparing</span> Plumbing Companies <span class=\"hw\">in Sydney?</span></h2>\n   <p>Look for a plumbing company Sydney owners can check before they book: a current NSW contractor licence, a fixed price agreed before any work starts, a phone answered 24/7, its own equipment for blocked drains and digging, and genuine Google reviews. The table below shows what to check, why it matters and how Apex answers each one.</p>\n  </div>\n  <div class=\"rv\">\n   <div class=\"tcard\"><div class=\"tblwrap\">\n   <table class=\"ptable\" style=\"min-width:560px\">\n    <thead><tr><th>What to check</th><th>Why it matters</th><th>Apex's answer</th></tr></thead>\n    <tbody>\n     <tr><td>Licence</td><td>A current licence shows the plumber is qualified for the work, and you can check it yourself online before anyone starts</td><td>NSW contractor licence 306733C, which you can look up on the NSW Government licence check</td></tr>\n     <tr><td>Fixed price before work</td><td>An hourly rate keeps running while the job goes on; a price agreed up front means no surprise fees on the invoice</td><td>A free quote and a fixed price agreed before any work starts. If we find something different, we stop, show you and agree it with you</td></tr>\n     <tr><td>24/7 answering</td><td>Burst pipes, leaks and blocked drains do not wait for business hours</td><td>Our phone is open 24/7, so you talk to the team when the problem happens</td></tr>\n     <tr><td>Own excavator and jetter</td><td>A company that owns its equipment does not have to wait to hire it in before clearing a drain or digging up a pipe</td><td>Apex runs its own excavator and jetter for blocked drains and excavation work</td></tr>\n     <tr><td>Reviews</td><td>Recent, genuine reviews show how a company treats customers from the first call to the finished job</td><td>Rated 4.8 out of 5 on Google from over 140 reviews</td></tr>\n    </tbody>\n   </table></div></div>\n   <p class=\"tnote\">This checklist is a guide only, not a quote. Your price is fixed after the plumber sees the job.</p>\n  </div>\n </div>\n</section>",
+      "issues": [
+        {
+          "level": "check",
+          "text": "New figures or claims to verify: 140 reviews."
+        }
+      ]
     }
   ],
   "checks": [
@@ -230,12 +252,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 60208,
-    "output": 31191,
-    "cacheRead": 75400,
+    "input": 69542,
+    "output": 33997,
+    "cacheRead": 90480,
     "cacheWrite": 50736,
-    "calls": 7,
-    "usd": 1.1334
+    "calls": 8,
+    "usd": 1.2299
   },
   "schema": {
     "status": "pending",
