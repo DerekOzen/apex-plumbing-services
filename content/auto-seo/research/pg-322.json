@@ -2526,7 +2526,10 @@
         "domain": "friendlyplumbing.com.au",
         "note": "Groups areas by Sydney region, answers call-out fee and property manager questions, and marks up FAQs, a video and AdministrativeArea service areas in schema."
       }
-    ]
+    ],
+    "ket": {
+      "v": 2
+    }
   },
   "aiUsd": 0.4205,
   "reportAt": "2026-12-20T12:38:38.147Z",
