@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "id": "run-mxvs14je",
+      "startedAt": "2026-12-20T11:42:40.442Z",
+      "by": "derek",
+      "total": 278,
+      "done": 0,
+      "audited": 0,
+      "skipped": 0,
+      "errors": 0,
+      "status": "running",
+      "updatedAt": "2026-12-20T11:42:40.442Z",
+      "resumes": 0,
+      "brainVersion": "v4.29"
+    },
+    {
       "id": "run-mxvr8n2n",
       "startedAt": "2026-12-20T11:20:31.439Z",
       "by": "derek",
@@ -9,7 +23,7 @@
       "audited": 0,
       "skipped": 0,
       "errors": 0,
-      "status": "running",
+      "status": "interrupted",
       "updatedAt": "2026-12-20T11:20:31.439Z",
       "resumes": 0,
       "brainVersion": "v4.29"
