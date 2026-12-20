@@ -165,16 +165,176 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 54580,
-    "output": 18567,
+    "input": 59631,
+    "output": 20580,
     "cacheRead": 45240,
     "cacheWrite": 50736,
-    "calls": 5,
-    "usd": 0.8524
+    "calls": 6,
+    "usd": 0.9129
   },
   "schema": {
-    "status": "pending",
-    "oldTypes": []
+    "status": "done",
+    "oldTypes": [],
+    "items": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Plumber",
+          "LocalBusiness"
+        ],
+        "@id": "https://apexplumbingservices.com.au/#localbusiness",
+        "name": "Apex Plumbing Services",
+        "legalName": "Apex Plumbing Services",
+        "url": "https://apexplumbingservices.com.au/",
+        "telephone": "1300 096 668",
+        "email": "info@apexplumbingsolutions.com.au",
+        "logo": "https://apexplumbingservices.com.au/uploads/apex-plumbing-logo.webp",
+        "image": "https://apexplumbingservices.com.au/uploads/apex-plumbing-logo.webp",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "93A John St",
+          "addressLocality": "Lidcombe",
+          "addressRegion": "NSW",
+          "postalCode": "2141",
+          "addressCountry": "AU"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.8561216,
+          "longitude": 151.0469563
+        },
+        "openingHours": "Mo-Su 00:00-23:59",
+        "areaServed": {
+          "@type": "City",
+          "name": "Sydney"
+        },
+        "parentOrganization": {
+          "@id": "https://apexplumbingservices.com.au/#organization"
+        },
+        "sameAs": [
+          "https://www.facebook.com/apexplumbingsolutionsau",
+          "https://www.instagram.com/apex_plumbingservices/",
+          "https://www.linkedin.com/company/19044569/admin/dashboard"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://apexplumbingservices.com.au/#organization",
+        "name": "Apex Plumbing Services",
+        "legalName": "Apex Plumbing Services",
+        "url": "https://apexplumbingservices.com.au/",
+        "logo": "https://apexplumbingservices.com.au/uploads/apex-plumbing-logo.webp",
+        "telephone": "1300 096 668",
+        "email": "info@apexplumbingsolutions.com.au",
+        "sameAs": [
+          "https://www.facebook.com/apexplumbingsolutionsau",
+          "https://www.instagram.com/apex_plumbingservices/",
+          "https://www.linkedin.com/company/19044569/admin/dashboard"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://apexplumbingservices.com.au/hydro-jet-drain-cleaning#service",
+        "name": "Hydro Jet Drain Cleaning in Sydney",
+        "serviceType": "Hydro Jetting",
+        "url": "https://apexplumbingservices.com.au/hydro-jet-drain-cleaning",
+        "description": "Hydro jetting in Sydney from Apex Plumbing Services clears grease, silt and fine roots from house drains, sewers, stormwater lines and commercial kitchens. Before we jet, we check the pipe so we know the pressure is safe for it. Once the line runs clear, we camera-check it to confirm the blockage is gone.",
+        "provider": {
+          "@id": "https://apexplumbingservices.com.au/#localbusiness"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Sydney"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://apexplumbingservices.com.au/hydro-jet-drain-cleaning#webpage",
+        "url": "https://apexplumbingservices.com.au/hydro-jet-drain-cleaning",
+        "name": "Hydro Jetting Sydney | Hydro Jet Drain Cleaning | Apex",
+        "description": "Hydro jetting in Sydney by a licensed team with 26+ years. Water jet drain cleaning clears grease, silt and fine roots, with the pipe camera-checked after.",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://apexplumbingservices.com.au/#website",
+          "url": "https://apexplumbingservices.com.au/",
+          "name": "Apex Plumbing Services"
+        },
+        "about": {
+          "@id": "https://apexplumbingservices.com.au/hydro-jet-drain-cleaning#service"
+        },
+        "breadcrumb": {
+          "@id": "https://apexplumbingservices.com.au/hydro-jet-drain-cleaning#breadcrumb"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://apexplumbingservices.com.au/hydro-jet-drain-cleaning#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://apexplumbingservices.com.au/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blocked Drains"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Hydro Jet Drain Cleaning",
+            "item": "https://apexplumbingservices.com.au/hydro-jet-drain-cleaning"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://apexplumbingservices.com.au/hydro-jet-drain-cleaning#faq",
+        "url": "https://apexplumbingservices.com.au/hydro-jet-drain-cleaning",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Will jetting damage old clay pipes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not when the pressure and nozzle suit the pipe. We check the line first, and if a section is already cracked or broken we jet gently or not at all, so cleaning does not make the damage worse."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How often should drains be jetted?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most houses only need it when a line blocks. Commercial kitchens and strata buildings with grease-prone lines often jet every few months to a year, depending on use."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can jetting remove tree roots?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jetting removes fine roots. Heavy roots are cut out with a cutting head first, then the line is jetted"
+            }
+          }
+        ]
+      }
+    ],
+    "types": [
+      "Plumber/LocalBusiness",
+      "Organization",
+      "Service",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ]
   },
   "owns": "hydro jetting sydney"
 }
