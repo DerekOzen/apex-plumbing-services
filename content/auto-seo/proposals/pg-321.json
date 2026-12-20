@@ -72,7 +72,31 @@
       "exEnd": 5769,
       "label": "Signs Your Drain Needs Hydro Jetting",
       "instructions": "H2 'Signs Your Drain Needs Hydro Jetting' with at least 4 scenarios, each an H3 or labelled block with an answer-first fix and a call or book step. Scenarios: a kitchen line re-blocking with grease, a gurgling sewer with fine roots, a silted outdoor line after rain, and a commercial kitchen line needing scheduled jetting (one sentence only). Use 'hydro jet drain cleaning' once. Add no links. Do not make stormwater, strata or maintenance the topic.",
-      "status": "pending"
+      "status": "done",
+      "why": "Adds the planned 'Signs Your Drain Needs Hydro Jetting' section as four answer-first scenarios with call or book steps, built on the example section's structure and classes, using only facts already on the page.",
+      "changes": [
+        "New section copying the example's sv-hero / wrap sv-grid / sv-left / sv-card structure",
+        "H2 'Signs Your Drain Needs Hydro Jetting' with an answer-first lead",
+        "Four H3 scenarios: re-blocking kitchen line, gurgling toilet with fine roots, silted outdoor line after rain, commercial kitchen scheduled jetting (one sentence)",
+        "'hydro jet drain cleaning' used exactly once in body copy",
+        "Side card with call link and book label using new unique ids; no links added in prose",
+        "Stormwater, strata and maintenance avoided as topics or terms",
+        "Uses the site's steps design from /service/blocked-drains"
+      ],
+      "checks": [
+        "Icon slots (li bullets, phone icon) have no nifty-keep markers in this new section, so confirm the icons render or are acceptable without them",
+        "Confirm a second sv-hero styled block mid-page looks right; if not, consider basing the added section on a psec pattern instead",
+        "Confirm the label for=\"sd2\" opens the booking drawer from this new position and the new ids (cta-hydro-jet-signs-call / -book) are tracked",
+        "Confirm Apex offers scheduled jetting for commercial kitchens as a bookable service (stated on the blocked drains page as regular jetting for commercial kitchens)",
+        "Confirm the camera check after jetting applies to outdoor silted lines as well as sewer and kitchen lines"
+      ],
+      "html": "<section class=\"sv-hero\"><div class=\"wrap sv-grid\"><div class=\"sv-left\"><span class=\"sv-tag\"><i class=\"dot\"></i>Four signs we see most often</span><h2>Signs Your Drain <span class=\"hw\">Needs Hydro Jetting</span></h2><p class=\"lead\">Hydro jetting is the right fix when a drain keeps blocking after it has been cleared, gurgles, or slows with grease, fine roots or silt that a plunger or cutting head leaves behind. These are the four signs we see most across Sydney. Each one comes with what we do about it and how to get a plumber out.</p><h3>Kitchen Sink Blocking Again Within Weeks</h3><p>The fix is to jet the whole kitchen line, not just the trap. When a sink blocks again soon after it was cleared, set grease is still coating the pipe further along, often inside the wall or under the slab, and hydro jet drain cleaning scours it off the pipe wall instead of punching a small hole through it. Call or book using the buttons on this page, and tell us how soon the sink blocked again.</p><h3>Gurgling Toilet with Fine Roots in the Line</h3><p>Fine roots in a sewer line are a jetting job: the jetter scours the root hairs off the pipe wall, then the camera shows where they got in. A toilet that gurgles when another fixture empties, or flushes slowly without fully blocking, often points to fine roots narrowing the line. Heavy roots need a cutting head first, and roots that keep returning mean the joint needs a repair, which we quote separately. Call while the toilet still flushes, before the line closes up.</p><h3>Outdoor Line Full of Silt After Rain</h3><p>Jetting flushes settled silt and sludge out of an outdoor line so it carries water again. If a yard grate ponds or overflows after heavy rain, silt and leaf debris have usually built up along the pipe, and rodding only opens a narrow channel through them. We check the pipe first so jetting is safe for it. Book a time once the rain eases, or call straight away if water is heading towards the house.</p><h3>Commercial Kitchen Line Needing Regular Jetting</h3><p>Commercial kitchens that send grease down the line every day can book hydro jetting on a regular schedule, so the line is scoured before it blocks during service, and one call sets the timing.</p><p class=\"sv-def\"><b>Not sure which sign fits?</b> Tell us which fixtures are slow, whether the problem keeps coming back and what the drain does after rain, and we can usually tell you on the phone whether jetting is the likely fix.</p></div><aside class=\"sv-card\" aria-label=\"Book hydro jetting for a re-blocking drain\"><span class=\"sv-k\">Drain blocking again?</span><ul class=\"sv-inc\"><li>Pipe checked before jetting</li><li>Grease, silt and fine roots scoured off</li><li>Camera check afterwards</li><li>Open 24/7, holidays included</li></ul><div class=\"xa\"><a class=\"bigcall ring\" href=\"tel:1300096668\" id=\"cta-hydro-jet-signs-call\"><i class=\"ph\"></i><span><small>Call now, we are open</small><b>1300 096 668</b></span></a><label class=\"btn btn-book\" for=\"sd2\" id=\"cta-hydro-jet-signs-book\">Book This Service</label></div></aside></div></section>",
+      "issues": [
+        {
+          "level": "check",
+          "text": "Adds link: tel:1300096668."
+        }
+      ]
     },
     {
       "afterIndex": 0,
@@ -118,12 +142,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 27607,
-    "output": 11794,
-    "cacheRead": 15080,
+    "input": 41100,
+    "output": 15994,
+    "cacheRead": 30160,
     "cacheWrite": 50736,
-    "calls": 3,
-    "usd": 0.603
+    "calls": 4,
+    "usd": 0.744
   },
   "schema": {
     "status": "pending",
