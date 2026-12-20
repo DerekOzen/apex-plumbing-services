@@ -4197,5 +4197,106 @@
       }
     ],
     "lastAppliedAt": "2026-12-20T12:50:48.514Z"
+  },
+  "pg-321": {
+    "pageId": "pg-321",
+    "path": "/hydro-jet-drain-cleaning",
+    "score": 72,
+    "summary": "A strong, answer-first hydro jetting service page with a real comparison table, a cost-factor table and FAQs, held back by vague placeholder anchors, a section and anchor that overlap the water jetting guide, an inconsistent brand name and several promotional claims that need client verification.",
+    "schemaRecommendation": "Keep one Plumber entity (name Apex Plumbing Services, confirmed address and 24/7 hours) with a stable @id that Service, WebPage and BreadcrumbList reference, and merge or drop the separate Organization node so the business is not defined twice. Set Service serviceType to hydro jetting with areaServed Sydney. Use the breadcrumb Home > Blocked Drains > Hydro Jet Drain Cleaning. FAQPage must carry all six visible questions and answers verbatim. Add no AggregateRating unless it comes from the connected Google Business Profile.",
+    "findings": [
+      {
+        "category": "links",
+        "severity": "high",
+        "issue": "Two in-body links use the vague, repeated anchor \"see how we handle it\" for toilets and kitchen sinks, so they give no relevance signal and read as placeholders.",
+        "fix": "Rewrite the sentence so the links use the KET exact anchors, for example \"blocked toilet\" linking to /service/blocked-toilet and \"blocked kitchen sink\" linking to /service/blocked-kitchen-sink.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The H2 \"What Hydro Jetting Clears and What It Cannot\" is a near-twin of the H1 of /can-using-high-pressure-water-fix-all-blocked-drain-problems (\"What Water Jetting Clears and What It Cannot\"), which owns \"does water jetting fix every blocked drain\".",
+        "fix": "Retitle this H2 around the commercial angle, for example \"Blockages Our Hydro Jetting Clears in Sydney Drains\", and keep the limits discussion short with a link to the guide.",
+        "rule": "M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page names the business \"Apex Plumbing Solutions\", but the confirmed name is Apex Plumbing Services.",
+        "fix": "Replace every instance in the copy, alt text and schema with Apex Plumbing Services, unless the client confirms the trading name.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "\"No call-out fee*\", \"Get a Free Quote\" and \"the quote is free\" are not in the confirmed facts and are banned claim types unless the client verifies them.",
+        "fix": "Verify with the client and add both to the Fact Register, or replace them with wording such as \"fixed-price quote\" and \"book a visit\".",
+        "rule": "2.12"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The guide link anchor \"does jetting fix every blockage\" paraphrases the guide's owned keyword instead of using it verbatim.",
+        "fix": "Use the exact anchor from the KET, for example \"does water jetting fix every blocked drain\", inside the sentence about where jetting stops and repair starts.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The FAQ \"Does jetting fix a broken pipe?\" and the \"cannot fix a cracked, sagging or collapsed pipe\" paragraph repeat the core answer of the water jetting guide.",
+        "fix": "Keep a one-sentence answer that points to the camera check and links once to the guide, and leave the detailed explanation on the guide page.",
+        "rule": "M32"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "\"$70 Off\" your first service, \"4.8 from 140+ Google reviews\" and \"Jetter trucks on the road now\" are unverified price, rating and live-availability claims.",
+        "fix": "Verify the current special and terms, and the GBP rating and count, with the client before publishing, and reword the live trucks line unless it is genuinely real-time.",
+        "rule": "2.11"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page carries no visible licence detail, years in business or standards reference to support the jetting expertise claims.",
+        "fix": "Add a line in the safety section citing the confirmed licensed team and 26+ years, plus the licence number once the client supplies it.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The camera check and relining are named as next steps but not linked to /cctv-drain-camera-inspection or /service/pipe-relining, which own those services.",
+        "fix": "If the KET lists them, link \"CCTV drain camera inspection\" in the safety section and \"pipe relining\" in the tree roots FAQ answer, each once.",
+        "rule": "M11"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The exact primary keyword \"hydro jetting sydney\" never appears as a phrase in the body copy, only as a close variant.",
+        "fix": "Work the phrase naturally into the opening or the cost section, for example \"Hydro jetting in Sydney is priced on...\".",
+        "rule": "M27"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The cost table sits under the statement heading \"Hydro Jetting Costs\" rather than a question-style heading.",
+        "fix": "Rename it to a question such as \"How Much Does Hydro Jetting Cost in Sydney?\" and lead with a 40 to 60 word direct answer.",
+        "rule": "M14"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The scheduled jetting paragraph for cafes, restaurants and strata drifts toward topics owned by /service/plumbing-maintenance and /sectors/strata-plumbing.",
+        "fix": "Keep it to one sentence about scheduled hydro jetting and link to the plumbing maintenance page if the KET lists it.",
+        "rule": "M12"
+      }
+    ],
+    "auditedAt": "2026-12-20T23:25:38.972Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "hydro jetting sydney",
+      "from": "KET"
+    }
   }
 }
