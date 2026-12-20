@@ -3778,5 +3778,310 @@
       "keyword": "how to install a whole house water filter",
       "from": "title"
     }
+  },
+  "pg-314": {
+    "pageId": "pg-314",
+    "path": "/how-to-remove-stuck-tap-handle",
+    "score": 56,
+    "summary": "An on-topic informational guide with a table, schema and a reviewer byline. It is held back by a grammatically broken H1, jokey intros that are not answer-first, steps that skip the handle puller and heat its own takeaways recommend, a section on another page's topic, an FAQ duplicated on another guide, and several trust claims that need client verification.",
+    "suggestedMeta": "Stuck tap handle? See why scale and corrosion seize it, the tools to use, how to remove it step by step without damaging the tap, and how to stop it sticking.",
+    "schemaRecommendation": "Keep Article, WebPage, BreadcrumbList and the Plumber entity. Add a named Person author or reviewer with sameAs, and a real dateModified that matches the visible date. Rebuild FAQPage verbatim from the visible Common Questions, and drop or reword the 'When should I call a plumber?' question so it is not duplicated with /how-do-you-fix-a-toilet-that-wont-refill. Use the confirmed business name Apex Plumbing Services in Organization and Plumber.",
+    "findings": [
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The H1 'How to Remove Stuck Tap Handle?' drops the 'a' and adds a question mark, so it does not contain the owned keyword 'how to remove a stuck tap handle' verbatim.",
+        "fix": "Change the H1 to 'How to Remove a Stuck Tap Handle' or 'How to Remove a Stuck Tap Handle Without Damaging the Tap'.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The intro and every section open with jokey filler ('knight in shining armour', 'grumpy koala') instead of a direct 40-60 word answer, and the page never defines how a handle fixes onto the spindle.",
+        "fix": "Open the page with a plain answer: shut off the water, remove the cap and screw, apply penetrating spray or gentle heat, then use a handle puller. Begin each H2 with its own direct answer.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The CTA's 'Free, no obligation' and 'Get a Free Quote' are not in the confirmed client facts, and free quotes are a banned-type claim.",
+        "fix": "Verify free quotes with the client, otherwise replace with 'Fixed price before we start' or 'Book a plumber'.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The FAQ 'When should I call a plumber?' is also answered on /how-do-you-fix-a-toilet-that-wont-refill.",
+        "fix": "Reword it to the tap-specific question 'When does a stuck tap handle need a plumber?' with a tap-only answer, and update FAQPage to match.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The 'Can You Remove a Stuck Tap Handle Yourself?' section explains when tap replacement beats leak repair, a topic owned by /when-is-tap-replacement-preferred-over-leak-repair.",
+        "fix": "Cut that point to one sentence that links to /when-is-tap-replacement-preferred-over-leak-repair with the anchor 'tap repair or new tap', and keep this section on removal risk only.",
+        "rule": "M12"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The takeaways and the tools table recommend a handle puller and gentle heat, but the steps never use them and instead suggest twisting the handle with an adjustable wrench, which risks breaking the spindle.",
+        "fix": "Rewrite the steps to cover heat and a handle puller, treat the wrench as a last resort, and add tap-type specifics (jumper valve spindle vs ceramic cartridge, splined spindles) as information gain.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "'NSW licence 306733C', 'Rated 4.8 on Google' and 'Search all 37 plumbing services' are not backed by the confirmed facts, which list a licensed team and 30 services.",
+        "fix": "Confirm the licence number, the live GBP rating and the service count with the client before publishing, and remove any that cannot be confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline says 'Apex Plumbing Solutions team' although the confirmed name is Apex Plumbing Services, and the reviewer is given only as 'Oscar' with no surname or Person schema.",
+        "fix": "Use 'Apex Plumbing Services' and give the reviewer's full name and credential, with matching Person schema and sameAs, once the client confirms them.",
+        "rule": "M16"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The visible date 'Updated 7 December 2026' looks like a future or template date.",
+        "fix": "Set the real last-updated date and match dateModified in the Article schema.",
+        "rule": "M17"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The body mentions 'a guide on types of tap wrenches' and tap replacement but shows no clear descriptive in-prose links to the guides or to the money pages that own the fix.",
+        "fix": "Link 'which tap wrench suits which tap' to /what-types-of-tap-wrenches-suit-various-tap-styles-and-sizes and 'leaking tap repairs' to /service/leaking-tap-repairs inside the relevant sentences, styled visibly.",
+        "rule": "M9"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "Headings are generic or padded ('Don't Panic!', 'Common Questions'), and 'The Takeaways' H3 sits under the prevention H2 and repeats the Key Takeaways box at the top.",
+        "fix": "Write specific headings such as 'Signs a Tap Handle Is Seized' and 'Stuck Tap Handle Questions', and remove the duplicate takeaways H3.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The 'Leak Situation' sign describes a loose handle, which contradicts a stuck handle, and the tools table sits under a long non-question heading.",
+        "fix": "Remove the loose-handle point and retitle the table heading as a question, such as 'Which Tool Frees a Stuck Tap Handle?'.",
+        "rule": "M14"
+      }
+    ],
+    "auditedAt": "2026-12-20T11:46:18.720Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "how to remove a stuck tap handle",
+      "from": "title"
+    }
+  },
+  "pg-315": {
+    "pageId": "pg-315",
+    "path": "/how-to-safely-disconnect-gas-appliances-a-complete-guide",
+    "score": 68,
+    "summary": "A solid answer-first informational guide with a real decision table, FAQ and a review byline, held back by an off-topic electric oven section, a generic non-answer section, unverified CTA claims, a brand-name mismatch and internal links bunched in the closing paragraph.",
+    "schemaRecommendation": "Keep Article (or BlogPosting) + WebPage + BreadcrumbList + FAQPage, referencing the Plumber/Organization entity by @id. FAQPage mainEntity must match the six visible Common Questions exactly. Add a named Person author/reviewer with credentials and sameAs, and set dateModified to the confirmed visible update date. Use the confirmed business name Apex Plumbing Services throughout, and keep sameAs to the confirmed Facebook, Instagram and LinkedIn profiles.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The H2 'Disconnecting an Electric Oven' is off-topic for a gas appliance guide and gives DIY electrical advice (switch off the breaker and remove the oven) that does not cover hardwired ovens, which need a licensed electrician.",
+        "fix": "Remove the section or cut it to one sentence saying hardwired electric ovens need a licensed electrician, so the page stays on how to safely disconnect gas appliances.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The 'Can Plumbers Disconnect Gas Stoves?' section opens with generic filler about tools and training rather than a direct answer, uses US wording ('remodelling project') and does not explain that a plumber needs a gasfitting licence.",
+        "fix": "Open with a 40 to 60 word answer stating that only a plumber who holds a NSW gasfitting licence can do the work, explaining how to check the licence, and linking to the licence-checking guide where licensing is mentioned.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The mid-page CTA claims 'Free, no obligation', 'Get a Free Quote', 'NSW licence 306733C' and 'Rated 4.8 on Google', none of which appear in the confirmed client facts.",
+        "fix": "Verify the free quote offer, the licence number and the Google rating with the client, and remove any claim that is not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline says 'Apex Plumbing Solutions team', but the confirmed business name is Apex Plumbing Services.",
+        "fix": "Change the byline and every on-page or schema mention to Apex Plumbing Services, or confirm with the client which trading name is correct.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The reviewer is named only as 'Oscar' with no surname, licence or Person schema, and the 'Updated 7 December 2026' date may be a future or template date.",
+        "fix": "Add the reviewer's full name and gasfitting credential as supplied by the client, add a Person node with sameAs, and confirm that the visible date and dateModified are real.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "All internal links are grouped in the closing 'Bottom Line' paragraph instead of sitting where each topic is discussed in the body.",
+        "fix": "Move each link into the section that discusses its topic, for example the gas plumber service link into 'What a Gasfitter Does' and the faulty meter guide link into the meter shut-off FAQ.",
+        "rule": "M11"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The FAQ 'What should I do if I smell gas after moving an appliance?' and the gas smell advice in the stove section repeat a topic owned by /gas-smell-in-the-kitchen-a-sydney-homeowners-safety-checklist-and-how-it-connects-to-safe-gas-fitting.",
+        "fix": "Keep a one-line answer and link to that page with the anchor 'gas smell in the kitchen safety checklist', so the checklist page stays the owner.",
+        "rule": "M12"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "For a page titled 'A Complete Guide' at about 1,040 words, it adds little information gain: there is nothing on the relevant gas installation standard, the compliance paperwork NSW requires, or appliance types beyond the stove.",
+        "fix": "Add verified specifics on the compliance certificate the gasfitter issues, the standard the work follows, and short notes on disconnecting heaters and gas hot water, confirmed with the client.",
+        "rule": "M15"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The page states that the law requires a licensed gasfitter but does not link to /are-there-specific-regulations-for-gas-installations, which owns gas installation rules in NSW, so the regulation topic risks drifting here.",
+        "fix": "Keep the legal point brief and link to that page with 'gas installation rules in NSW' rather than expanding on the regulations.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The step 'Disconnects the appliance and its connector' does not link to /when-should-the-gas-connector-on-your-appliance-be-replaced, which owns that topic.",
+        "fix": "Add a contextual link with the anchor 'when a gas appliance connector should be replaced' in the gasfitter steps.",
+        "rule": "M9"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "Three of the topic H2s focus on the gas stove only, while the H1 promises gas appliances generally, and 'What Are Gas Appliances?' is a generic opener heading.",
+        "fix": "Rewrite the headings around the full appliance range, for example 'Who Can Disconnect a Gas Heater, Cooktop or Oven in NSW?', so they match the H1 topic.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The mid-page CTA 'Gas Appliance Playing Up?' is about repairs, which is the topic of the appliance-stopped-working page, not disconnection.",
+        "fix": "Reword the CTA around booking a licensed gasfitter to disconnect, cap and test a gas appliance.",
+        "rule": "M12"
+      }
+    ],
+    "auditedAt": "2026-12-20T11:46:52.018Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "how to safely disconnect gas appliances",
+      "from": "title"
+    }
+  },
+  "pg-316": {
+    "pageId": "pg-316",
+    "path": "/how-to-select-the-ideal-water-meter-for-your-home",
+    "score": 56,
+    "summary": "An on-topic guide with good structural bones (Article and FAQ schema, a table, a reviewer byline), held back by an H1 off its owned keyword, generic template headings, fluffy non-answer-first copy, weak link anchors, a shared FAQ and several trust claims that need client verification.",
+    "suggestedMeta": "How to choose a water meter or sub-meter for your home or granny flat: meter types, accuracy, smart leak alerts, who owns the main meter and when to call a plumber.",
+    "schemaRecommendation": "Keep the Article, WebPage, BreadcrumbList and Organization/Plumber graph. Add a named Person author or reviewer (with credential and sameAs) and a dateModified that matches the visible updated date. Regenerate FAQPage mainEntity verbatim from the final visible FAQs. Coordinate the 'Where is my water meter?' FAQ with /plumbing-problems-that-cant-wait-a-sydney-homeowners-guide so only this page carries it in full in FAQPage schema.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The FAQ 'Where is my water meter?' is also answered on /plumbing-problems-that-cant-wait-a-sydney-homeowners-guide, so two pages compete on one question.",
+        "fix": "Keep the full answer and FAQPage entry on this page, which owns the water meter topic, and cut the other page to a one-line summary that links here with the anchor 'choosing a water meter or sub-meter'.",
+        "rule": "M12"
+      },
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The H1 'How to Select the Ideal Water Meter for Your Home?' does not carry the owned keyword 'choosing a water meter or sub-meter for your home', and it ends in a question mark.",
+        "fix": "Change the H1 to 'Choosing a Water Meter or Sub-Meter for Your Home' so it matches the title and the owned keyword.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The intro is filler ('Fear not, fellow water warriors!') and never defines a water meter or sub-meter, and the sections do not open with a direct answer.",
+        "fix": "Open with one plain sentence defining a water meter and a sub-meter, then start each H2 with a 40 to 60 word direct answer before the detail.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "'Conclusion' and 'Bonus Tip' are generic template H3s nested under a purchasing H2, and no heading covers sub-meters for granny flats or tenancies, which the title promises.",
+        "fix": "Replace them with researched headings such as 'Do You Need a Sub-Meter for a Granny Flat or Tenancy?' and 'How to Use Your Water Meter to Check for a Leak'.",
+        "rule": "M10/M27"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The copy is generic and adds little information gain, for example the 'Where to Find and Purchase' section points readers to online retailers instead of explaining who may install a sub-meter.",
+        "fix": "Rework that section around licensed sub-meter installation and approval by the local water authority, and add only specifics the client can verify, without fabricated prices or rules.",
+        "rule": "M15/2.6"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The in-body anchors are vague ('our guide on finding a hidden leak', 'our leak detection page') and are bunched into one paragraph at the end.",
+        "fix": "Use descriptive anchors in the relevant sections, for example 'where is your water stop tap and how to use it' pointing to /where-is-my-water-stop-tap-and-how-to-use-it and 'water leak detection' pointing to the leak detection service page, and make sure each is visibly styled.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The CTA claims 'Free, no obligation', 'Get a Free Quote' and 'Fixed price before we start', and none of these is in the confirmed client facts.",
+        "fix": "Verify with the client whether quotes are free and prices are fixed before keeping this wording, and otherwise switch to neutral 'book an inspection' wording.",
+        "rule": "M21/2.12"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "'NSW licence 306733C' and 'Rated 4.8 on Google' are not backed by the confirmed facts, which only state a licensed team.",
+        "fix": "Verify the licence number against the NSW register and the rating against the connected Google Business Profile with the client, and remove either one if it cannot be confirmed.",
+        "rule": "M16/M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline reads 'Apex Plumbing Solutions team', which conflicts with the confirmed business name Apex Plumbing Services, and the reviewer 'Oscar' has no surname or credential and no Person schema.",
+        "fix": "Use the confirmed name Apex Plumbing Services, give the reviewer's full name and licence credential (once the client confirms them), and add Person schema with sameAs.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The visible 'Updated 7 December 2026' date may be a template or invented date, and 'Search all 37 plumbing services' does not match the 30 confirmed services.",
+        "fix": "Set the real last-updated date and match it in dateModified, then verify the service count with the client or remove the number.",
+        "rule": "M24/2.11"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The meter-types table compares only purpose and leaves out the accuracy, features and cost-level factors the page discusses in prose.",
+        "fix": "Expand the table to compare meter type, best use, leak alert capability and relative cost level, without fabricating figures, under a question-style heading.",
+        "rule": "M14"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 145 characters and reads as a topic list rather than a compelling summary.",
+        "fix": "Use the suggested 150 to 160 character meta that leads with choosing a water meter or sub-meter and states the reader benefit.",
+        "rule": "M7/M8"
+      }
+    ],
+    "auditedAt": "2026-12-20T11:47:29.807Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "choosing a water meter or sub meter for your home",
+      "from": "title"
+    }
   }
 }
