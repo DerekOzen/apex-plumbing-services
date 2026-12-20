@@ -252,16 +252,213 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 69542,
-    "output": 33997,
+    "input": 74975,
+    "output": 36246,
     "cacheRead": 90480,
     "cacheWrite": 50736,
-    "calls": 8,
-    "usd": 1.2299
+    "calls": 9,
+    "usd": 1.2966
   },
   "schema": {
-    "status": "pending",
-    "oldTypes": []
+    "status": "done",
+    "oldTypes": [],
+    "items": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://apexplumbingservices.com.au/#organization",
+        "name": "Apex Plumbing Services",
+        "legalName": "Apex Plumbing Services",
+        "url": "https://apexplumbingservices.com.au/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://apexplumbingservices.com.au/uploads/apex-plumbing-logo.webp"
+        },
+        "image": "https://apexplumbingservices.com.au/uploads/apex-plumbing-logo.webp",
+        "telephone": "1300 096 668",
+        "email": "info@apexplumbingsolutions.com.au",
+        "sameAs": [
+          "https://www.facebook.com/apexplumbingsolutionsau",
+          "https://www.instagram.com/apex_plumbingservices/",
+          "https://www.linkedin.com/company/19044569/"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Plumber",
+          "LocalBusiness"
+        ],
+        "@id": "https://apexplumbingservices.com.au/#localbusiness",
+        "name": "Apex Plumbing Services",
+        "description": "Licensed Sydney plumbers 24/7 for blocked drains, leaks, burst pipes, hot water and gas. Fixed price before we start.",
+        "url": "https://apexplumbingservices.com.au/",
+        "telephone": "1300 096 668",
+        "email": "info@apexplumbingsolutions.com.au",
+        "logo": "https://apexplumbingservices.com.au/uploads/apex-plumbing-logo.webp",
+        "image": "https://apexplumbingservices.com.au/uploads/apex-plumbing-logo.webp",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "93A John St",
+          "addressLocality": "Lidcombe",
+          "addressRegion": "NSW",
+          "postalCode": "2141",
+          "addressCountry": "AU"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.8561216,
+          "longitude": 151.0469563
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Sydney"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "parentOrganization": {
+          "@id": "https://apexplumbingservices.com.au/#organization"
+        },
+        "sameAs": [
+          "https://www.facebook.com/apexplumbingsolutionsau",
+          "https://www.instagram.com/apex_plumbingservices/",
+          "https://www.linkedin.com/company/19044569/"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Plumbing Services We Handle Across Sydney",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Blocked Drains and Sewer Lines"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hot Water Repairs and Replacement"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Gas Fitting and Gas Leaks"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Leak Detection and Burst Pipes"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Pipe Relining"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Toilet, Tap and Fixture Repairs"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Roof Leaks and Roof Plumbing"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial and Strata Plumbing"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Urgent and After-Hours Plumbing"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://apexplumbingservices.com.au/#website",
+        "url": "https://apexplumbingservices.com.au/",
+        "name": "Apex Plumbing Services",
+        "publisher": {
+          "@id": "https://apexplumbingservices.com.au/#organization"
+        },
+        "inLanguage": "en-AU"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://apexplumbingservices.com.au/#webpage",
+        "url": "https://apexplumbingservices.com.au/",
+        "name": "Plumber Sydney | Licensed Plumbers | Apex Plumbing Services",
+        "description": "Licensed Sydney plumbers 24/7 for blocked drains, leaks, burst pipes, hot water and gas. Fixed price before we start. Call 1300 096 668.",
+        "isPartOf": {
+          "@id": "https://apexplumbingservices.com.au/#website"
+        },
+        "about": {
+          "@id": "https://apexplumbingservices.com.au/#localbusiness"
+        },
+        "breadcrumb": {
+          "@id": "https://apexplumbingservices.com.au/#breadcrumb"
+        },
+        "inLanguage": "en-AU"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://apexplumbingservices.com.au/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://apexplumbingservices.com.au/"
+          }
+        ]
+      }
+    ],
+    "types": [
+      "Organization",
+      "Plumber/LocalBusiness",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ]
   },
   "owns": "plumber sydney"
 }
