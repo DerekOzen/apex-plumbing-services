@@ -3278,5 +3278,505 @@
     "auditedAt": "2026-12-19T21:05:32.712Z",
     "auditedBy": "derek",
     "model": "claude-sonnet-5-5"
+  },
+  "pg-309": {
+    "pageId": "pg-309",
+    "path": "/how-to-fix-a-loose-toilet-seat-5-steps",
+    "score": 84,
+    "summary": "A strong, answer-first informational guide with a real fixing-type table, contextual links and a full schema set, held back mainly by unverified trust claims in the CTA block, a possibly invented update date, inconsistent brand naming and an unnamed author entity.",
+    "schemaRecommendation": "Keep Article, WebPage, BreadcrumbList, Organization/Plumber and FAQPage. Regenerate FAQPage mainEntity verbatim from the six visible questions and answers. Add a Person node for the named reviewer (Oscar) with credential and sameAs only once confirmed, referenced as reviewedBy/author on the Article. Set dateModified to the real visible update date. Use the confirmed business name 'Apex Plumbing Services' in Organization/Plumber.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The mid-page CTA says 'Free, no obligation' and 'Get a Free Quote', and a free quote is not in the confirmed client facts.",
+        "fix": "Verify with the client that quotes are free; if not confirmed, replace with 'Book a plumber' or 'Request a quote'.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The CTA shows 'NSW licence 306733C' and 'Rated 4.8 on Google', but neither the licence number nor the rating is in the confirmed facts, which only say 'Licenced Team'.",
+        "fix": "Confirm the licence number on the NSW register and the rating from the connected Google Business Profile, or remove both until they are verified.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The visible date 'Updated 7 December 2026' may be a future or template date rather than the real last edit.",
+        "fix": "Replace it with the real last-modified date and match dateModified in the Article schema to it.",
+        "rule": "M17"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline names 'Oscar, co-owner' as reviewer, but no surname, credential detail or Person schema backs it, and the name is not in the confirmed facts.",
+        "fix": "Confirm the reviewer's full name and licence with the client, then add a credential byline and a Person schema node with sameAs.",
+        "rule": "M16"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline says 'Apex Plumbing Solutions team' and the title says 'Apex Plumbing', but the confirmed business name is 'Apex Plumbing Services'.",
+        "fix": "Use 'Apex Plumbing Services' in the byline, schema and brand references, and keep the title suffix consistent with it.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The CTA promises 'Fixed price before we start', a pricing commitment not in the confirmed facts.",
+        "fix": "Verify the fixed-price policy with the client before keeping this line, or reword it to 'Clear quote before we start'.",
+        "rule": "M21"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "The FAQPage schema must mirror the six visible FAQs verbatim, and this page has no confirmation that it does.",
+        "fix": "Regenerate FAQPage mainEntity from the rendered question and answer text and re-check it whenever the FAQ copy changes.",
+        "rule": "M24"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The FAQ answers are mostly 20 to 30 words, short of the 40 to 60 word answer-first target that answer engines lift.",
+        "fix": "Expand each FAQ answer to a self-contained 40 to 60 words, adding a specific detail such as washer type, typical hole spacing or a top fix kit symptom.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The chrome line 'Search all 37 plumbing services' states a count that does not match the 30 confirmed services.",
+        "fix": "Confirm the real service count with the client or drop the number from the search prompt.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The five steps are presented as short labelled blocks after the summary, and the section relies on the opening line rather than giving each step useful specifics such as tool sizes or a torque cue.",
+        "fix": "Add one concrete detail per step, for example screwdriver type or the quarter-turn guide, to strengthen information gain over competing guides.",
+        "rule": "M15"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The 'Toilet Itself Moving?' CTA card covers the pan reset topic that the toilet repairs money page owns.",
+        "fix": "Keep the card as a short prompt, and keep the in-prose 'toilet repairs' link as the single contextual link to /service/toilet-repairs, with no nested anchor inside the card.",
+        "rule": "M11"
+      }
+    ],
+    "auditedAt": "2026-12-20T11:43:29.666Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "how to fix a loose or wobbly toilet seat",
+      "from": "title"
+    }
+  },
+  "pg-310": {
+    "pageId": "pg-310",
+    "path": "/how-to-fix-a-noisy-toilet-when-flushing",
+    "score": 58,
+    "summary": "A correctly scoped informational guide with a useful sound-to-cause table and Article/FAQPage schema, held back by a fluffy non-answer-first opening, generic templated headings, unverified CTA claims, a brand-name mismatch, a stray 'Plumber Blacktown' reference, and weak bunched internal links.",
+    "schemaRecommendation": "Keep Article, WebPage, BreadcrumbList, Organization/Plumber and FAQPage. Name the Plumber entity 'Apex Plumbing Services' to match confirmed facts. Add a named Person author/reviewer with sameAs and a real dateModified. Regenerate FAQPage mainEntity verbatim from the visible FAQs, and drop the fill-valve DIY question if it moves to /how-do-you-fix-a-toilet-that-wont-refill.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The opening ('Is the constant racket... let's dive right in') is filler that never answers how to fix a noisy toilet or defines the problem near the top.",
+        "fix": "Open under the H1 with a direct 40-60 word answer that names the usual cause (a worn fill valve) and the fix for each sound type, then elaborate.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The CTA says 'Free, no obligation' and 'Get a Free Quote', but free quotes are not in the confirmed client facts.",
+        "fix": "Verify free quotes with the client and remove the wording until it is confirmed, using 'Get a quote' and 'fixed price before we start' instead.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The FAQ 'Can I replace a fill valve myself?' is also answered on /how-do-you-fix-a-toilet-that-wont-refill, which owns fill-valve refill faults.",
+        "fix": "Remove that FAQ here, from both the visible FAQ and the FAQPage schema, and replace it with a one-line mention that links to the won't-refill guide, keeping noise-specific questions on this page.",
+        "rule": "M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "'NSW licence 306733C' and 'Rated 4.8 on Google' are not backed by the confirmed facts, which only state a licensed team.",
+        "fix": "Confirm the licence number on the NSW register and the rating on the connected Google Business Profile with the client before keeping either claim.",
+        "rule": "M16"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline says 'Apex Plumbing Solutions team', which contradicts the confirmed business name Apex Plumbing Services, and the reviewer 'Oscar' has no surname or credential.",
+        "fix": "Correct the brand to Apex Plumbing Services and give the reviewer a full name, licence credential and Person schema with sameAs.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The DIY step says 'before calling in a professional like Plumber Blacktown', a leftover reference to another business or location page that does not exist on this site.",
+        "fix": "Delete 'like Plumber Blacktown' and refer to 'a licensed plumber' instead.",
+        "rule": "M24"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links are bunched in a detached closing line, and the money-page link uses the non-descriptive anchor 'see how we handle it'.",
+        "fix": "Link 'toilet repairs' to /service/toilet-repairs inside the 'When Should You Call' section, and link the cracked tank and won't-refill guides where those faults are discussed.",
+        "rule": "M11"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The headings are a generic guide template ('Why Is Your Toilet So Noisy?', 'Conclusion', 'Common Questions'), and 'Conclusion' is wrongly nested as an H3 under the prevention H2.",
+        "fix": "Write specific H2s per noise type (whistling, hissing, banging, gurgling) and either remove the Conclusion heading or make it a proper summary H2.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The table names water hammer and gurgling, but the steps never explain how to fix either, and the advice stays generic with no information gain.",
+        "fix": "Add answer-first fixes for water hammer (for example a pressure limiting valve) and gurgling, drawn from real Sydney job detail.",
+        "rule": "M15"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The 'When to call' and prevention sections cover leaks, clogs and what not to flush, which are topics owned by the leaking toilet, frequent clogs and flushable wipes guides.",
+        "fix": "Cut each to a one-sentence summary that links to /how-can-you-repair-a-leaking-toilet-without-making-it-worse, /how-can-you-diagnose-and-resolve-frequent-toilet-clogs and /are-flushable-wipes-actually-flushable.",
+        "rule": "M12"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The advice to turn the toilet stop valve clockwise to 'reduce water pressure' only throttles flow and can make fill valve noise worse.",
+        "fix": "Reword it to explain throttling the stop tap as a temporary measure, and note that a licensed plumber fits a pressure limiting valve for high mains pressure.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The 'Updated 7 December 2026' date may not reflect a real revision.",
+        "fix": "Confirm the actual last-modified date and match the visible date to dateModified in the Article schema.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-20T11:44:01.542Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "how to fix a noisy toilet when flushing",
+      "from": "title"
+    }
+  },
+  "pg-311": {
+    "pageId": "pg-311",
+    "path": "/how-to-fix-or-increase-low-hot-water-pressure",
+    "score": 58,
+    "summary": "The guide targets its own keyword with a sound title, table and Article/FAQ schema, but it has spun, non-answer-first copy, generic headings, overlap with the water pressure, PRV and anode pages, thin internal linking, and several trust claims that need client verification.",
+    "suggestedMeta": "Hot water weak but cold fine? Find the cause, from sediment to a partly closed or failing tempering valve, plus safe fixes and when to call a plumber.",
+    "schemaRecommendation": "Keep Article + BreadcrumbList + WebPage + FAQPage with the Plumber/Organization entity referenced by @id. Add a named Person author/reviewer with sameAs and a dateModified that matches the visible Updated date. Regenerate FAQPage mainEntity verbatim from the visible Common Questions block. Use the confirmed business name Apex Plumbing Services consistently.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The opening is spun filler ('reduced temperature liquid charge', 'Have you ever opened a faucet') and does not answer the H1 in a direct 40 to 60 word lead.",
+        "fix": "Replace the intro with a plain answer-first paragraph: if only the hot side is weak, check the isolation valve, tempering valve, sediment and aerators in that order, then elaborate.",
+        "rule": "M15"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The 'Insufficient Water Supply' and 'Malfunctioning Pressure Regulator' causes cover whole-house pressure, which /how-to-increase-water-pressure-australia and /pressure-reducing-valve-replacement-sydney own.",
+        "fix": "Cut each to a one-sentence summary that links to those pages, and keep this page on hot-side-only causes.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "high",
+        "issue": "Only one contextual in-body link is visible (to the loss of heat guide), and the page never links to the money page that owns the fix.",
+        "fix": "Weave styled, KET-listed anchors into the prose, including 'hot water repairs' to /service/hot-water-repairs in the when to call a plumber copy.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The in-body CTA says 'Free, no obligation' and 'Get a Free Quote', and these free quote claims are not in the confirmed client facts.",
+        "fix": "Verify with the client whether quotes are free; until confirmed, use 'Get a fixed-price quote'.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The 'Anode Rod Problems' cause duplicates the topic owned by /water-heater-anode-replacement, and 'consider replacing it' overlaps /what-are-the-signs-that-a-water-heater-needs-replacing.",
+        "fix": "Shorten both mentions and link in prose to those pages with their own descriptive anchors instead of explaining the topics here.",
+        "rule": "M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "'NSW licence 306733C', 'Rated 4.8 on Google' and 'Search all 37 plumbing services' are not backed by the confirmed facts, which list 30 services and only 'Licenced Team'.",
+        "fix": "Verify the licence number, the Google rating source and the service count with the client, or remove them until confirmed.",
+        "rule": "M16/2.11"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline names 'Apex Plumbing Solutions' while the confirmed business name is Apex Plumbing Services, and the reviewer 'Oscar' has no surname, credential detail or Person schema.",
+        "fix": "Use 'Apex Plumbing Services' consistently, and confirm the reviewer's full name and credential with the client before adding Person schema with sameAs.",
+        "rule": "M16"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The headings are generic template phrasing ('Understand the Issue', a 'Conclusion' H3 under a DIY H2), and there is no section on when to call a licensed plumber.",
+        "fix": "Rewrite the H2s as researched questions, for example 'Why is only my hot water pressure low?' and 'When should a plumber take over?', and drop the Conclusion H3.",
+        "rule": "M10/M27"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The causes list is US-centric and partly inaccurate: the sediment trap and the heating element are not typical flow causes, and the pressure relief valve is a safety device that rarely restricts flow. The tempering valve appears in the table but is missing from the causes list.",
+        "fix": "Rework the causes for Sydney systems (tempering valve, isolation valve, mains pressure limiting valve, scale, aerators), using Australian English such as tap instead of faucet.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page says pressure is measured in kPa but gives no specifics, so it adds little information gain over competing guides.",
+        "fix": "Add verified specifics such as how to test hot versus cold flow with a bucket test, and the AS/NZS 3500 tempering valve context.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The comparison table has a caption-style label rather than a question heading, and it omits several causes discussed in the body.",
+        "fix": "Place the table under a question H2 such as 'What causes low hot water pressure and how is it fixed?' and add a 'DIY or plumber' column.",
+        "rule": "M14"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 140 characters and ends abruptly without a clear next step.",
+        "fix": "Extend it to about 150 characters with a call to action, as in suggestedMeta.",
+        "rule": "M7"
+      }
+    ],
+    "auditedAt": "2026-12-20T11:44:34.251Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "how to fix or increase low hot water pressure",
+      "from": "title"
+    }
+  },
+  "pg-312": {
+    "pageId": "pg-312",
+    "path": "/how-to-increase-water-pressure-australia",
+    "score": 58,
+    "summary": "A useful DIY guide with a cause table, a reviewer byline and Article schema, but the H1 is ungrammatical and off the owned keyword, two sections overlap sibling and money pages, the brand name is inconsistent, and several trust claims need client verification.",
+    "schemaRecommendation": "Keep Article, WebPage, BreadcrumbList and FAQPage, but merge Organization and Plumber into one Plumber entity with a stable @id named Apex Plumbing Services. Add a Person reviewer (Oscar) and dateModified matching the visible updated date. Regenerate FAQPage verbatim from the visible Common Questions. Remove any FAQ question about hot water pressure or pressure reducing valve replacement, since sibling pages own those.",
+    "findings": [
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The H1 'How to Increase Water Pressure Australia?' is ungrammatical and does not carry the owned keyword 'how to increase water pressure at home'.",
+        "fix": "Change the H1 to 'How to Increase Water Pressure at Home' so it matches the title and the owned keyword.",
+        "rule": "M10"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The full 'Low Hot Water Pressure' H2 section covers the topic owned by /how-to-fix-or-increase-low-hot-water-pressure.",
+        "fix": "Cut it to a two-sentence summary that links to /how-to-fix-or-increase-low-hot-water-pressure with the anchor 'how to fix or increase low hot water pressure', and let that page own the topic.",
+        "rule": "M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The CTA block says 'Free, no obligation' and 'Get a Free Quote', and a free quote is a banned-type claim that is not in the confirmed facts.",
+        "fix": "Verify with the client whether quotes are free; until confirmed, use 'fixed price before we start' wording only.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "'Rated 4.8 on Google' and 'NSW licence 306733C' do not appear in the confirmed client facts.",
+        "fix": "Verify the rating against the live Google Business Profile and the licence number on the NSW register with the client before publishing them.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The intro opens with filler and US framing ('well', 'municipal supply') instead of a direct 40-60 word answer that defines low water pressure.",
+        "fix": "Open with a direct answer on how to increase water pressure at home in Australian context: one tap vs whole house, the meter and valve checks, a pressure test, and the 500 kPa cap.",
+        "rule": "M15"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The 'Partially Shut Valves' and 'Test Your Water Pressure' sections discuss replacing a faulty pressure valve and adjusting the regulator without linking to the money page that owns 'pressure reducing valve replacement sydney'.",
+        "fix": "Keep the explanation short and add an in-prose link to /pressure-reducing-valve-replacement-sydney using the anchor 'pressure reducing valve replacement' where the regulator is mentioned.",
+        "rule": "M9"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline and copy use 'Apex Plumbing Solutions' while the confirmed business name is 'Apex Plumbing Services'.",
+        "fix": "Use 'Apex Plumbing Services' consistently in the byline, the copy and the schema.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The visible date 'Updated 7 December 2026' may be a template or invented date.",
+        "fix": "Confirm the real last-reviewed date and match it to dateModified in the Article schema.",
+        "rule": "M17"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Several sections are inaccurate or thin: CCTV is cited for finding pressure leaks and corrosion, and the hot water section talks about 'heat' instead of pressure.",
+        "fix": "Rewrite with accurate methods (meter test, pressure gauge, acoustic leak detection) and add real Sydney specifics such as Sydney Water supply checks.",
+        "rule": "M15"
+      },
+      {
+        "category": "style",
+        "severity": "medium",
+        "issue": "The copy uses US terms ('faucet', 'municipal', 'water heater', 'Clean the Faucets') although the client requires Australian English.",
+        "fix": "Replace these with Australian terms such as tap, council or Sydney Water supply, and hot water system, in both the headings and the body.",
+        "rule": "M10"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "'Still Confused! Check out What to Do When No Hot Water is Coming Out' is a detached promo-style link line, not contextual prose.",
+        "fix": "Remove the standalone line and weave the link into a sentence in the hot water summary, or drop it if the KET does not list it.",
+        "rule": "M11"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "Generic H2s such as 'Start Here' and 'Low Water Pressure, Check These Reasons' are followed by a one-line filler sentence.",
+        "fix": "Retitle them as question-style headings, for example 'Is Low Pressure One Tap or the Whole House?', each opening with an answer-first paragraph.",
+        "rule": "M27"
+      }
+    ],
+    "auditedAt": "2026-12-20T11:45:03.830Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "how to increase water pressure at home",
+      "from": "title"
+    }
+  },
+  "pg-313": {
+    "pageId": "pg-313",
+    "path": "/how-to-install-a-whole-house-water-filter",
+    "score": 46,
+    "summary": "The page has a sound skeleton (one H1, question headings, a type table, Article and FAQPage schema, a byline and date), but its core install section gives wrong DIY instructions, it includes inaccurate and off-topic filler and unverified contaminant claims, and it repeats topics owned by /how-do-water-filters-work.",
+    "suggestedMeta": "Where a whole house water filter is fitted, why a licensed plumber installs it, which stages suit mains or rainwater and when to change cartridges.",
+    "schemaRecommendation": "Keep Article, WebPage, BreadcrumbList and the Plumber entity by @id. Add a named Person author/reviewer with sameAs and a real dateModified. Regenerate FAQPage verbatim from the visible Common Questions. Drop \"Is a whole house filter worth it?\" from both the schema and the visible FAQ, since /how-do-water-filters-work answers it.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The install section says the job is easy, needs no tools and takes an hour by unscrewing hoses from a tap, which is factually wrong for a mains-inlet filter and contradicts the Key Takeaways that installation is plumbing work needing bypass and isolation valves.",
+        "fix": "Rewrite the section answer-first: the filter goes on the main supply after the meter, needs isolation and bypass valves, and must be fitted by a licensed plumber. Then outline the real steps a plumber follows, without presenting it as a DIY job.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The \"How Do Whole-House Water Filters Work?\" section contains errors: whole house units installed under sinks or in showers, a \"low pH system\", \"thousands of gallons\", and under-sink listed as a type of whole-house filter.",
+        "fix": "Remove the incorrect statements and keep only accurate, specific installation context: point of entry, cartridge stages, flow rate and pressure drop, written in Australian English with litres.",
+        "rule": "M15"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The FAQ \"Is a whole house filter worth it?\" is also answered on /how-do-water-filters-work, which owns that topic.",
+        "fix": "Remove this FAQ from this page and its FAQPage schema, and add a one-line mention that links to /how-do-water-filters-work.",
+        "rule": "M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "Claims that whole house filters remove bacteria, viruses, lead and copper, and filter \"up to 20 litres per minute\", are not backed by any confirmed fact or cited product spec.",
+        "fix": "Remove these claims or tie each one to a named filter stage (for example UV for bacteria) with a real spec, and mark any figure as to verify with the client.",
+        "rule": "2.11"
+      },
+      {
+        "category": "links",
+        "severity": "high",
+        "issue": "The body copy has no visible contextual link to the money page /service/water-filters, so this informational guide does not funnel readers to the page that owns the installation service.",
+        "fix": "In the install section, add a styled in-prose link with the KET anchor (for example \"water filter installation\") to /service/water-filters, placed where professional fitting is discussed.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The full H2 sections on how filters work and the different types of filters duplicate topics owned by /how-do-water-filters-work (\"how water filters work types explained\").",
+        "fix": "Cut both sections to a short summary focused on choosing stages for the install, and link to /how-do-water-filters-work in that sentence.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The maintenance and filter-replacement H2s overlap /how-does-water-quality-impact-your-filters-lifespan, which owns filter lifespan.",
+        "fix": "Merge them into one brief post-install care section that links to the lifespan guide for detail.",
+        "rule": "M12"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The H3 \"Good Health Begins with Good Water\" is generic hydration filler with repeated paragraphs and nothing to do with installation.",
+        "fix": "Delete the section, or replace it with a researched H3 such as where the filter goes relative to the meter and the hot water system.",
+        "rule": "M10"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The byline names \"Oscar, co-owner\" and the copy says \"Apex Plumbing Solutions team\", but the confirmed business name is Apex Plumbing Services and no named reviewer is in the client facts.",
+        "fix": "Confirm the reviewer's name and credentials with the client, add Person schema, and use the confirmed business name consistently.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The \"Updated 7 December 2026\" date may be a template or invented date, and \"Search all 37 plumbing services\" does not match the 30 confirmed services.",
+        "fix": "Set the visible date and dateModified to the real edit date, and verify the service count with the client or remove the number.",
+        "rule": "M24"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The page uses US terms (\"faucet\", \"gallons\", \"neutralize\") and has a stray closing quotation mark in the under-sink paragraph.",
+        "fix": "Switch to Australian English (tap, litres, neutralise) and remove the stray character.",
+        "rule": "M15"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is a flat list of topics at about 145 characters and does not mention the licensed-plumber angle.",
+        "fix": "Use the suggested meta, which leads with where the filter is fitted and who should install it.",
+        "rule": "M7"
+      }
+    ],
+    "auditedAt": "2026-12-20T11:45:36.368Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "how to install a whole house water filter",
+      "from": "title"
+    }
   }
 }
