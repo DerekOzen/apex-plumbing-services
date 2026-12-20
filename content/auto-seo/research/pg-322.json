@@ -2,9 +2,9 @@
   "pageId": "pg-322",
   "path": "/",
   "keyword": "plumber sydney",
-  "createdAt": "2026-12-20T12:12:23.596Z",
+  "createdAt": "2026-12-20T12:25:00.499Z",
   "by": "derek",
-  "serpTaskId": "se:249572083",
+  "serpTaskId": "se:249572086",
   "serpDone": false,
   "location": {
     "code": 1000286,
@@ -328,13 +328,19 @@
       "source": "related"
     }
   ],
-  "costUsd": 0.0174,
+  "costUsd": 0,
   "engine": "seranking",
   "market": "au",
   "language": "en",
   "device": "desktop",
-  "seTaskId": "249572083",
+  "seTaskId": "249572086",
   "seDone": false,
   "seCityUsed": true,
-  "seCredits": 10
+  "seCredits": 10,
+  "reused": {
+    "at": "2026-12-20T12:12:23.065Z",
+    "parts": [
+      "keyword volumes"
+    ]
+  }
 }
