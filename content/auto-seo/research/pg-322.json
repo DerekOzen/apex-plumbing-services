@@ -2081,5 +2081,455 @@
       ],
       "tables": 0
     }
-  ]
+  ],
+  "report": {
+    "summary": "The home page is already the deepest result in this set, with 4,601 words, 8 FAQs and the only table, against a best competitor of 3,698 words with 1 FAQ and no tables. It loses ground on structured data (none, while Proximity and Friendly both run Plumber schema with opening hours and contact points), on visible proof such as named plumbers and awards, and on supporting terms like plumbing company sydney and best plumber sydney.",
+    "scoreNow": 75,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 21,
+        "max": 25,
+        "reason": "The page covers 8 core service groups plus urgent help, sectors, process, cost and areas, matching or beating Proximity's 13 service H3s, but it does not visibly cover property management plumbing, insurance repairs or underground leak detection from the client's 30-service list."
+      },
+      {
+        "area": "Keywords used",
+        "points": 15,
+        "max": 20,
+        "reason": "plumber sydney appears in the title, plumber in sydney in the H1 and plumbing services sydney in the body, but sydney plumbers (880), plumbing company sydney (140), best plumber sydney (110) and plumbing contractor sydney (70) are not worked into the copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 9,
+        "max": 10,
+        "reason": "8 FAQs against 0 or 1 on every competitor, although commercial questions such as property managers and whether there is a call-out fee, which Friendly answers, are missing."
+      },
+      {
+        "area": "Depth and length",
+        "points": 10,
+        "max": 10,
+        "reason": "4,601 words against 3,698 (Proximity), 1,097 (Plumber Select), 1,090 (Friendly), 1,036 (Jim's) and 59 (Better Plumbing)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 13,
+        "max": 15,
+        "reason": "19 headings and 1 table, while no competitor has a table, but there is no decision table comparing Apex with other plumbing companies or setting out cost factors."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema detected, while Proximity uses 12 types (Plumber, EducationalOccupationalCredential, OpeningHoursSpecification, ReserveAction) and Friendly uses 11 (Plumber, AdministrativeArea, Question/Answer, VideoObject)."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 7,
+        "max": 10,
+        "reason": "The page shows NSW licence 306733C, a 4.8 rating from 140+ Google reviews and owner names, but 'since 2012' conflicts with '26+ Years of Experience', and Proximity shows 16 named plumbers and 4 award headings."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in title and H1",
+        "evidence": "Title: Plumber Sydney | Licensed Plumbers; H1: Licensed Plumber in Sydney for Homes, Businesses and Strata"
+      },
+      {
+        "topic": "Problem and symptom diagnosis set",
+        "evidence": "H2: Which Plumbing Problem Do You Have? (8 problems with likely cause, what to do now, what we do)"
+      },
+      {
+        "title": null,
+        "topic": "24/7 urgent and after-hours service",
+        "evidence": "H2: Urgent and After-Hours Plumbing, 'Apex answers the phone 24 hours a day, 7 days a week, including weekends and public holidays'"
+      },
+      {
+        "topic": "Full service overview",
+        "evidence": "H2: Plumbing Services We Handle Across Sydney with H3s for drains, hot water, gas, leak detection, pipe relining, toilets, roof and commercial"
+      },
+      {
+        "topic": "Sectors served",
+        "evidence": "H2: Plumbing for Homes, Strata, Business and Industry"
+      },
+      {
+        "topic": "Booking process",
+        "evidence": "H2: What Happens When You Call Apex"
+      },
+      {
+        "topic": "Pricing guidance",
+        "evidence": "H2: What Does a Plumber Cost in Sydney?, 'free quote and a fixed price before we start'"
+      },
+      {
+        "topic": "Licence and reviews",
+        "evidence": "H2: Licence, Insurance and Reviews You Can Check, 'Licensed NSW 306733C', 'G 4.8 140+ Google reviews'"
+      },
+      {
+        "topic": "Recent local work",
+        "evidence": "H2: Recent Jobs Around Sydney"
+      },
+      {
+        "topic": "Coverage area and FAQs",
+        "evidence": "H2: Areas of Sydney We Cover from Lidcombe; H2: Sydney Plumbing Questions, Answered (8 FAQs)"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Plumber (LocalBusiness) and FAQPage schema",
+        "why": "2 of 5 competitors (Proximity, Friendly) carry Plumber schema with opening hours, contact point and service area; our page has none, so the 24/7 hours, licence and FAQs are not machine readable.",
+        "keywords": [
+          "plumber sydney",
+          "plumbers sydney"
+        ],
+        "volume": 5400,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Why choose Apex over other Sydney plumbing companies",
+        "why": "4 competitors run a 'why choose us' or 'highest-rated' block; the best plumber cluster is commercial with low difficulty (5 to 15).",
+        "keywords": [
+          "best plumber sydney",
+          "best plumbers in sydney",
+          "best plumber in sydney",
+          "best plumbers sydney"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Plumbing company and contractor positioning",
+        "why": "Commercial terms with difficulty 2 to 10 that are not on the page; useful for commercial and strata searchers comparing firms.",
+        "keywords": [
+          "plumbing company sydney",
+          "plumbing companies in sydney",
+          "plumbing contractor sydney"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Sydney plumbers phrasing in the opening copy",
+        "why": "sydney plumbers and sydney plumber are 880 searches each with difficulty 12 to 13, and the exact phrases are not in the body.",
+        "keywords": [
+          "sydney plumbers",
+          "sydney plumber",
+          "plumbers sydney"
+        ],
+        "volume": 880,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Named team and credential proof",
+        "why": "Proximity lists 16 named plumbers plus EducationalOccupationalCredential schema, and Jim's names local franchisees; our page names only the owners. Use real staff details only, supplied by the client.",
+        "keywords": [
+          "plumber sydney"
+        ],
+        "volume": 5400,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Affordable pricing, call-out fee and price promise detail",
+        "why": "Friendly answers 'Do you charge a call-out fee?' and Plumber Select leads with 'Pay By The Job, Not By The Hour'; affordable and cheap plumber sydney have low difficulty (0 to 8).",
+        "keywords": [
+          "affordable plumber sydney",
+          "cheap plumber sydney",
+          "plumbing free quote"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Property management plumbing",
+        "why": "This is a listed main service with no owner page, and Friendly answers 'Do you work with property managers and strata?'",
+        "keywords": [
+          "property management plumbing"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Insurance plumbing repairs",
+        "why": "This is a listed main service that no competitor covers, which makes it a point of difference for home and strata owners.",
+        "keywords": [
+          "insurance plumbing repairs"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "low"
+      },
+      {
+        "topic": "Underground leak detection and trenchless repairs",
+        "why": "3 competitors list leak detection, and our main services include underground leak detection and trenchless pipe repairs, which are not named on the page.",
+        "keywords": [
+          "underground leak detection",
+          "trenchless pipe repairs"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "low"
+      },
+      {
+        "topic": "Areas grouped by Sydney region",
+        "why": "Friendly groups coverage into East and City, Inner West and North, and South and West, which helps searchers and gives a clear path to location pages.",
+        "keywords": [
+          "plumbing central sydney"
+        ],
+        "volume": 90,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Tips and advice linking to guides",
+        "why": "Friendly runs 'Tips and advice from our Master Plumber'; a short block linking to the site's existing guides passes authority without bringing DIY content onto the money page.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Backflow prevention",
+        "why": "Proximity lists it as a service; include it only if the client confirms Apex offers it, because it is not in the supplied service list.",
+        "keywords": [
+          "backflow prevention"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "plumber sydney",
+        "volume": 5400,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "title and opening paragraph under the H1"
+      },
+      {
+        "keyword": "plumber in sydney",
+        "volume": 5400,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H1"
+      },
+      {
+        "keyword": "plumbers sydney",
+        "volume": 5400,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "opening paragraph and Licence, Insurance and Reviews section"
+      },
+      {
+        "keyword": "plumbing sydney",
+        "volume": 5400,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Plumbing Services We Handle Across Sydney intro"
+      },
+      {
+        "keyword": "plumbers in sydney nsw",
+        "volume": 5400,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Licence, Insurance and Reviews section, next to NSW licence 306733C"
+      },
+      {
+        "keyword": "sydney plumber",
+        "volume": 880,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "What Happens When You Call Apex"
+      },
+      {
+        "keyword": "sydney plumbers",
+        "volume": 880,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "opening paragraph"
+      },
+      {
+        "keyword": "plumbing services sydney",
+        "volume": 320,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Plumbing Services We Handle Across Sydney"
+      },
+      {
+        "keyword": "plumbing company sydney",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new section: Why Sydney Owners Choose Apex Over Other Plumbing Companies"
+      },
+      {
+        "keyword": "plumbing companies in sydney",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new comparison table heading"
+      },
+      {
+        "keyword": "best plumber sydney",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new section and one FAQ"
+      },
+      {
+        "keyword": "plumbing contractor sydney",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Plumbing for Homes, Strata, Business and Industry"
+      },
+      {
+        "keyword": "affordable plumber sydney",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "What Does a Plumber Cost in Sydney?"
+      },
+      {
+        "keyword": "plumbing free quote",
+        "volume": 210,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "quote form intro and cost section"
+      },
+      {
+        "keyword": "plumber near me",
+        "volume": 49500,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage and the Business Profile, never written as 'near me'"
+      }
+    ],
+    "recommended": {
+      "title": "Plumber Sydney | Licensed Plumbers | Apex Plumbing Services",
+      "meta": "Licensed plumber in Sydney 24/7. Blocked drains, leaks, burst pipes, hot water and gas for homes and strata. Fixed price before we start. Call 1300 096 668.",
+      "h1": "Licensed Plumber in Sydney for Homes, Businesses and Strata"
+    },
+    "contentPlan": [
+      {
+        "action": "add",
+        "section": "Structured data (Plumber, WebSite, BreadcrumbList, FAQPage)",
+        "what": "Add Plumber schema with areaServed Sydney, 24/7 OpeningHoursSpecification, telephone 1300 096 668, licence 306733C as a credential and the real Google profile in sameAs. The FAQPage markup must mirror the 8 visible FAQs word for word, and no streetAddress should be added unless the Business Profile shows one."
+      },
+      {
+        "action": "improve",
+        "section": "H1 opening paragraph",
+        "what": "Open with the primary keyword answer first, for example 'Apex is a licensed plumber Sydney homes, strata and businesses call 24/7', then work in 'sydney plumbers' naturally. Keep the base suburb as a fact, not a target."
+      },
+      {
+        "action": "add",
+        "section": "Why Sydney Owners Choose Apex Over Other Plumbing Companies",
+        "what": "Add a real table comparing what to check when picking a plumbing company in Sydney (licence number, fixed price, 24/7 answering, own excavator and jetter), with Apex's verified answer in each row. For the full licence-checking walkthrough, mention it briefly and link to /how-to-choose-the-right-plumber-in-sydney-qualifications-red-flags-local-tips."
+      },
+      {
+        "action": "improve",
+        "section": "Licence, Insurance and Reviews You Can Check",
+        "what": "Confirm with the client whether the business started in 2012 or has 26+ years of experience, and show one consistent figure. Add real named plumbers and any genuine awards only if the client supplies them."
+      },
+      {
+        "action": "improve",
+        "section": "Urgent and After-Hours Plumbing",
+        "what": "Keep this as a summary and mention briefly, then link to /service/emergency-plumber so that page owns emergency plumber sydney. Remove or reword the in-body phrase 'emergency plumber Sydney team' so the home page does not compete for it."
+      },
+      {
+        "action": "improve",
+        "section": "Plumbing Services We Handle Across Sydney",
+        "what": "Under Gas Fitting and Gas Leaks, mention briefly and link to /service/gas-plumber. Under Commercial and Strata Plumbing, link to /service/commercial-plumbing and /sectors/strata-plumbing, and name underground leak detection and trenchless pipe repairs under the leak and relining H3s."
+      },
+      {
+        "action": "improve",
+        "section": "Plumbing for Homes, Strata, Business and Industry",
+        "what": "Add short paragraphs on property management plumbing and insurance plumbing repairs, both listed services, positioning Apex as a plumbing contractor Sydney property managers can use. Link residential and industrial to /sectors/residential-plumbing and /sectors/industrial-plumbing."
+      },
+      {
+        "action": "improve",
+        "section": "What Does a Plumber Cost in Sydney?",
+        "what": "Lead with the fixed price and free quote answer, then add a cost factors table with a 'guide only, not a quote' note, using only figures the client confirms. For current offers, mention briefly and link to /specials."
+      },
+      {
+        "action": "improve",
+        "section": "Areas of Sydney We Cover from Lidcombe",
+        "what": "Group suburbs by region and link each suburb that has a page (for example /plumber-blacktown, /plumber-concord) plus /locations, inside the prose rather than in a link strip."
+      },
+      {
+        "action": "improve",
+        "section": "Sydney Plumbing Questions, Answered",
+        "what": "Add commercial FAQs on call-out fees, property managers and how to pick the best plumber in Sydney, each starting with a 40 to 60 word direct answer, and keep FAQPage schema in sync."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are you open 24 hours in Sydney?",
+        "a": "Yes. Apex answers the phone 24 hours a day, 7 days a week, including weekends and public holidays. We send a licensed plumber for burst pipes, sewage overflows, gas leaks and total loss of hot water, and you get the price on the phone before anyone comes out."
+      },
+      {
+        "q": "Are your Sydney plumbers licensed?",
+        "a": "Yes. Apex holds NSW licence 306733C, and our plumbers arrive in an Apex shirt in branded vehicles showing our 1300 number, so you know who is pulling up. We are rated 4.8 on Google from more than 140 reviews, which you can check before you book."
+      },
+      {
+        "q": "Will I know the price before you start?",
+        "a": "Yes. You get a free quote and a fixed price before we start, with no obligation. For urgent jobs we confirm the price on the phone when you call, and we call you back to confirm the arrival time and price before a plumber leaves."
+      },
+      {
+        "q": "What plumbing work do you handle across Sydney?",
+        "a": "We handle blocked drains and sewer lines, hot water repairs and replacement, gas fitting and gas leaks, leak detection, burst pipes, pipe relining, toilet, tap and fixture repairs, roof leaks and roof plumbing, and commercial and strata plumbing. We have our own excavator and jetter for bigger sewer and stormwater jobs."
+      },
+      {
+        "q": "What should I do if a pipe bursts before you arrive?",
+        "a": "Turn off the main stop tap at the water meter, usually near the front boundary, and switch off power near the water if it is safe to reach. Never touch electrics while standing in water. Then call 1300 096 668, and we repair or replace the damaged section and pressure test the line."
+      },
+      {
+        "q": "Where is Apex Plumbing based?",
+        "a": "Our plumbers work from our base in Lidcombe and cover homes, businesses and strata buildings across Sydney. Calls are answered 24/7, and our team tells you what to switch off while a plumber is on the way. If you are not sure we cover your suburb, call 1300 096 668."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "proximityplumbing.com.au",
+        "note": "Shows 16 named plumbers, 4 award headings and rich Plumber schema with credentials, opening hours and a ReserveAction, which makes its trust signals far more visible and machine readable."
+      },
+      {
+        "domain": "jimsplumbing.com.au",
+        "note": "Puts a 'Reviews from our Sydney customers' section and 10 named local franchise areas high on the page, which tie the brand to specific parts of Sydney."
+      },
+      {
+        "domain": "plumberselect.com.au",
+        "note": "Leads with clear price promises such as 'Pay By The Job, Not By The Hour' and 'Same price no matter how long the job takes', which answer cost objections in seconds."
+      },
+      {
+        "domain": "betterplumbingsydney.com.au",
+        "note": "With 59 words and one heading it does nothing better on page, so it likely ranks on its exact match domain and title."
+      },
+      {
+        "domain": "friendlyplumbing.com.au",
+        "note": "Groups areas by Sydney region, answers call-out fee and property manager questions, and marks up FAQs, a video and AdministrativeArea service areas in schema."
+      }
+    ]
+  },
+  "aiUsd": 0.4205,
+  "reportAt": "2026-12-20T12:38:38.147Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
 }
