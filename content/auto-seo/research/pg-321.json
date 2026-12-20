@@ -60,8 +60,149 @@
       "position": 9
     }
   ],
-  "keywords": [],
-  "costUsd": 0.012,
+  "keywords": [
+    {
+      "keyword": "hydrojet",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hydro jetting",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "jetting near me",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "drain cleaning hydro jetting",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hydro jet drain cleaning",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "jet drain cleaning",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "jet drainage",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "jet drains",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "jet drain",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water jet drain cleaning",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water jetting drain cleaning",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "jetter plumber",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hydro jet plumber",
+      "volume": 50,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hydro jetting plumber",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hydrojet drain cleaning cost",
+      "volume": 50,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hydrojet plumber",
+      "volume": 50,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hydrojet plumbing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hydro jet drain cleaning cost",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hydro jet plumbing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hydro jetting plumbing",
+      "volume": 50,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0514,
   "engine": "seranking",
   "market": "au",
   "language": "en",
@@ -768,5 +909,284 @@
       }
     ],
     "ownPosition": 86
-  }
+  },
+  "chosen": [
+    "https://www.drainsrus.net.au/hydro-jet-drain-clearing",
+    "https://superdrains.com.au/drains-repair-sydney/sydney-drain-jetting-professionals.html",
+    "https://www.aussie-plumbing.com.au/services/hydro-jetting",
+    "https://www.homeone.com.au/articles/plumbing/hydrojet_drain_cleaning_when_sydney_drains_need_highpressure_help",
+    "https://www.chiswickplumbing.com.au/sydney-jet-blast-plumbing-near-you",
+    "https://blockdrains.com.au/services/hydro-jetting",
+    "https://wilco-plumbing.com.au/services/drains/hydro-jetting",
+    "https://unblockeddrainssydney.com.au/hydro-jetting-sydney/"
+  ],
+  "chosenAt": "2026-12-20T23:31:44.000Z",
+  "chosenBy": "derek",
+  "ours": {
+    "url": "/hydro-jet-drain-cleaning",
+    "ok": true,
+    "title": "Hydro Jetting Sydney | High-Pressure Drain Jetting | Apex",
+    "meta": "High-pressure hydro jetting clears grease, roots and silt from Sydney drains. Apex checks the pipe first so jetting is safe and the blockage stays gone.",
+    "h1": "Hydro Jet Drain Cleaning in Sydney",
+    "headings": [
+      "H1: Hydro Jet Drain Cleaning in Sydney",
+      "H2: What Hydro Jetting Clears and What It Cannot",
+      "H2: Hydro Jetting vs an Electric Eel",
+      "H3: Which Method Suits the Blockage?",
+      "H2: Is Jetting Safe for Older Pipes?",
+      "H2: Hydro Jetting Costs",
+      "H2: Hydro Jetting Questions"
+    ],
+    "words": 955,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 2
+  },
+  "outlines": [
+    {
+      "url": "https://www.drainsrus.net.au/hydro-jet-drain-clearing",
+      "ok": true,
+      "title": "Hydro Jet Drain Clearing Plumber Sydney, DRAINS R US",
+      "meta": "Hydro Jet Drain Clearing Sydney. DRAINS R US offer a range of high pressure water jetting services for blocked sewer lines and stormwater drains.",
+      "h1": "Water Jet Drain Clearing",
+      "headings": [
+        "H1: Water Jet Drain Clearing",
+        "H2: Water jetting blocked drains"
+      ],
+      "words": 938,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "Service",
+        "AdministrativeArea",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://superdrains.com.au/drains-repair-sydney/sydney-drain-jetting-professionals.html",
+      "ok": true,
+      "title": "Drain Jetting | Sydney Blocked Drains | Super Drains Plumbing",
+      "meta": "For a state of the art hydro jet cleaning solution when you have a blockage in your drain or sewer choose the drain and sewer cleaning specialists from",
+      "h1": "Sydney's Sewer & Drain Hydro-Jetting Experts",
+      "headings": [
+        "H1: Sydney's Sewer & Drain Hydro-Jetting Experts",
+        "H1: Sydney's Sewer & Drain Hydro-Jetting Experts",
+        "H3: 1. SYDNEY HYDRO-JETTING SPECIALISTS",
+        "H3: 2. THE DRAIN & SEWER EXPERTS",
+        "H3: 3. WARRANTY AGAINST FUTURE BLOCKAGES",
+        "H3: 4. PER JOB PRICING",
+        "H3: 5. SAVING YOU MONEY",
+        "H3: Schedule Online",
+        "H3: Before & After",
+        "H2: Fast Plumbers, 24 Hours",
+        "H3: Why Choose Super Drains",
+        "H4: AVAILABLE 24/7",
+        "H4: MASTER PLUMBERS",
+        "H4: SATISFACTION GUARANTEED",
+        "H4: CLEAN AND TIDY",
+        "H4: WORKMANSHIP WARRANTY",
+        "H4: ON-TIME SERVICE CALLS",
+        "H2: Call Super Drains Today"
+      ],
+      "words": 642,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.aussie-plumbing.com.au/services/hydro-jetting",
+      "ok": true,
+      "title": "Aussie Plumbing | 24/7 Emergency Plumber Sydney | 1300 153 641",
+      "meta": "24/7 plumbers across Sydney, the Central Coast and the Blue Mountains. $0 call-out fee, $55 off your first service, lifetime labour guarantee. Call 1300 153 641.",
+      "h1": "",
+      "headings": [],
+      "words": 0,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "ContactPoint",
+        "WebSite"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.homeone.com.au/articles/plumbing/hydrojet_drain_cleaning_when_sydney_drains_need_highpressure_help",
+      "ok": true,
+      "title": "Hydro-Jet Drain Cleaning: When Sydney Drains Need High-Pressure Help - Apex Plumbing Services",
+      "meta": "The article shows Sydney property owners when stubborn, recurring drain blockages call for professional hydro-jet cleaning instead of plungers, snakes, or chemicals, explaining how the high-pressure method works, the safety/licensing rules, and what to co",
+      "h1": "Hydro-Jet Drain Cleaning: When Sydney Drains Need High-Pressure Help",
+      "headings": [
+        "H1: Hydro-Jet Drain Cleaning: When Sydney Drains Need High-Pressure Help",
+        "H2: 10 Best Practices For Plumbing Disasters In Sydney",
+        "H2: You don’t think about drains… until you really, really have to",
+        "H2: When Your Toilet Overflows: A Practical Emergency Plumbing Guide for Sydney Homes"
+      ],
+      "words": 1354,
+      "faqs": 0,
+      "schemaTypes": [
+        "LocalBusiness",
+        "PostalAddress",
+        "GeoCoordinates",
+        "NewsArticle",
+        "WebPage",
+        "ImageObject",
+        "Organization"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://www.chiswickplumbing.com.au/sydney-jet-blast-plumbing-near-you",
+      "ok": true,
+      "title": "BEST Jet Blast Plumbing Near Sydney - Hydro Jetting & Drain Cleaning Plumbing Near Sydney",
+      "meta": "Looking for jet blast plumbing near you? With 40 years of experience, Chiswick Plumbing offers 24/7 high-pressure water jetting and hydro jetting services in Sydney. Call 1300 508 157 now for clean and reliable jet blast drain cleaning by local Sydney plumbers always in your area.",
+      "h1": "BEST Jet Blast Plumbing Near Sydney",
+      "headings": [
+        "H1: BEST Jet Blast Plumbing Near Sydney",
+        "H2: Solving Sydney's Hydro Jetting Needs for 40 years - Call today!",
+        "H2: Jet Blast Drain Cleaning Near You",
+        "H3: High Pressure Water Jetting Service available 24/7",
+        "H2: Hydro Jetting Services Near You",
+        "H2: Trusted by Sydneysiders for over 4 decades",
+        "H2: Booking an emergency jet blast drain cleaning plumber has never been easier",
+        "H3: We Service The Following Suburbs Daily",
+        "H3: Plumbers In Sydney",
+        "H3: Marrickville",
+        "H3: Oak Flats",
+        "H3: Dulwich Hill",
+        "H3: Petersham",
+        "H3: Ashbury",
+        "H3: Ashfield",
+        "H3: Leichhardt",
+        "H3: Five Dock",
+        "H3: Lilyfield",
+        "H3: Ryde",
+        "H3: Inner West Sydney",
+        "H3: Plumbers In Wollongong",
+        "H3: Port Kembla",
+        "H3: Albion Park",
+        "H3: Bulli",
+        "H3: Corrimal",
+        "H3: Dapto",
+        "H3: Fairy Meadow",
+        "H3: Shellharbour",
+        "H3: Thirroul",
+        "H3: Wollongong",
+        "H3: Woonona",
+        "H3: Plumbing emergencies can happen any time of day or night",
+        "H3: Our high Google review rating speaks for itself!",
+        "H3: Warranty provided on all our services",
+        "H3: Customer service is our number 1 priority",
+        "H3: Our fixed, up front pricing means no surprises!",
+        "H3: Our team is made up of highly skilled, licensed plumbers.",
+        "H3: Our team are all local to your area and undergo regular industry training",
+        "H3: We&rsquo;re family owned and operated",
+        "H2: Why are Chiswick the go-to plumbers for households in Sydney?"
+      ],
+      "words": 930,
+      "faqs": 0,
+      "schemaTypes": [
+        "Product",
+        "AggregateOffer",
+        "AggregateRating",
+        "Review",
+        "Rating",
+        "Person",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://blockdrains.com.au/services/hydro-jetting",
+      "ok": true,
+      "title": "Fixed-Price Drain Service Sydney | Block Drains",
+      "meta": "Licensed Sydney plumbers, one fixed price including call-out, same day and the same price nights and weekends.",
+      "h1": "",
+      "headings": [],
+      "words": 0,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://wilco-plumbing.com.au/services/drains/hydro-jetting",
+      "ok": true,
+      "title": "Hydro Jetting Sydney | High-Pressure Drain Jetting",
+      "meta": "High-pressure water jetting that scours grease, silt and roots from drains without harsh chemicals. Licensed Sydney plumbers. Call 0468 207 504 today.",
+      "h1": "Hydro jetting for drains in Sydney",
+      "headings": [
+        "H1: Hydro jetting for drains in Sydney",
+        "H2: The short answer",
+        "H2: Related services",
+        "H2: Guides",
+        "H2: Next steps"
+      ],
+      "words": 222,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebSite",
+        "Plumber",
+        "PostalAddress",
+        "GeoCoordinates",
+        "City",
+        "Place",
+        "OpeningHoursSpecification"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://unblockeddrainssydney.com.au/hydro-jetting-sydney/",
+      "ok": true,
+      "title": "Hydro Jetting Sydney: High-Pressure Drain Cleaning",
+      "meta": "Get stubborn drains thoroughly cleaned with professional hydro jetting and CCTV inspection. We assess the pipe first and recommend repairs only when needed.",
+      "h1": "Hydro Jetting Sydney",
+      "headings": [
+        "H1: Hydro Jetting Sydney",
+        "H3: Book a hydro jetting plumber",
+        "H2: Signs Your Drain Needs Hydro Jetting",
+        "H2: How we sort it: Hydro Jetting Process, Step by Step",
+        "H3: Inspect the pipe",
+        "H3: Jet the line",
+        "H3: Second camera inspection",
+        "H3: We give you honest options",
+        "H2: What Is Hydro Jetting and How Does It Work?",
+        "H2: Hydro Jetting vs Drain Snakes and Electric Eels",
+        "H2: Is Hydro Jetting Safe for Old Pipes?",
+        "H2: Hydro Jetting Costs in Sydney: What&#8217;s Included",
+        "H2: Why is jetting the cost-effective solution for tough blockages?",
+        "H2: How a Jetting Job Runs",
+        "H2: Hydro Jetting as Preventative Maintenance",
+        "H2: Hydro Jetting for Older Sydney Homes",
+        "H2: Common questions",
+        "H2: Other drain services",
+        "H2: Get a free quote",
+        "H3: Quote request received",
+        "H2: What should this cost?",
+        "H3: Markdown"
+      ],
+      "words": 2365,
+      "faqs": 1,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Plumber",
+        "PostalAddress"
+      ],
+      "tables": 0
+    }
+  ]
 }
