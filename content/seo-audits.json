@@ -4185,6 +4185,17 @@
     "owns": {
       "keyword": "plumber sydney",
       "from": "title"
-    }
+    },
+    "applied": [
+      {
+        "field": "content",
+        "label": "Auto-SEO rewrite (approved)",
+        "from": "6 section(s) rewritten, 1 added, SEO title and meta",
+        "to": "The home page keeps its locked H1, BUILT headings and layout. Wording changes make the opening answer-first, cut the emergency section back to a linked summary, weave every KET link into prose, and work in the missing Sydney plumber terms. One comparison table is added on how to ",
+        "at": "2026-12-20T12:50:48.514Z",
+        "by": "derek"
+      }
+    ],
+    "lastAppliedAt": "2026-12-20T12:50:48.514Z"
   }
 }
