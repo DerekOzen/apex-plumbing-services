@@ -40,27 +40,16 @@
       "domain": "friendlyplumbing.com.au",
       "title": "Plumber Sydney | Friendly Plumbing | Fixed Prices, $0 Call-Out",
       "position": 6
-    },
-    {
-      "url": "https://www.limeplumbing.com.au/",
-      "domain": "limeplumbing.com.au",
-      "title": "Lime Plumbing: Plumber Sydney | $0 Call-Out, Same-Day ...",
-      "position": 7
-    },
-    {
-      "url": "https://waterrelief247.com.au/plumber-sydney",
-      "domain": "waterrelief247.com.au",
-      "title": "Trusted Local Plumber Sydney",
-      "position": 8
-    },
-    {
-      "url": "https://www.flowplumbing.com.au/",
-      "domain": "flowplumbing.com.au",
-      "title": "Flow Plumbing | plumber sydney | Sydney NSW, Australia",
-      "position": 14
     }
   ],
   "keywords": [
+    {
+      "keyword": "plumber near me",
+      "volume": 49500,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "related"
+    },
     {
       "keyword": "plumber sydney",
       "volume": 5400,
@@ -69,11 +58,46 @@
       "source": "seed"
     },
     {
-      "keyword": "plumber near me",
-      "volume": 49500,
-      "difficulty": 7,
+      "keyword": "plumber in sydney",
+      "volume": 5400,
+      "difficulty": 28,
       "intent": "commercial",
-      "source": "related"
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbers in sydney australia",
+      "volume": 5400,
+      "difficulty": 15,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbers in sydney nsw",
+      "volume": 5400,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbers sydney",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbers sydney nsw",
+      "volume": 5400,
+      "difficulty": 12,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbing sydney",
+      "volume": 5400,
+      "difficulty": 20,
+      "intent": "commercial",
+      "source": "competitor"
     },
     {
       "keyword": "plumber melbourne",
@@ -90,11 +114,39 @@
       "source": "related"
     },
     {
+      "keyword": "proximity plumbing",
+      "volume": 1600,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
       "keyword": "cheap plumber near me",
       "volume": 1000,
       "difficulty": 4,
       "intent": "transactional",
       "source": "related"
+    },
+    {
+      "keyword": "neighbors plumbing",
+      "volume": 1000,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney plumber",
+      "volume": 880,
+      "difficulty": 12,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney plumbers",
+      "volume": 880,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
     },
     {
       "keyword": "emergency plumber sydney",
@@ -111,6 +163,34 @@
       "source": "related"
     },
     {
+      "keyword": "prestigious plumbing",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber fitter",
+      "volume": 720,
+      "difficulty": 4,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber company",
+      "volume": 720,
+      "difficulty": 22,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbers emergency sydney",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
       "keyword": "best plumber near me",
       "volume": 590,
       "difficulty": 7,
@@ -123,6 +203,27 @@
       "difficulty": 8,
       "intent": "transactional",
       "source": "related"
+    },
+    {
+      "keyword": "plumbing work sydney",
+      "volume": 590,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber supplies sydney",
+      "volume": 590,
+      "difficulty": 29,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbers supplies sydney",
+      "volume": 590,
+      "difficulty": 34,
+      "intent": "commercial",
+      "source": "competitor"
     },
     {
       "keyword": "plumber parramatta",
@@ -139,11 +240,109 @@
       "source": "related"
     },
     {
+      "keyword": "australia plumber",
+      "volume": 480,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "eastern suburbs plumbing",
+      "volume": 480,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbing australia",
+      "volume": 480,
+      "difficulty": 28,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbing eastern suburbs",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "friendly plumbing",
+      "volume": 390,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gas fitter plumber",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gas fitter plumbers",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gas fitting plumber",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber gas fitting",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber quote",
+      "volume": 390,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber quotes",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
       "keyword": "plumber bondi",
       "volume": 320,
       "difficulty": 0,
       "intent": "transactional",
       "source": "related"
+    },
+    {
+      "keyword": "plumber near",
+      "volume": 320,
+      "difficulty": 8,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbing services sydney",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney plumbing services",
+      "volume": 320,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
     },
     {
       "keyword": "plumber north sydney",
@@ -153,11 +352,102 @@
       "source": "related"
     },
     {
+      "keyword": "plumber select",
+      "volume": 260,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "prolific plumbing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "stay connected plumbing",
+      "volume": 260,
+      "difficulty": 11,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbers select",
+      "volume": 260,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "select plumbing",
+      "volume": 260,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
       "keyword": "24 hour plumber melbourne",
       "volume": 210,
       "difficulty": 15,
       "intent": "commercial",
       "source": "related"
+    },
+    {
+      "keyword": "crossroads plumbing",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber nsw",
+      "volume": 210,
+      "difficulty": 50,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbers nsw",
+      "volume": 210,
+      "difficulty": 40,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gas fitter sydney",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gas fitters sydney",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbing free quote",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber in nsw",
+      "volume": 210,
+      "difficulty": 21,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ready set plumb",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "competitor"
     },
     {
       "keyword": "domestic plumbers near me",
@@ -181,6 +471,69 @@
       "source": "related"
     },
     {
+      "keyword": "aero plumbing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "chiswick plumbing",
+      "volume": 170,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ngo plumbing",
+      "volume": 170,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbers company near me",
+      "volume": 170,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbers near me open now",
+      "volume": 170,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbing co near me",
+      "volume": 170,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbing company near me",
+      "volume": 170,
+      "difficulty": 12,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "prospect plumbing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "residential plumbers near me",
+      "volume": 170,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
       "keyword": "small job plumber near me",
       "volume": 140,
       "difficulty": 28,
@@ -193,6 +546,69 @@
       "difficulty": 26,
       "intent": "commercial",
       "source": "related"
+    },
+    {
+      "keyword": "mcelroy plumbing",
+      "volume": 140,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbing companies in sydney",
+      "volume": 140,
+      "difficulty": 10,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbing company sydney",
+      "volume": 140,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gas plumber sydney",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gas plumbers sydney",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gas plumbing sydney",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "help plumbing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "jasco plumbing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber connect",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
     },
     {
       "keyword": "best plumber sydney",
@@ -216,6 +632,69 @@
       "source": "related"
     },
     {
+      "keyword": "best plumber in sydney",
+      "volume": 110,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "best plumbers sydney",
+      "volume": 110,
+      "difficulty": 15,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber terrey hills",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bathroom plumber sydney",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bathroom plumbers sydney",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gas fitter services",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "licensed gas plumber",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber to the rescue",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney water plumber",
+      "volume": 110,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
       "keyword": "the clean plumber reviews",
       "volume": 90,
       "difficulty": 0,
@@ -228,6 +707,97 @@
       "difficulty": 5,
       "intent": "commercial",
       "source": "related"
+    },
+    {
+      "keyword": "inscope plumbing",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbers direct",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbers please",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbing central sydney",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gas fitters and plumbers",
+      "volume": 90,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gas plumber service",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gas plumbing service",
+      "volume": 90,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gas plumbing services",
+      "volume": 90,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "get plumbing",
+      "volume": 90,
+      "difficulty": 7,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbers and gas fitters",
+      "volume": 90,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber direct",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber morisset",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbers morisset",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
     },
     {
       "keyword": "cheap plumber sydney",
@@ -244,6 +814,132 @@
       "source": "related"
     },
     {
+      "keyword": "chrome plumbing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "clever plumbing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "emergency plumber eastern suburbs",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pink plumbing",
+      "volume": 70,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pjc plumbing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumb connex",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber casula",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbing contractor sydney",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber campsie",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "affordable plumber sydney",
+      "volume": 70,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "aqualuxe plumbing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cheapest plumber sydney",
+      "volume": 70,
+      "difficulty": 22,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "clear choice plumbing services",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbchoice",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber select reviews",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumber summer hill",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "plumbers greenacre",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "selected plumbing pty ltd",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
       "keyword": "plumber sydney cbd",
       "volume": 50,
       "difficulty": 0,
@@ -256,6 +952,55 @@
       "difficulty": 2,
       "intent": "commercial",
       "source": "related"
+    },
+    {
+      "keyword": "greater sydney plumbing services",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "local plumber sydney",
+      "volume": 50,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "local plumbers sydney",
+      "volume": 50,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "local sydney plumber",
+      "volume": 50,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "yass plumbing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney water plumbing service",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "xceed plumbing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
     },
     {
       "keyword": "emergency plumber sydney eastern suburbs",
@@ -277,6 +1022,13 @@
       "difficulty": 19,
       "intent": "commercial",
       "source": "related"
+    },
+    {
+      "keyword": "plumber direct bathrooms",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
     },
     {
       "keyword": "all australian plumbing",
@@ -340,44 +1092,9 @@
       "difficulty": null,
       "intent": "commercial",
       "source": "related"
-    },
-    {
-      "keyword": "emergency plumber sydney 24 7",
-      "volume": null,
-      "difficulty": null,
-      "intent": "commercial",
-      "source": "related"
-    },
-    {
-      "keyword": "plumber near me blocked drain",
-      "volume": null,
-      "difficulty": 0,
-      "intent": "transactional",
-      "source": "related"
-    },
-    {
-      "keyword": "sydney plumber reddit",
-      "volume": null,
-      "difficulty": null,
-      "intent": "navigational",
-      "source": "related"
-    },
-    {
-      "keyword": "plumber melbourne prices",
-      "volume": null,
-      "difficulty": null,
-      "intent": "commercial",
-      "source": "related"
-    },
-    {
-      "keyword": "plumber melbourne reddit",
-      "volume": null,
-      "difficulty": null,
-      "intent": "navigational",
-      "source": "related"
     }
   ],
-  "costUsd": 0,
+  "costUsd": 0.0559,
   "engine": "seranking",
   "market": "au",
   "language": "en",
@@ -1083,5 +1800,286 @@
       }
     ],
     "ownPosition": null
-  }
+  },
+  "chosen": [
+    "https://proximityplumbing.com.au/",
+    "https://jimsplumbing.com.au/locations/sydney",
+    "https://plumberselect.com.au/",
+    "https://betterplumbingsydney.com.au/",
+    "https://www.friendlyplumbing.com.au/"
+  ],
+  "chosenAt": "2026-12-20T12:36:44.347Z",
+  "chosenBy": "derek",
+  "ours": {
+    "url": "/",
+    "ok": true,
+    "title": "Plumber Sydney | Licensed Plumbers | Apex Plumbing Solutions",
+    "meta": "Licensed Sydney plumber based in Lidcombe. Blocked drains, hot water, gas, leaks and burst pipes for homes, businesses and strata. Call 1300 096 668.",
+    "h1": "Licensed Plumber in Sydney for Homes, Businesses and Strata",
+    "headings": [
+      "H1: Licensed Plumber in Sydney for Homes, Businesses and Strata",
+      "H2: Which Plumbing Problem Do You Have?",
+      "H2: Urgent and After-Hours Plumbing",
+      "H2: Plumbing Services We Handle Across Sydney",
+      "H3: Blocked Drains and Sewer Lines",
+      "H3: Hot Water Repairs and Replacement",
+      "H3: Gas Fitting and Gas Leaks",
+      "H3: Leak Detection and Burst Pipes",
+      "H3: Pipe Relining",
+      "H3: Toilet, Tap and Fixture Repairs",
+      "H3: Roof Leaks and Roof Plumbing",
+      "H3: Commercial and Strata Plumbing",
+      "H2: Plumbing for Homes, Strata, Business and Industry",
+      "H2: What Happens When You Call Apex",
+      "H2: What Does a Plumber Cost in Sydney?",
+      "H2: Licence, Insurance and Reviews You Can Check",
+      "H2: Recent Jobs Around Sydney",
+      "H2: Areas of Sydney We Cover from Lidcombe",
+      "H2: Sydney Plumbing Questions, Answered"
+    ],
+    "words": 4601,
+    "faqs": 8,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://proximityplumbing.com.au/",
+      "ok": true,
+      "title": "Plumber Sydney 24/7, Onsite in 30 Min | Proximity | 5 ⭐️ Rated",
+      "meta": "Sydney plumbers open 24/7, onsite in 30 minutes guaranteed, 3,000+ Google reviews. $0 call-out Mon to Fri 7:00am to 3:00pm. Call 0420 102 394. 5 ⭐️ Rated",
+      "h1": "Sydney's Highest-Rated Plumber",
+      "headings": [
+        "H1: Sydney's Highest-Rated Plumber",
+        "H2: In short",
+        "H3: A family-owned Sydney plumber",
+        "H3: Fast, upfront and guaranteed",
+        "H2: AWARD-WINNING SERVICE YOU CAN TRUST",
+        "H3: WINNER",
+        "H3: WINNER",
+        "H3: WINNER",
+        "H3: PEOPLE&#x27;S CHOICE",
+        "H2: PLUMBING SERVICES ACROSS SYDNEY",
+        "H3: Blocked Drains",
+        "H3: Hot Water",
+        "H3: Emergency Plumbing",
+        "H3: Pipe Relining",
+        "H3: Leak Detection",
+        "H3: Gas Fitting",
+        "H3: General Plumbing",
+        "H3: Commercial & Strata",
+        "H3: Burst Pipes",
+        "H3: Tap Repairs",
+        "H3: Toilet Repairs",
+        "H3: Roof Plumbing",
+        "H3: Backflow Prevention",
+        "H2: Master plumber at your door in under 30 minutes.",
+        "H3: Jason",
+        "H3: Callum",
+        "H3: Mark",
+        "H3: Darren",
+        "H3: Aldo",
+        "H3: Christopher",
+        "H3: Scott",
+        "H3: Tommy",
+        "H3: Dylan",
+        "H3: Brook",
+        "H3: Samuel",
+        "H3: Chris",
+        "H3: Darcy",
+        "H3: Olly",
+        "H3: Paddy",
+        "H3: Brandon"
+      ],
+      "words": 3698,
+      "faqs": 1,
+      "schemaTypes": [
+        "Plumber",
+        "ImageObject",
+        "PropertyValue",
+        "EducationalOccupationalCredential",
+        "GovernmentOrganization",
+        "PostalAddress",
+        "GeoCoordinates",
+        "Place",
+        "OpeningHoursSpecification",
+        "ContactPoint",
+        "ReserveAction",
+        "WebSite"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://jimsplumbing.com.au/locations/sydney",
+      "ok": true,
+      "title": "Sydney plumbers & gasfitters | Jim&#039;s Plumbing",
+      "meta": "Quality plumbers available 24/7 for all Sydney suburbs. No callout fees, free quotes &amp; all plumbing &amp; gas work backed by Jim&#039;s Guarantee.",
+      "h1": "24/7 Sydney Plumbers & Gas-fitters",
+      "headings": [
+        "H1: 24/7 Sydney Plumbers & Gas-fitters",
+        "H2: Need a plumber in Sydney?",
+        "H3: BOOK NOW (24/7)",
+        "H2: CALL 13 15 46",
+        "H2: Share",
+        "H2: Reviews from our Sydney customers",
+        "H2: Specialists in all types of plumbing and gas fitting maintenance work",
+        "H3: Emergency plumbing",
+        "H3: Hot water systems",
+        "H3: Blocked drains",
+        "H3: Leaking tap repairs",
+        "H3: Blocked toilets",
+        "H3: Toilet repairs & installation",
+        "H3: Burst pipe repairs",
+        "H3: Roof & gutter plumbing",
+        "H3: Gas leak repairs",
+        "H3: General gas fitting",
+        "H3: Gas appliance installation",
+        "H3: Fridge installation",
+        "H2: Meet our Sydney franchisees",
+        "H3: Jim's Plumbing Campbelltown",
+        "H3: Jim's Plumbing Campsie",
+        "H3: Jim's Plumbing Castle Hill",
+        "H3: Jim's Plumbing Gosford",
+        "H3: Jim's Plumbing Liverpool",
+        "H3: Jim's Plumbing Mosman",
+        "H3: Jim's Plumbing Parramatta",
+        "H3: Jim's Plumbing Penrith",
+        "H3: Jim's Plumbing Ryde",
+        "H3: Jim's Plumbing Wyong",
+        "H2: Why choose Jim's for your next plumbing job in Sydney?",
+        "H2: Australia's leading hot water system & plumbing brands",
+        "H3: If it leaks, drips, breaks or bursts... we can fix it!"
+      ],
+      "words": 1036,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://plumberselect.com.au/",
+      "ok": true,
+      "title": "Plumber Select I Expert Plumbers In Sydney",
+      "meta": "Plumber Select Is Your Local 24/7 Plumber In Sydney. We Provide Upfront Pricing That Won&#039;t Break The Bank &amp; Same Day Plumbing Services.",
+      "h1": "Same day Sydney plumbing without the fuss.",
+      "headings": [
+        "H1: Same day Sydney plumbing without the fuss.",
+        "H3: Blocked Drains $99 *",
+        "H3: $200 off on new hot water installs *",
+        "H3: $70 off your first service",
+        "H4: 60+ 5 star google reviews",
+        "H3: Request a FREE Quote.",
+        "H4: Pay By The Job, Not By The Hour",
+        "H4: Our Up-Front Pricing",
+        "H4: Satisfaction Guaranteed",
+        "H4: Clean Sydney Plumbers",
+        "H2: Services We Offer.",
+        "H3: Blocked Toilets & Drains",
+        "H3: Hot Water Systems",
+        "H3: Burst & Leaking Pipes",
+        "H3: 24/7 Emergency Plumbing",
+        "H3: Leak Detection & Inspection",
+        "H3: Leaking Taps",
+        "H3: Toilet Repairs",
+        "H3: Gas Inspection & Fitting",
+        "H2: Our Customers Love Our Work.",
+        "H2: Clear Your Blocked Drains Today.",
+        "H5: Prompt to Respond",
+        "H5: Premium Service from Start to Finish",
+        "H5: Same price no matter how long the job takes",
+        "H5: True experts in the field",
+        "H5: Up front pricing",
+        "H2: 24/7 Emergency Plumbing service at your door within the hr *",
+        "H4: Burst pipes",
+        "H4: Blocked drains",
+        "H4: Broken hot water systems",
+        "H4: Gas leaks",
+        "H4: Sewage backups",
+        "H4: Leaking taps and toilets",
+        "H4: And more",
+        "H3: Busy Right Now? Request a Call Back",
+        "H2: How We Work .",
+        "H5: 01",
+        "H4: Call us now or Book online",
+        "H5: 02",
+        "H4: Same Day Service"
+      ],
+      "words": 1097,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "Organization",
+        "ImageObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://betterplumbingsydney.com.au/",
+      "ok": true,
+      "title": "Plumber Sydney & Plumbing Sydney | Better Plumbing 24/7",
+      "meta": "Plumber Sydney and plumbing Sydney wide — Better Plumbing Sydney is licensed, insured and answering 24/7 for emergencies across Sydney. Call 0422 871 777 today.",
+      "h1": "Better Plumbing Sydney",
+      "headings": [
+        "H1: Better Plumbing Sydney"
+      ],
+      "words": 59,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.friendlyplumbing.com.au/",
+      "ok": true,
+      "title": "Plumber Sydney | Friendly Plumbing | Fixed Prices, $0 Call-Out",
+      "meta": "Licensed Sydney plumbers for blocked drains, leaks, hot water, gas and roofs. Fixed price before we start, $0 weekday call-out and a 5-star Google rating.",
+      "h1": "Friendly plumbers across Sydney",
+      "headings": [
+        "H1: Friendly plumbers across Sydney",
+        "H2: What we fix",
+        "H3: Drains & Sewer",
+        "H3: Leaks & Water Damage",
+        "H3: Hot Water & Gas",
+        "H3: Toilets, Roof & More",
+        "H2: What customers say",
+        "H2: Recent jobs around Sydney",
+        "H2: How it works",
+        "H2: Why Sydney calls Friendly",
+        "H2: Hear it from a customer",
+        "H2: Tips & advice from our Master Plumber",
+        "H2: Backing our local community",
+        "H2: Where we work",
+        "H3: East & City",
+        "H3: Inner West & North",
+        "H3: South & West",
+        "H2: Common questions",
+        "H5: How long have you been in business?",
+        "H5: Do you charge a call-out fee?",
+        "H5: Will I know the price before you start?",
+        "H5: Are your plumbers licensed and insured?",
+        "H5: Do you work with property managers and strata?",
+        "H5: How much does a plumber cost in Sydney?"
+      ],
+      "words": 1090,
+      "faqs": 1,
+      "schemaTypes": [
+        "Plumber",
+        "ImageObject",
+        "PostalAddress",
+        "OpeningHoursSpecification",
+        "AdministrativeArea",
+        "ContactPoint",
+        "WebSite",
+        "SearchAction",
+        "Question",
+        "Answer",
+        "VideoObject"
+      ],
+      "tables": 0
+    }
+  ]
 }
