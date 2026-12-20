@@ -5,12 +5,61 @@
   "createdAt": "2026-12-20T23:26:18.983Z",
   "by": "derek",
   "serpTaskId": "se:249572326",
-  "serpDone": false,
+  "serpDone": true,
   "location": {
     "code": 1000286,
     "name": "Sydney, NSW"
   },
-  "competitors": [],
+  "competitors": [
+    {
+      "url": "https://www.drainsrus.net.au/hydro-jet-drain-clearing",
+      "domain": "drainsrus.net.au",
+      "title": "Hydro Jet Drain Clearing Plumber Sydney, DRAINS R US",
+      "position": 1
+    },
+    {
+      "url": "https://superdrains.com.au/drains-repair-sydney/sydney-drain-jetting-professionals.html",
+      "domain": "superdrains.com.au",
+      "title": "Sydney's Sewer & Drain Hydro-Jetting Experts",
+      "position": 2
+    },
+    {
+      "url": "https://www.aussie-plumbing.com.au/services/hydro-jetting",
+      "domain": "aussie-plumbing.com.au",
+      "title": "Hydro jetting for Sydney drains - Aussie Plumbing",
+      "position": 3
+    },
+    {
+      "url": "https://www.homeone.com.au/articles/plumbing/hydrojet_drain_cleaning_when_sydney_drains_need_highpressure_help",
+      "domain": "homeone.com.au",
+      "title": "Hydro-Jet Drain Cleaning: When Sydney Drains Need ...",
+      "position": 5
+    },
+    {
+      "url": "https://www.chiswickplumbing.com.au/sydney-jet-blast-plumbing-near-you",
+      "domain": "chiswickplumbing.com.au",
+      "title": "BEST Jet Blast Plumbing Near Sydney",
+      "position": 6
+    },
+    {
+      "url": "https://blockdrains.com.au/services/hydro-jetting",
+      "domain": "blockdrains.com.au",
+      "title": "Hydro Jet Drain Cleaning Sydney | Fixed $449 | Block Drains",
+      "position": 7
+    },
+    {
+      "url": "https://wilco-plumbing.com.au/services/drains/hydro-jetting",
+      "domain": "wilco-plumbing.com.au",
+      "title": "Hydro jetting for drains in Sydney - Wilco Plumbing",
+      "position": 8
+    },
+    {
+      "url": "https://unblockeddrainssydney.com.au/hydro-jetting-sydney/",
+      "domain": "unblockeddrainssydney.com.au",
+      "title": "Hydro Jetting Plumbers Sydney",
+      "position": 9
+    }
+  ],
   "keywords": [],
   "costUsd": 0.012,
   "engine": "seranking",
@@ -20,5 +69,704 @@
   "seTaskId": "249572326",
   "seDone": false,
   "seCityUsed": true,
-  "seCredits": 10
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-20T23:31:13.581Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.drainsrus.net.au/hydro-jet-drain-clearing",
+        "domain": "drainsrus.net.au",
+        "title": "Hydro Jet Drain Clearing Plumber Sydney, DRAINS R US",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://superdrains.com.au/drains-repair-sydney/sydney-drain-jetting-professionals.html",
+        "domain": "superdrains.com.au",
+        "title": "Sydney's Sewer & Drain Hydro-Jetting Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.aussie-plumbing.com.au/services/hydro-jetting",
+        "domain": "aussie-plumbing.com.au",
+        "title": "Hydro jetting for Sydney drains - Aussie Plumbing",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.facebook.com/fb-answers/hydro-jet-drain-cleaning-sydney/",
+        "domain": "facebook.com",
+        "title": "Hydro Jet Drain Cleaning Sydney: Costs, Benefits & Local ...",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://www.homeone.com.au/articles/plumbing/hydrojet_drain_cleaning_when_sydney_drains_need_highpressure_help",
+        "domain": "homeone.com.au",
+        "title": "Hydro-Jet Drain Cleaning: When Sydney Drains Need ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.chiswickplumbing.com.au/sydney-jet-blast-plumbing-near-you",
+        "domain": "chiswickplumbing.com.au",
+        "title": "BEST Jet Blast Plumbing Near Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://blockdrains.com.au/services/hydro-jetting",
+        "domain": "blockdrains.com.au",
+        "title": "Hydro Jet Drain Cleaning Sydney | Fixed $449 | Block Drains",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://wilco-plumbing.com.au/services/drains/hydro-jetting",
+        "domain": "wilco-plumbing.com.au",
+        "title": "Hydro jetting for drains in Sydney - Wilco Plumbing",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://unblockeddrainssydney.com.au/hydro-jetting-sydney/",
+        "domain": "unblockeddrainssydney.com.au",
+        "title": "Hydro Jetting Plumbers Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.pjcplumbing.com.au/blocked-drains/jet-blasting",
+        "domain": "pjcplumbing.com.au",
+        "title": "Jet Blast Drain Cleaning Sydney - PJC Plumbing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://proplumbingsolutions.com.au/services/drain-cleaning/hydro-jet-drain-cleaning",
+        "domain": "proplumbingsolutions.com.au",
+        "title": "Hydro Jet Drain Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://readygroup.au/capabilities/jetting-and-drain-cleaning/",
+        "domain": "readygroup.au",
+        "title": "Drain Jetting Sydney | Commercial & Civil - Ready Group",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.friendlyplumbing.com.au/plumbing-services/jet-blasting/",
+        "domain": "friendlyplumbing.com.au",
+        "title": "Jet blasting for blocked drains in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.expressjettingplumbing.com.au/high-pressure-water-jetting-sydney",
+        "domain": "expressjettingplumbing.com.au",
+        "title": "High Pressure Water Jetting Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.pipereliningsolutions.com.au/hydro-jet-drain-cleaning-sydney/",
+        "domain": "pipereliningsolutions.com.au",
+        "title": "Hydro Jet Drain Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.youtube.com/watch?v=YsVOPNrASZE",
+        "domain": "youtube.com",
+        "title": "BLOCKED DRAIN AFTER HIGH PRESSURE JET CLEAN",
+        "kind": "directory"
+      },
+      {
+        "position": 20,
+        "url": "https://www.onlinepipe.com.au/water_jetting/",
+        "domain": "onlinepipe.com.au",
+        "title": "Water Jetting Sydney | Storm Drain Contractors",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://sydneydrainsurgeons.com.au/what-is-hydro-jet-drain-cleaning-when-sydney-properties-need-it/",
+        "domain": "sydneydrainsurgeons.com.au",
+        "title": "What Is Hydro Jet Drain Cleaning? When Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.jabplumbingsolutions.com.au/jet-blasting",
+        "domain": "jabplumbingsolutions.com.au",
+        "title": "Jet Blaster Sydney | Drain Cleaning | Jet Blasting Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.aphplumbing.com.au/services/jet-blasting/",
+        "domain": "aphplumbing.com.au",
+        "title": "Jet Blast Drain Cleaning Campbelltown | High-Pressure ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://p24pipereliningsydney.com.au/services/drain-cleaning-sydney",
+        "domain": "p24pipereliningsydney.com.au",
+        "title": "Drain Cleaning Sydney | P24 Pipe Relining Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://floodpreventionexperts.com.au/solution/drainage-solutions/hydro-jetting-services/",
+        "domain": "floodpreventionexperts.com.au",
+        "title": "Hydro Jetting That Clears Stubborn Sydney Drain Blockages",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.facebook.com/fb-answers/hydro-jetting-services-sydney/",
+        "domain": "facebook.com",
+        "title": "Hydro Jetting Services Sydney: Costs, Providers, and What ...",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://expressdraincleaning.com.au/drain-jetting",
+        "domain": "expressdraincleaning.com.au",
+        "title": "Hydro Jet Drain Cleaning | Sydney, Newcastle, Central Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.kalcoplumbing.com.au/blocked-drain/water-jet-blasting/",
+        "domain": "kalcoplumbing.com.au",
+        "title": "Jet Blasting Sydney | Efficient & Reliable ✔",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.maida.com.au/drain-cleaning-sydney",
+        "domain": "maida.com.au",
+        "title": "Drain Cleaning Sydney | High-Pressure Water Jetting",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://dreamplumbing.com.au/blocked-drains-pipes/jet-blasting/",
+        "domain": "dreamplumbing.com.au",
+        "title": "Jet Blasting Sydney - Blocked Drains & Pipes",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.gfjamesplumbing.com.au/residential/water-jetting",
+        "domain": "gfjamesplumbing.com.au",
+        "title": "Water Jet Blasting Plumbing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://4elementsplumbing.com.au/blocked-drains/jet-blasting/",
+        "domain": "4elementsplumbing.com.au",
+        "title": "Jet Blasting Sydney | Water Jetting | Drain Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.johnnydrains.com.au/services/high-pressure-jet-blasting/",
+        "domain": "johnnydrains.com.au",
+        "title": "High-Pressure Drain Jetting Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://theblockeddrainguys.com.au/jet-blast-plumbing/",
+        "domain": "theblockeddrainguys.com.au",
+        "title": "Jet Blasting Sutherland Shire & Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://sydneypiperelining.com.au/hydro-jet-drain-cleaning/",
+        "domain": "sydneypiperelining.com.au",
+        "title": "Hydro Jet Drain Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://priorityplusplumbing.com.au/category/hydro-jetting-sydney/",
+        "domain": "priorityplusplumbing.com.au",
+        "title": "Hydro Jetting Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.danesdrains.com.au/services/drain-cleaning-jetting/",
+        "domain": "danesdrains.com.au",
+        "title": "Drain Cleaning Sydney | High-Pressure Jetting - Danes Drains",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://jaycoplumbing.com.au/jet-blasting",
+        "domain": "jaycoplumbing.com.au",
+        "title": "Jet Blasting Sydney | High-Pressure Drain Clearing",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://championplumbingdrains.com.au/jet-blasting/",
+        "domain": "championplumbingdrains.com.au",
+        "title": "Jet Blasting Sydney From $139 | Drains Cleared Same-Day",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.aquajetblasting.com.au/",
+        "domain": "aquajetblasting.com.au",
+        "title": "Blocked Drain Sewer Local Jet Blaster – AQUAJET BLASTING",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://vipdrains.com.au/hydro-jet-drain-cleaner/",
+        "domain": "vipdrains.com.au",
+        "title": "Hydro Jet Cleaning Sydney - VIP Drains",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://betterplumbingsydney.com.au/services/jet-blasting",
+        "domain": "betterplumbingsydney.com.au",
+        "title": "Jet Blasting Sydney | Drain Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.drainsdirectsydney.com.au/drain-jetting",
+        "domain": "drainsdirectsydney.com.au",
+        "title": "Drain Jetting - Drains Direct Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.rhinoplumbers.com.au/drainage-services/high-pressure-drain-jet-clearing.html",
+        "domain": "rhinoplumbers.com.au",
+        "title": "High‑Pressure Jet Blasting in Greater Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://mrfplumbing.com.au/servicejet-blasting",
+        "domain": "mrfplumbing.com.au",
+        "title": "Jet Blasting",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.abcoplumbing.com.au/services/jet-blasting/",
+        "domain": "abcoplumbing.com.au",
+        "title": "Jet blasting Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://drainssydney.com.au/water-jetting/",
+        "domain": "drainssydney.com.au",
+        "title": "High Pressure Water Jetting Sydney - Drains Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://joeysjetting.com.au/",
+        "domain": "joeysjetting.com.au",
+        "title": "Joey's Jetting - The Blocked Drain Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://networkplumbing.com.au/water-jet-blasting-sydney/",
+        "domain": "networkplumbing.com.au",
+        "title": "Water Jet Blasting Sydney | Network Plumbing",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.plumbingdetectives.com.au/hydro-jet-cleaning/",
+        "domain": "plumbingdetectives.com.au",
+        "title": "Hydro Jet Cleaning | Sydney Emergency ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://drainitplumbinggroup.com.au/water-jet-blasting/",
+        "domain": "drainitplumbinggroup.com.au",
+        "title": "Water Jet Blasting Sydney's South",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.mrsplashplumbing.com.au/jet-blasting/",
+        "domain": "mrsplashplumbing.com.au",
+        "title": "Jet Blasting Sydney - Blocked Drain Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.youtube.com/watch?v=pr2ccisljng",
+        "domain": "youtube.com",
+        "title": "Hydro Jet Tree Root Removal | Blocked Sewer Line Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://proximityplumbing.com.au/blocked-drains/jet-blaster/",
+        "domain": "proximityplumbing.com.au",
+        "title": "Hydro Jetting (Jet Blaster), Blocked Drains",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://sydneyblockeddrainservice.com.au/services/high-pressure-water-jetter/",
+        "domain": "sydneyblockeddrainservice.com.au",
+        "title": "Hydro Jetting Sydney | High Pressure Drain Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://relineapipe.com.au/jet-blasting/",
+        "domain": "relineapipe.com.au",
+        "title": "Jet Blasting for Blocked Pipes in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.burnsplumbing.com.au/hydro-jetting-jet-blasting/",
+        "domain": "burnsplumbing.com.au",
+        "title": "Hydro Jetting Sydney - 24/7 Trusted Service | Burns Plumbing",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.vpsplumbing.com.au/drain-cleaning-sydney",
+        "domain": "vpsplumbing.com.au",
+        "title": "Drain Cleaning Sydney | High Pressure Jetting",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://gtplumbing.com.au/drain-jetting/",
+        "domain": "gtplumbing.com.au",
+        "title": "Drain Jetting Specialist, Epping & North Shore | GT Plumbing",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.commandoplumbing.com.au/high-pressure-water-jetting/",
+        "domain": "commandoplumbing.com.au",
+        "title": "High Pressure Water Jetting - Commando Plumbing",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://sydneyjetblasting.com.au/blocked-drains/baulkham-hills",
+        "domain": "sydneyjetblasting.com.au",
+        "title": "Blocked Drains Baulkham Hills | Sydney Jet Blasting | 24/7 ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.service247plumbing.com.au/hydro-jet-cleaning/",
+        "domain": "service247plumbing.com.au",
+        "title": "Hydro Jet Cleaning - Service 247 Plumbing and Electrical",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.mintplumbingandrelining.com.au/plumbing-services/jet-blasting/",
+        "domain": "mintplumbingandrelining.com.au",
+        "title": "Jet Blasting Eastern Suburbs & North Shore | 5 ★ Rated",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://jswplumbing.com.au/plumbing-services/jet-blasting/",
+        "domain": "jswplumbing.com.au",
+        "title": "Jet Blasting Services in Sydney | Powerful Cleaning ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://emergencydrains.com.au/high-pressure-drain-jetting/",
+        "domain": "emergencydrains.com.au",
+        "title": "High-Pressure Drain Jetting | $0 Callout Fee",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.sydneymetroplumbing.com.au/services/jet-blasting/",
+        "domain": "sydneymetroplumbing.com.au",
+        "title": "Jet blasting",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://plumberstou.com.au/services/powerful-high-pressure-jetting-services/",
+        "domain": "plumberstou.com.au",
+        "title": "High-Pressure Drain Jetting Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.whiteknightplumbing.com/services/blocked-sewers-jetting",
+        "domain": "whiteknightplumbing.com",
+        "title": "Sewer Clearing & High Pressure Jetting - White Knight Plumbing",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://driptodryplumbing.com.au/hydro-jet-drain-cleaning-sydney/",
+        "domain": "driptodryplumbing.com.au",
+        "title": "8 Signs Your Sydney Hydro Jet Plumber Is Wrong",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://sydneydrainmasters.com.au/jet-blasting-sydney/",
+        "domain": "sydneydrainmasters.com.au",
+        "title": "Affordable Jet Blasting Sydney | Unblock Your Drains Today",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.blockeddrains.sydney/plumbing-services/high-pressure-water-jetting/",
+        "domain": "blockeddrains.sydney",
+        "title": "Jet Blasting Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.linkplumbing.com.au/services/drain-jetting/",
+        "domain": "linkplumbing.com.au",
+        "title": "High Pressure Drain Jetting Sydney [Fast Quotes!]",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.jetsetplumbing.com.au/sydney/high-pressure-water-jetting/",
+        "domain": "jetsetplumbing.com.au",
+        "title": "High Pressure Water Jetting Sydney ⭐️ $0 Call Out Fee",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.sewersurgeon.com.au/hydro-jetting-sydney",
+        "domain": "sewersurgeon.com.au",
+        "title": "Hydro Jet Drain Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://sydneypiperelining.com.au/blocked-drains/",
+        "domain": "sydneypiperelining.com.au",
+        "title": "Blocked Drain Clearing & Repair Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://sydneysblockeddrains.com.au/services/high-pressure-water-jet/",
+        "domain": "sydneysblockeddrains.com.au",
+        "title": "Drain Jet Blasting Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://hydroplumbingservices.com.au/services/blocked-drains-sydney/hydro-jetting/",
+        "domain": "hydroplumbingservices.com.au",
+        "title": "Hydro Jetting Drain cleaning Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://quintessentialplumbing.com.au/services/jet-blaster-plumbing-sydney/",
+        "domain": "quintessentialplumbing.com.au",
+        "title": "Jet Blasting Sydney, NSW | Fast, Clean, Same-Day",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.rotorooter.com/plumbing-videos/drains/high-pressure-water-jetting-service/",
+        "domain": "rotorooter.com",
+        "title": "High-Pressure Water Jetting Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://ngoplumbing.com.au/high-pressure-water-jet-services-sydney/",
+        "domain": "ngoplumbing.com.au",
+        "title": "High-Pressure Water Jet Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.aiplumbinggroup.com.au/high-pressure-water-jetting-wetherill-park/",
+        "domain": "aiplumbinggroup.com.au",
+        "title": "High Pressure Water Jetting in Wetherill Park",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://fixnflow.com.au/blocked-drains/jet-blasting/",
+        "domain": "fixnflow.com.au",
+        "title": "Jet Blasting Sydney | High Pressure Drain Jetting",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.aquajetblasting.com.au/our-services/",
+        "domain": "aquajetblasting.com.au",
+        "title": "Blocked Drain Sewer Local Jet Blaster",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://plumbwellplumbers.com.au/drain-jetting/",
+        "domain": "plumbwellplumbers.com.au",
+        "title": "Drains & Jetting Company",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=K0cXQC48EDA",
+        "domain": "youtube.com",
+        "title": "What is a Hydro Jet?",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://apexplumbingservices.com.au/hydro-jet-drain-cleaning/",
+        "domain": "apexplumbingservices.com.au",
+        "title": "Hydro Jet Drain Cleaning in Sydney - Apex Plumbing Solutions",
+        "kind": "own"
+      },
+      {
+        "position": 87,
+        "url": "https://www.sydneyjetblasting.com.au/blocked-drains/bondi",
+        "domain": "sydneyjetblasting.com.au",
+        "title": "Blocked Drains Bondi | Sydney Jet Blasting | 24/7 Emergency",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.ontimelocalplumber.com.au/hydro-jet-cleaning/",
+        "domain": "ontimelocalplumber.com.au",
+        "title": "Hydro Jet Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.wsggroup.com.au/blocked-drains-services/high-pressure-water-jetting/",
+        "domain": "wsggroup.com.au",
+        "title": "High Pressure Water Jetting & Cleaning Services - WSG Group",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.thecleanplumber.com.au/plumbing-services/jet-blasting-plumbing/",
+        "domain": "thecleanplumber.com.au",
+        "title": "Jet Blasting Plumbing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://clearednowdrainplumbing.com.au/hydro-jetting-sydney/",
+        "domain": "clearednowdrainplumbing.com.au",
+        "title": "Hydro Jetting Sydney | Camera-Led Jet Cleaning, $0 Call-Out",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://activeplumbing.com.au/services/blocked-drain-pressure-cleaning/",
+        "domain": "activeplumbing.com.au",
+        "title": "High Pressure Water Jet Cleaning - Active Plumbing",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://alldayplumbing.com.au/plumber/jet-blasting/",
+        "domain": "alldayplumbing.com.au",
+        "title": "Jet Blasting Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://sydneyemergencyplumb.com.au/high-pressure-jet-blasting/",
+        "domain": "sydneyemergencyplumb.com.au",
+        "title": "High-Pressure Jet Blasting - Emergency Plumber Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://sydneysdrainmen.com.au/sydney-plumbing-services/jet-blasting/",
+        "domain": "sydneysdrainmen.com.au",
+        "title": "Jet Blasting",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://sydneywideplumbingandgas.com.au/blog/hydro-jetting-blocked-drain-cost/",
+        "domain": "sydneywideplumbingandgas.com.au",
+        "title": "Hydro Jetting Cost in Sydney: 2026 Prices vs Drain Snake",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://omega-plumbing.com.au/drain-clearing-sydney.html",
+        "domain": "omega-plumbing.com.au",
+        "title": "Drain Clearing Sydney | Plumber Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://tradeteksolutions.com.au/services/hydro-jetting",
+        "domain": "tradeteksolutions.com.au",
+        "title": "Hydro Jetting Sydney | High-Pressure Drain Clearing",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://aptecplumbing.com.au/jet-blasting/",
+        "domain": "aptecplumbing.com.au",
+        "title": "Jet Blasting Sydney | Water Jetting",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://blocked-drains-sydney.com.au/services/high-pressure-water-jetting-sydney",
+        "domain": "blocked-drains-sydney.com.au",
+        "title": "High-Pressure Water Jetting Sydney | Hydro Jet Drains",
+        "kind": "competitor"
+      },
+      {
+        "position": 101,
+        "url": "https://www.aiplumbinggroup.com.au/high-pressure-water-jetting/",
+        "domain": "aiplumbinggroup.com.au",
+        "title": "High Pressure Water Jetting Sydney | Drain Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 102,
+        "url": "https://blockeddrainservicesydney.com.au/blocked-drains/high-pressure-jet-blasting/",
+        "domain": "blockeddrainservicesydney.com.au",
+        "title": "High Pressure Jet Blasting Sydney: Water for Pipe Revival",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 86
+  }
 }
